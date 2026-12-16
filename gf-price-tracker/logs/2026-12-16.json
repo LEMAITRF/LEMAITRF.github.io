@@ -1,10 +1,10 @@
 {
   "date": "2026-12-16",
-  "started_utc": "2026-12-16T15:15:40+00:00",
+  "started_utc": "2026-12-16T16:41:25+00:00",
   "retailers": {
     "sainsburys": {
       "status": "ok",
-      "out_dir": "data/raw/2026-12-16/sainsburys-1515",
+      "out_dir": "data/raw/2026-12-16/sainsburys-1641",
       "incomplete_sections": [],
       "sections": [
         {
@@ -111,7 +111,7 @@
     },
     "waitrose": {
       "status": "ok",
-      "out_dir": "data/raw/2026-12-16/waitrose-1516",
+      "out_dir": "data/raw/2026-12-16/waitrose-1642",
       "incomplete_sections": [],
       "sections": [
         {
@@ -262,7 +262,7 @@
     },
     "asda": {
       "status": "ok",
-      "out_dir": "data/raw/2026-12-16/asda-1517",
+      "out_dir": "data/raw/2026-12-16/asda-1643",
       "incomplete_sections": [],
       "sections": [
         {
@@ -304,5 +304,5 @@
       ]
     }
   },
-  "finished_utc": "2026-12-16T15:17:52+00:00"
+  "finished_utc": "2026-12-16T16:43:31+00:00"
 }
