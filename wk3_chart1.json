@@ -1,0 +1,23 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "data": {"url": "https://raw.githubusercontent.com/LEMAITRF/LEMAITRF.github.io/refs/heads/main/data_centres_us_by_state_long.csv"},
+  "height": {"step": 22},
+  "title": {
+    "text": [
+      "Active Data centres in the US by State between end 2025 and 2026"
+    ],
+    "subtitle": [
+      "Source 2025: visualcapitalist.com, 2025",
+      "Source 2026: datacentermap.com, 2026"
+    ]
+  },
+  "mark": "bar",
+  "encoding": {
+    "x": {"field": "Value", "type": "quantitative", "title": "Data centres"},
+    "y": {"field": "State", "type": "nominal", "sort": "-x", "title": null},
+    "yOffset": {"field": "Date", "type": "nominal"},
+    "color": {"field": "Date", "type": "nominal", "title": "Date", "scale": {
+        "range": ["#5E3C99", "#E66101"]
+      }}
+  }
+}

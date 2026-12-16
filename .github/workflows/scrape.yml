@@ -1,0 +1,40 @@
+name: Daily price scrape
+
+on:
+  schedule:
+    - cron: "0 6 * * *"     # every day at 06:00 UTC (06:00 GMT / 07:00 BST)
+  workflow_dispatch:         # adds a "Run workflow" button for manual runs
+
+permissions:
+  contents: write            # lets the workflow commit the new data
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Scrape all retailers
+        run: python -m scrapers.run_all
+
+      - name: Commit new data
+        if: always()           # save whatever came through, even if a retailer failed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/raw logs
+          if git diff --cached --quiet; then
+            echo "Nothing new to commit"
+            exit 0
+          fi
+          git commit -m "Daily scrape $(date -u +%F)"
+          git pull --rebase
+          git push

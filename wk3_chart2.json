@@ -1,0 +1,48 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "data": {"url": "https://raw.githubusercontent.com/LEMAITRF/LEMAITRF.github.io/refs/heads/main/electricity_prices_us_by_state_long.csv"},
+  "transform": [
+    {"filter": {"field": "Level", "equal": "State"}},
+    {"pivot": "Date", "value": "Value", "groupby": ["Area", "Sector"]},
+    {"calculate": "datum['2026/08/01'] - datum['2025/08/01']", "as": "Change"}
+  ],
+  "height": {"step": 24},
+  "encoding": {
+    "y": {
+      "field": "Area",
+      "type": "nominal",
+      "sort": "-x",
+      "title": null,
+      "axis": {"domain": false, "ticks": false, "labelAngle": 0, "labelPadding": 4}
+    },
+    "yOffset": {"field": "Sector", "type": "nominal"},
+    "x": {
+      "field": "Change",
+      "type": "quantitative",
+      "scale": {"padding": 20},
+      "title": "Change in average price, Aug 2025 to Aug 2026 (cents per kWh)",
+      "axis": {
+        "gridColor": {
+          "condition": {"test": "datum.value === 0", "value": "black"},
+          "value": "#ddd"
+        }
+      }
+    },
+    "color": {"field": "Sector", "type": "nominal", "title": "Sector"}
+  },
+  "layer": [
+    {"mark": "bar"},
+    {
+      "mark": {
+        "type": "text",
+        "fontSize": 9,
+        "align": {"expr": "datum.Change < 0 ? 'right' : 'left'"},
+        "dx": {"expr": "datum.Change < 0 ? -2 : 2"}
+      },
+      "encoding": {
+        "text": {"field": "Change", "type": "quantitative", "format": "+.2f"},
+        "color": {"value": "black"}
+      }
+    }
+  ]
+}

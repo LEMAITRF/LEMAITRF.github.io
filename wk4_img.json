@@ -1,0 +1,7 @@
+{
+    "$schema": "https://vega.github.io/schema/vega-lite/v5.json", "width": 600, "height": 400, "data": {"values": [{"img": "economist.jpg"}]}, "mark": {"type": "image", "width": 600, "height": 400},
+                        "encoding": {
+                            "url": {"field": "img"},
+                            "x": {"value": 300},
+                            "y": {"value": 200}
+                        }}

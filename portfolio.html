@@ -59,6 +59,34 @@
                             </div>
                             <figure id="Location7" class="graph"></figure>
                         </div>
+                        <div class="slide">
+                            <div class="chart-description">
+                                <h2>Header 8</h2>
+                                <p>Description 8</p>
+                            </div>
+                            <figure id="Location8" class="graph"></figure>
+                        </div>
+                        <div class="slide">
+                            <div class="chart-description">
+                                <h2>The Economists's figure</h2>
+                                <p>Description 9</p>
+                            </div>
+                            <figure id="Location9" class="graph"></figure>
+                        </div>
+                        <div class="slide">
+                            <div class="chart-description">
+                                <h2>Replica of the Economists' figure</h2>
+                                <p>I replicated The Economists' figure on the most innovative countries</p>
+                            </div>
+                            <figure id="Location10" class="graph"></figure>
+                        </div>
+                        <div class="slide">
+                            <div class="chart-description">
+                                <h2>My improved figure</h2>
+                                <p>Let's make the story clearer.</p>
+                            </div>
+                            <figure id="Location11" class="graph"></figure>
+                        </div>
                         <button class="prev" aria-label="Previous chart">←</button>
                         <button class="next" aria-label="Next chart">→</button>
                     </div>
@@ -71,6 +99,10 @@
                         let figure_5_spec = "exercise1.json";
                         let figure_6_spec = "pyramid.json";
                         let figure_7_spec = "coffee_prices.json";
+                        let figure_8_spec = "pe_ratio_chart.json";
+                        let figure_9_spec = "wk4_img.json";
+                        let figure_10_spec = "wk4_chart_replica.json";
+                        let figure_11_spec = "wk4_chart_edits.json";
 
                         function embed(id, url) {
                             fetch(url)
@@ -90,6 +122,10 @@
                         embed('#Location5', figure_5_spec);
                         embed('#Location6', figure_6_spec);
                         embed('#Location7', figure_7_spec);
+                        embed('#Location8', figure_8_spec);
+                        embed('#Location9', figure_9_spec);
+                        embed('#Location10', figure_10_spec);
+                        embed('#Location11', figure_11_spec);
 
                         // 2. Arrows switch between slides
                         const slides = document.querySelectorAll('.slide');

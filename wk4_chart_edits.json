@@ -1,0 +1,112 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Slope chart of Global Innovation Index rankings for 13 countries in 2021 and 2026. South Korea, Singapore, China and Japan rose; the UK, Netherlands, Finland, Germany and France fell; Switzerland, Sweden, the US and Denmark were unchanged.",
+  "data": {"url": "https://raw.githubusercontent.com/LEMAITRF/LEMAITRF.github.io/refs/heads/main/Graph_PS4.csv"},
+  "width": 600,
+  "height": 450,
+  "title": {
+    "text": [
+      "Asian countries have climbed the innovation rankings",
+      "since 2021, while several European countries have slipped"
+    ],
+    "subtitle": [
+      "Rank in the Global Innovation Index (1 = most innovative)",
+      "Source: Global Innovation Index, WIPO, 2026"
+    ],
+    "fontSize": 17,
+    "subtitleFontSize": 12,
+    "subtitleColor": "#666666",
+    "subtitlePadding": 8,
+    "offset": 24
+  },
+  "transform": [
+    {
+      "window": [
+        {"op": "first_value", "field": "value", "as": "start"},
+        {"op": "last_value", "field": "value", "as": "end"}
+      ],
+      "groupby": ["country"],
+      "sort": [{"field": "year", "order": "ascending"}],
+      "frame": [null, null]
+    },
+    {"calculate": "datum.end - datum.start", "as": "change"},
+    {"calculate": "datum.change > 0 ? 'Increase' : datum.change < 0 ? 'Decrease' : 'No change'", "as": "direction"},
+    {"calculate": "datum.country", "as": "rightLabel"},
+    {"calculate": "format(datum.value, '.0f')", "as": "leftLabel"}
+  ],
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "ordinal",
+      "scale": {"range": [115, 485]},
+      "axis": {
+        "title": null,
+        "labelAngle": 0,
+        "grid": true,
+        "gridColor": "#DDDDDD",
+        "domain": false,
+        "ticks": false,
+        "labelFontSize": 16,
+        "labelFontWeight": "bold",
+        "labelColor": "#777777",
+        "labelPadding": 20
+      }
+    },
+    "y": {
+      "field": "value",
+      "type": "quantitative",
+      "axis": null,
+      "scale": {"reverse": true, "domain": [0.5, 13.5]}
+    },
+    "color": {
+      "field": "direction",
+      "type": "nominal",
+      "scale": {
+        "domain": ["Decrease", "Increase", "No change"],
+        "range": ["#5E3C99", "#E66101", "#808080"]
+      },
+      "legend": {
+  "title": null,
+  "orient": "none",
+  "direction": "horizontal",
+  "legendX": 180,
+  "legendY": -30,
+  "symbolType": "stroke",
+  "symbolStrokeWidth": 3,
+  "labelFontSize": 12
+}
+    }
+  },
+  "layer": [
+    {
+      "mark": {"type": "line"},
+      "encoding": {
+        "detail": {"field": "country"},
+        "strokeWidth": {
+          "condition": {"test": "datum.direction == 'No change'", "value": 1.5},
+          "value": 3.5
+        },
+        "opacity": {
+          "condition": {"test": "datum.direction == 'No change'", "value": 0.5},
+          "value": 1
+        }
+      }
+    },
+    {"mark": {"type": "circle", "size": 70, "opacity": 1}
+  },
+    {
+      "transform": [{"filter": "datum.year == '2021'"}],
+      "mark": {"type": "text", "align": "right", "dx": -10, "fontWeight": "bold", "fontSize": 13},
+      "encoding": {"text": {"field": "leftLabel"}}
+    },
+    {
+      "transform": [{"filter": "datum.year == '2026'"}],
+      "mark": {"type": "text", "align": "left", "dx": 10, "fontWeight": "bold", "fontSize": 13},
+      "encoding": {"text": {"field": "rightLabel"}}
+    }
+  ],
+  "config": {
+    "view": {"stroke": null},
+    "font": "Helvetica Neue, Arial, sans-serif"
+  }
+}
