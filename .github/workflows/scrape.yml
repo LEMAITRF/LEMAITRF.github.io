@@ -8,10 +8,17 @@ on:
 permissions:
   contents: write            # lets the workflow commit the new data
 
+concurrency:
+  group: daily-scrape        # never run two scrapes at once
+  cancel-in-progress: false
+
 jobs:
   scrape:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: gf-price-tracker   # the project lives in this folder of the website repo
     steps:
       - uses: actions/checkout@v4
 
