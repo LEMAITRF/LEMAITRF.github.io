@@ -1,30 +1,41 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
-  "description": "A population pyramid for the US in 2000, created using stack. See https://vega.github.io/vega-lite/examples/concat_population_pyramid.html for a variant of this created using concat.",
-  "data": { "url": "https://raw.githubusercontent.com/LEMAITRF/LEMAITRF.github.io/refs/heads/main/WORLD-2026.csv", "format": {"type": "csv", "parse": {"age": "number"}}},
+  "description": "World population pyramid, 2026, by age and sex.",
+  "data": {
+    "url": "https://raw.githubusercontent.com/LEMAITRF/LEMAITRF.github.io/refs/heads/main/WORLD-2026.csv",
+    "format": {"type": "csv", "parse": {"age": "number", "people": "number"}}
+  },
   "transform": [
     {"calculate": "datum.sex == 2 ? 'Female' : 'Male'", "as": "gender"},
     {"calculate": "datum.sex == 2 ? -datum.people : datum.people", "as": "signed_people"}
   ],
-  "width": 300,
-  "height": 200,
+  "height": 390,
+  "title": {
+    "text": "World's population pyramid, 2026",
+    "subtitle": "Source: [source]"
+  },
   "mark": "bar",
-  "title": "World's population pyramid 2026",
   "encoding": {
     "y": {
-      "field": "age",
-      "axis": null, "sort": "descending"
+      "field": "age", "type": "ordinal", "sort": "descending",
+      "title": "Age",
+      "axis": {"domain": false, "ticks": false, "labelExpr": "datum.value % 10 === 0 ? datum.value : ''"}
     },
     "x": {
-      "aggregate": "sum", "field": "signed_people",
-      "title": "population",
-      "axis": {"format": "s"}
+      "aggregate": "sum", "field": "signed_people", "type": "quantitative",
+      "title": "Population",
+      "axis": {"labelExpr": "format(abs(datum.value), '.2s')"}
     },
     "color": {
       "field": "gender",
-      "scale": {"range": ["#c27544", "#8b835b"]},
+      "scale": {"range": ["#7a1f35", "#d4899a"]},
       "legend": {"orient": "top", "title": null}
-    }
+    },
+    "tooltip": [
+      {"field": "gender", "title": "Sex"},
+      {"field": "age", "title": "Age"},
+      {"aggregate": "sum", "field": "people", "format": ",", "title": "People"}
+    ]
   },
   "config": {
     "view": {"stroke": null},

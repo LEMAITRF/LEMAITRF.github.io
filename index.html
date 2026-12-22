@@ -1,27 +1,58 @@
 <!DOCTYPE html>
-<html>
+<html lang="en-GB">
     <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Francesca Lemaître – Profile</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" type="text/css" href="beautification.css">
-
-        <title>My Portfolio Draft</title>
-
-        <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
-        <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
-        <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
-
     </head>
-    <body>
+    <body class = "home">
         <div class="panel">
-            <nav>
-                <ul>
-                    <li><a href="profile.html" target="content">Profile</a></li>
-                    <li><a href="portfolio.html" target="content">Portfolio</a></li>
-                    <li><a href="projects.html" target="content">Projects</a></li>
-                </ul>
-            </nav>
+            <header class="sidebar">
+                <a class="logo" href="index.html" aria-label="Home">fl<span class="logo-dot">.</span></a>
+                <nav aria-label="Main">
+                    <ul class="nav-list">
+                        <li><a href="index.html" aria-current="page">profile</a></li>
+                        <li><a href="portfolio.html">portfolio</a></li>
+                        <li><a href="project.html">project</a></li>
+                    </ul>
+                </nav>
+            </header>
 
-            <iframe name="content" src="profile.html" title="Page content">
-            </iframe>
+            <main>
+                <section class="hero">
+                    <div class="hero-circle">
+                        <!-- class="fill" makes the photo fill the circle. Remove it once you have a transparent PNG cut-out. -->
+                        <img class="fill" src="profile_colour.JPG" alt="Portrait of Francesca Lemaître">
+                    </div>
+
+                    <div class="hero-content">
+                        <h1 class="hero-title">
+                            <span class="hero-intro">Francesca Lemaître is a</span>
+                            <span class="role">data scientist,</span>
+                            <span class="role">policy researcher,</span>
+                            <span class="hero-finale">
+                                <span class="amp">&amp;</span>
+                                <span class="role role-last"> and food lover</span>
+                            </span>
+                        </h1>
+
+                        <div class="hero-links">
+                            <a href="portfolio.html">view portfolio</a>
+                            <a href="project.html">view project</a>
+                        </div>
+
+                        <ul class="hero-social">
+                            <li><a href="https://www.linkedin.com/in/francesca-lemaître-796316251/">LinkedIn</a></li>
+                            <li><a href="https://github.com/LEMAITRF">GitHub</a></li>
+                        </ul>
+                    </div>
+                </section>
+            </main>
         </div>
     </body>
 </html>

@@ -1,116 +1,349 @@
-body::before {
-    content: "";
-    position: fixed;
-    inset: -300px -40px -40px;   
-    z-index: -1;
-    background-image: url('background.jpeg');
-    background-position: center top;
-    background-size: cover;
-    background-repeat: no-repeat;
-    filter: blur(7px);
+/* ==========================================================
+   Tokens
+   ========================================================== */
+:root {
+  --burgundy: #7a1f35;
+  --blush: #f3dfe3;
+  --hero-tint: #fbf2f4;
+  --ink: #000000;
+  --muted: #5f5f5f;
+  --paper: #ffffff;
+  --font: "Poppins", "Helvetica Neue", Arial, sans-serif;
+
+  --sidebar-width: clamp(140px, 16vw, 240px);
+  --role-size: clamp(2.2rem, 5vw, 4.5rem);
+  --amp-width: calc(var(--role-size) * 1.5);
+  --amp-gap: 0.5rem;
+  --circle-size: clamp(240px, 32vw, 460px);
 }
+
+/* ==========================================================
+   Base
+   ========================================================== */
+*, *::before, *::after { box-sizing: border-box; }
 
 body {
-    margin: 0;
-    min-height: 100vh;
-    display: grid;
-    place-items: center;          /* centres the panel */
-}
-
-body.inner {
   margin: 0;
-  min-height: 0;
-  display: block;
-  background: #fbfbfa;
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.6;
 }
+.home { background: var(--hero-tint); }
 
-body.inner::before {
-  display: none;
-}
+a { color: inherit; }
+a:focus-visible { outline: 3px solid var(--burgundy); outline-offset: 4px; }
 
+/* ==========================================================
+   Layout: sidebar + main (every page)
+   ========================================================== */
 .panel {
-  width: min(1100px, 90vw);   /* same size as before */
-  height: 85vh;
+  display: grid;
+  grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+.sidebar {
+  position: sticky;
+  top: 0;
+  align-self: start;
+  padding: 6rem 2rem 2rem 2rem;
   display: flex;
   flex-direction: column;
-  overflow: hidden;
-  background: #fbfbfa;
-  border-radius: 6px;
+  align-items: flex-end;
+  gap: 2rem;
 }
 
-iframe {
-  flex: 1;
-  width: 100%;
-  border: none;
+.logo {
+  font-size: 4rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  text-decoration: none;
 }
+.logo-dot { color: var(--burgundy); }
 
-body.inner {
+.nav-list {
+  list-style: none;
   margin: 0;
-  background: #fbfbfa;    /* same as the panel */
-  text-align: center;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1.25rem;
+}
+.nav-list a { text-decoration: none; font-size: 1.05rem; }
+.nav-list a:hover,
+.nav-list a[aria-current="page"] { color: var(--burgundy); }
+
+main { min-width: 0; }
+
+/* ==========================================================
+   Portfolio + project pages: shared
+   ========================================================== */
+.page-content {
+  padding: 5rem 4rem 6rem 3.5rem;
+  max-width: 1240px;
 }
 
-nav {
-    background-color: #1f1f1f;
+.page-title {
+  margin: 0 0 2.5rem;
+  font-size: clamp(2.2rem, 5vw, 4.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--burgundy);
 }
 
-nav ul {
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    justify-content: space-evenly;   /* equal space around every tab */
+/* ==========================================================
+   Profile hero (index.html)
+   ========================================================== */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 3rem 2rem;
+  overflow: hidden;
 }
 
-nav li {
-    flex: 1;                /* every tab gets the same width */
-    text-align: center;
+.hero-circle {
+  position: relative;
+  flex-shrink: 0;
+  width: var(--circle-size);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--blush);
+  overflow: hidden;
 }
 
-nav a {
-    display: block;
-    padding: 16px 0;
-    text-decoration: none;
-    color: whitesmoke;
-    font-family: "Inter", sans-serif;
-    font-size: 15px;
-    font-weight: 500; 
-}
-
-h1, h2, h3, h4, h5, h6 {
-  color: #333;
-  margin-top: 24px;
-  margin-bottom: 16px;
-  font-weight: 600;
-}
-
-.big {
-  font-size: 2.5em;
-}
-
-.small {
-  font-size: 1.25em;
-}
-
-section {
-  text-align: center;
-}
-
-/* Make images smaller and centre them */
-img {
-  width: 300px;           /* 60% of the space available — adjust to taste */
-  height: auto;         /* keeps the proportions so it doesn't squash */
+/* Cut-out photo (transparent PNG) sitting on the bottom of the circle */
+.hero-circle img {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 85%;
+  height: auto;
   display: block;
-  margin: 0 auto;       /* centres the image */
 }
 
-.slide { display: none; margin: 0; }        /* hide every chart... */
-.slide.active { display: block; }           /* ...except the active one */
+/* Ordinary photo: add class="fill" to the <img> */
+.hero-circle img.fill {
+  inset: 0;
+  left: 0;
+  transform: none;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 0%;   /* 0% = top of photo shown, 50% = centred; higher % moves your face UP */
+  /* To move the photo further down than 0% allows, swap "transform: none" above for:
+     transform: translateY(8%); */
+}
 
-.slider button {
-  background: none;
-  border: 1px solid currentColor;
-  padding: 8px 16px;
+.hero-content {
+  position: relative;
+  z-index: 1;
+  margin-left: calc(var(--circle-size) * -0.1);
+}
+
+.hero-title { margin: 0; display: flex; flex-direction: column; font-weight: 700; }
+
+.hero-intro {
+  font-size: clamp(1.1rem, 1.8vw, 1.6rem);
+  font-weight: 400;
+  margin-bottom: 0.25em;
+  margin-left: calc(var(--circle-size) * 0.1);
+}
+
+.role {
+  font-size: var(--role-size);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--burgundy);
+  margin-left: calc(var(--circle-size) * 0.1);
+}
+
+.hero-finale { display: flex; align-items: center; gap: var(--amp-gap); margin-top: 0.2em; }
+
+.amp {
+  flex-shrink: 0;
+  width: var(--amp-width);
+  font-size: calc(var(--role-size) * 2);
+  line-height: 0.85;
+  text-align: center;
+  color: var(--ink);
+}
+
+.hero-finale .role { margin-left: 0; }
+.role-last { max-width: 9ch; }
+
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.5rem;
+  margin-top: 1.25rem;
+  margin-left: calc(var(--amp-width) + var(--amp-gap));
+}
+.hero-links a { font-size: 1.1rem; font-weight: 500; text-underline-offset: 4px; }
+.hero-links a:hover { color: var(--burgundy); }
+
+.hero-social {
+  list-style: none;
+  padding: 0;
+  margin: 1.25rem 0 0;
+  margin-left: calc(var(--amp-width) + var(--amp-gap));
+  display: flex;
+  gap: 1.5rem;
+}
+.hero-social a { font-size: 0.95rem; color: var(--burgundy); text-underline-offset: 4px; }
+
+.hero-hint {
+  margin: 1.5rem 0 0;
+  margin-left: calc(var(--amp-width) + var(--amp-gap));
+  max-width: 24rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+/* ==========================================================
+   Portfolio: weekly slider
+   ========================================================== */
+.slider-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 3rem;
+}
+
+.prev,
+.next {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border: 1.5px solid var(--burgundy);
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--burgundy);
+  font-size: 1.1rem;
   cursor: pointer;
-  font-size: 18px;
+}
+.prev:hover,
+.next:hover { background: var(--burgundy); color: var(--paper); }
+
+.week-tabs { display: flex; flex-wrap: wrap; gap: 0.25rem; }
+
+.week-tab {
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+.week-tab:hover { background: var(--blush); }
+.week-tab[aria-pressed="true"] { background: var(--burgundy); color: var(--paper); }
+
+.prev:focus-visible,
+.next:focus-visible,
+.week-tab:focus-visible { outline: 3px solid var(--burgundy); outline-offset: 2px; }
+
+.slide { display: none; }
+.slide.active { display: block; }
+
+.week-title {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.6rem, 2.8vw, 2.25rem);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--burgundy);
+}
+
+.week-intro {
+  margin: 0 0 3.5rem;
+  max-width: 40rem;
+  color: var(--muted);
+}
+
+/* One chart: description + figure (stacked by default) */
+.chart {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+
+/* Thin divider between charts in the same week */
+.chart + .chart {
+  margin-top: 4rem;
+  padding-top: 4rem;
+  border-top: 1px solid var(--blush);
+}
+
+.chart-description h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.chart-description p {
+  margin: 0;
+  max-width: 34rem;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+/* The chart fills its column exactly, so every chart is the same width */
+.graph,
+.graph.vega-embed {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  overflow-x: auto;
+}
+
+.empty-week { color: var(--muted); }
+
+/* Wide screens: fixed text column on the left, chart fills the rest */
+@media (min-width: 1100px) {
+  .chart {
+    grid-template-columns: 18rem minmax(0, 1fr);
+    gap: 3.5rem;
+    align-items: start;
+  }
+  .chart.wide {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+/* ==========================================================
+   Phones — keep this block LAST so it overrides everything above
+   ========================================================== */
+@media (max-width: 720px) {
+  :root {
+    --role-size: clamp(1.9rem, 8.5vw, 2.5rem);
+    --circle-size: 70vw;
+  }
+
+  .panel { grid-template-columns: minmax(0, 1fr); }
+
+  .sidebar {
+    position: static;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem;
+  }
+  .logo { font-size: 2.5rem; }
+  .nav-list { flex-direction: row; gap: 1.25rem; }
+
+  .page-content { padding: 2rem 1.5rem 4rem; }
+
+  .hero { flex-direction: column; align-items: flex-start; gap: 2rem; min-height: auto; padding: 2rem 1.5rem; }
+  .hero-content, .hero-intro, .role,
+  .hero-links, .hero-social, .hero-hint { margin-left: 0; }
 }

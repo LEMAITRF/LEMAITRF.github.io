@@ -1,0 +1,76 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "data": {
+    "url": "https://raw.githubusercontent.com/LEMAITRF/LEMAITRF.github.io/refs/heads/main/dc_vs_prices.csv",
+    "format": {"type": "csv", "parse": {"data_centres": "number", "price_change_pct": "number"}}
+  },
+  "transform": [
+    {"calculate": "indexof(['Virginia', 'Texas', 'California', 'Georgia'], datum.Area) >= 0", "as": "Highlight"}
+  ],
+  "title": {
+    "text": "Each dot is a state. Change in average residential price, Aug 2025 to Aug 2026",
+    "subtitle": [
+      "Dashed line: trend (R² = 0.08). Sources: U.S. Energy Information Administration (EIA); datacentermap.com, 2026"
+    ]
+  },
+  "layer": [
+    {
+      "mark": {"type": "rule", "color": "#5f5f5f", "strokeWidth": 1},
+      "encoding": {"y": {"datum": 0}}
+    },
+    {
+      "transform": [{"regression": "price_change_pct", "on": "data_centres", "method": "log"}],
+      "mark": {"type": "line", "color": "#5f5f5f", "strokeDash": [5, 4]},
+      "encoding": {
+        "x": {"field": "data_centres", "type": "quantitative", "scale": {"type": "log"}},
+        "y": {"field": "price_change_pct", "type": "quantitative"}
+      }
+    },
+    {
+      "mark": {"type": "point", "filled": true, "size": 80, "opacity": 0.9},
+      "encoding": {
+        "x": {
+          "field": "data_centres", "type": "quantitative",
+          "scale": {"type": "log"},
+          "title": "Active data centres, October 2026 (log scale)"
+        },
+        "y": {
+          "field": "price_change_pct", "type": "quantitative",
+          "axis": {"format": "+.0%"},
+          "title": "Change in residential electricity price"
+        },
+        "color": {
+          "condition": {"test": "datum.Highlight", "value": "#7a1f35"},
+          "value": "#978d90"
+        },
+        "tooltip": [
+          {"field": "Area", "title": "State"},
+          {"field": "data_centres", "title": "Data centres"},
+          {"field": "price_change_pct", "format": "+.1%", "title": "Price change"}
+        ]
+      }
+    },
+    {
+      "transform": [{"filter": "datum.Highlight"}],
+      "mark": {
+        "type": "text", "fontSize": 11, "fontWeight": 600, "color": "#7a1f35",
+        "align": {"expr": "datum.data_centres > 400 ? 'right' : 'left'"},
+        "dx": {"expr": "datum.data_centres > 400 ? -8 : 8"}
+      },
+      "encoding": {
+        "x": {"field": "data_centres", "type": "quantitative", "scale": {"type": "log"}},
+        "y": {"field": "price_change_pct", "type": "quantitative"},
+        "text": {"field": "Area"}
+      }
+    },
+    {
+      "transform": [{"filter": {"field": "Area", "oneOf": ["Hawaii", "Connecticut"]}}],
+      "mark": {"type": "text", "fontSize": 11, "color": "#5f5f5f", "align": "left", "dx": 8},
+      "encoding": {
+        "x": {"field": "data_centres", "type": "quantitative", "scale": {"type": "log"}},
+        "y": {"field": "price_change_pct", "type": "quantitative"},
+        "text": {"field": "Area"}
+      }
+    }
+  ]
+}

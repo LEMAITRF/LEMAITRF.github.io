@@ -1,146 +1,292 @@
 <!DOCTYPE html>
-<html>
-<head>
-  <meta charset="utf-8">
-  <link rel="stylesheet" href="beautification.css">
-  <script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
-  <script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
-  <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
-</head>
-<body class="inner">
-    <section id="charts">
-                    <div class="slider">
-                        <div class="slide active">
+<html lang="en-GB">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Francesca Lemaître – Portfolio</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" type="text/css" href="beautification.css">
+
+        <script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+        <script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
+        <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+    </head>
+    <body class = "home">
+        <div class="panel">
+            <header class="sidebar">
+                <a class="logo" href="index.html" aria-label="Home">fl<span class="logo-dot">.</span></a>
+                <nav aria-label="Main">
+                    <ul class="nav-list">
+                        <li><a href="index.html">profile</a></li>
+                        <li><a href="portfolio.html" aria-current="page">portfolio</a></li>
+                        <li><a href="project.html">project</a></li>
+                    </ul>
+                </nav>
+            </header>
+
+            <main class="page-content">
+                <h1 class="page-title">portfolio</h1>
+
+                <section id="charts" class="slider">
+                    <div class="slider-controls">
+                        <button class="prev" aria-label="Previous week">←</button>
+                        <div class="week-tabs" role="group" aria-label="Choose a week"></div>
+                        <button class="next" aria-label="Next week">→</button>
+                    </div>
+
+                    <!-- ===== WEEK 1 ===== -->
+                    <div class="slide active">
+                        <h2 class="week-title">Week 1: Embedding charts on a live site</h2>
+                        <p class="week-intro">These two charts demonstrate that I can embed external charts on a website.</p>
+
+                        <div class="chart">
                             <div class="chart-description">
-                                <h2>The wealthier the country you are in is, the longer you are expected to live!</h2>
-                                <p>This chart depicts the correlation between GDP and life expectancy.</p>
-                            </div>
-                            <figure id="Location1" class="graph"></figure>
-                        </div>
-                        <div class="slide">
-                            <div class="chart-description">
-                                <h2>Another chart</h2>
-                                <p>This chart depicts the actual and forecasted Debt Interest payments in the UK.</p>
-                            </div>
-                            <figure id="Location2" class="graph"></figure>
-                        </div>
-                        <div class="slide">
-                            <div class="chart-description">
-                                <h2>Gender parity in children's enrolment in school</h2>
+                                <h3>Gender parity in children's enrolment in school</h3>
                                 <p>This chart depicts the disparity between boys and girls attendance in schools across numerous countries.</p>
                             </div>
-                            <figure id="Location3" class="graph"></figure>
+                            <figure class="graph" data-spec="pe_ratio_chart.json"></figure>
                         </div>
-                        <div class="slide">
+
+                        <div class="chart">
                             <div class="chart-description">
-                                <h2>The United States have the highest Real GDP per capita</h2>
+                                <h3>The United States have the highest Real GDP per capita</h3>
                                 <p>This chart compares Real GDP per capita across different countries.</p>
                             </div>
-                            <figure id="Location4" class="graph"></figure>
+                            <figure class="graph" data-spec="wk1_chart2.json"></figure>
                         </div>
-                        <div class="slide">
+
+                    </div>
+
+                    <!-- ===== WEEK 2 ===== -->
+                    <div class="slide">
+                        <h2 class="week-title">Week 2: Creating simple but own visualisations</h2>
+                        <p class="week-intro">These two charts demonstrate that I can make graphs through Vega Lite</p>
+
+                        <div class="chart">
                             <div class="chart-description">
-                                <h2>It is hard to achieve real gender parity in school enrolment</h2>
-                                <p>Country comparison of school enrolment inspecting gender parity</p>
+                                <h3>Chart 1: The World's population pyramid</h3>
+                                <p>The world's population is contracting with the number of children being born decreasing. Women's life expectancy appears to continually exceed the man's</p>
                             </div>
-                            <figure id="Location5" class="graph"></figure>
+                            <figure class="graph" data-spec="pyramid.json"></figure>
                         </div>
-                        <div class="slide">
+
+                         <div class="chart">
                             <div class="chart-description">
-                                <h2>The World's population pyramid</h2>
-                                <p>This chart depicts World's Population pyramid in the year 2026.</p>
+                                <h3>Gender parity in children's enrolment in school</h3>
+                                <p>This chart depicts the disparity between boys and girls attendance in schools across numerous countries.</p>
                             </div>
-                            <figure id="Location6" class="graph"></figure>
+                            <figure class="graph" data-spec="wk1_chart1.json"></figure>
                         </div>
-                        <div class="slide">
+                    </div>
+
+                    <!-- ===== WEEK 3 ===== -->
+                    <div class="slide">
+                        <h2 class="week-title">Week 3: Contributing to a trending policy debate</h2>
+                        <p class="week-intro">The charts aim to assess whether the presence of data centres increases residential energy prices</p>
+
+                        <!-- Placeholder: move this chart to its real week -->
+                        <div class="chart wide">
                             <div class="chart-description">
-                                <h2>In 30 years coffee prices per kilo have nearly doubled!</h2>
-                                <p>This chart depicts the monthly coffee prices in US dollars per kilogram of coffee from 1992 to 2026.</p>
+                                <h3>Four states host more than a third of US data centres</h3>
+                                <p>Data centres in the US appear to be mainly situated in Virginia and Texas, followed by California and Georgia.</p>
                             </div>
-                            <figure id="Location7" class="graph"></figure>
+                            <figure class="graph" data-spec="wk3_chart1.json" data-height="rows"></figure>
                         </div>
-                        <div class="slide">
+
+                         <div class="chart wide">
                             <div class="chart-description">
-                                <h2>Header 8</h2>
-                                <p>Description 8</p>
+                                <h3>The correlation between high residential energy prices and data centres is neglectible</h3>
+                                <p>States with more data centres did not see bigger electricity price rises compared to other US states. However, this is based on preliminary data.</p>
                             </div>
-                            <figure id="Location8" class="graph"></figure>
+                            <figure class="graph" data-spec="wk3_correlation.json" data-height="rows"></figure>
                         </div>
-                        <div class="slide">
+
+                    </div>
+
+                    <!-- ===== WEEK 4 ===== -->
+                    <div class="slide">
+                        <h2 class="week-title">Week 4: Replicating and improving already existing plots</h2>
+                        <p class="week-intro"> The graph below by the Economist was replicated and improved below.</p>
+
+                        <div class="chart">
                             <div class="chart-description">
-                                <h2>The Economists's figure</h2>
+                                <h3>The Economist's figure</h3>
                                 <p>Description 9</p>
                             </div>
-                            <figure id="Location9" class="graph"></figure>
+                            <figure class="graph" data-spec="wk4_img.json"></figure>
                         </div>
-                        <div class="slide">
+
+                        <div class="chart">
                             <div class="chart-description">
-                                <h2>Replica of the Economists' figure</h2>
-                                <p>I replicated The Economists' figure on the most innovative countries</p>
+                                <h3>Replica of The Economist's figure</h3>
+                                <p>I replicated The Economist's figure on the most innovative countries.</p>
                             </div>
-                            <figure id="Location10" class="graph"></figure>
+                            <figure class="graph" data-spec="wk4_chart_replica.json"></figure>
                         </div>
-                        <div class="slide">
+
+                        <div class="chart">
                             <div class="chart-description">
-                                <h2>My improved figure</h2>
+                                <h3>My improved figure</h3>
                                 <p>Let's make the story clearer.</p>
                             </div>
-                            <figure id="Location11" class="graph"></figure>
+                            <figure class="graph" data-spec="wk4_chart_edits.json"></figure>
                         </div>
-                        <button class="prev" aria-label="Previous chart">←</button>
-                        <button class="next" aria-label="Next chart">→</button>
                     </div>
-                    <script>
-                        // 1. Draw every chart into its figure
-                        let figure_1_spec = "https://raw.githubusercontent.com/EconomicsObservatory/courses/main/2/s2_chart2.json";
-                        let figure_2_spec = "https://raw.githubusercontent.com/RDeconomist/RDeconomist.github.io/refs/heads/main/charts/library/chartClassExample2_8.json";
-                        let figure_3_spec = "wk1_chart1.json";
-                        let figure_4_spec = "wk1_chart2.json";
-                        let figure_5_spec = "exercise1.json";
-                        let figure_6_spec = "pyramid.json";
-                        let figure_7_spec = "coffee_prices.json";
-                        let figure_8_spec = "pe_ratio_chart.json";
-                        let figure_9_spec = "wk4_img.json";
-                        let figure_10_spec = "wk4_chart_replica.json";
-                        let figure_11_spec = "wk4_chart_edits.json";
 
-                        function embed(id, url) {
-                            fetch(url)
-                            .then(response => response.json())
-                            .then(spec => {
-                                spec.width = 500;
-                                spec.height = 300;
-                                vegaEmbed(id, spec);
-                            });
-                        }
+                    <!-- ===== WEEK 5 ===== -->
+                    <div class="slide">
+                        <h2 class="week-title">Week 5: [topic]</h2>
 
+                        <!-- Placeholder: move this chart to its real week -->
+                        <div class="chart">
+                            <div class="chart-description">
+                                <h3>The World's population pyramid</h3>
+                                <p>This chart depicts World's Population pyramid in the year 2026.</p>
+                            </div>
+                            <figure class="graph" data-spec="pyramid.json"></figure>
+                        </div>
+                    </div>
 
-                        embed('#Location1', figure_1_spec);
-                        embed('#Location2', figure_2_spec);
-                        embed('#Location3', figure_3_spec);
-                        embed('#Location4', figure_4_spec);
-                        embed('#Location5', figure_5_spec);
-                        embed('#Location6', figure_6_spec);
-                        embed('#Location7', figure_7_spec);
-                        embed('#Location8', figure_8_spec);
-                        embed('#Location9', figure_9_spec);
-                        embed('#Location10', figure_10_spec);
-                        embed('#Location11', figure_11_spec);
+                    <!-- ===== WEEK 6 ===== -->
+                    <div class="slide">
+                        <h2 class="week-title">Week 6: [topic]</h2>
 
-                        // 2. Arrows switch between slides
-                        const slides = document.querySelectorAll('.slide');
-                        let current = 0;
+                        <!-- Placeholder: move this chart to its real week -->
+                        <div class="chart">
+                            <div class="chart-description">
+                                <h3>In 30 years coffee prices per kilo have nearly doubled!</h3>
+                                <p>This chart depicts the monthly coffee prices in US dollars per kilogram of coffee from 1992 to 2026.</p>
+                            </div>
+                            <figure class="graph" data-spec="coffee_prices.json"></figure>
+                        </div>
+                    </div>
 
-                        function show(i) {
-                        slides[current].classList.remove('active');
-                        current = (i + slides.length) % slides.length;
-                        slides[current].classList.add('active');
-                        window.dispatchEvent(new Event('resize'));   // lets the chart resize to fit once visible
-                        }
+                    <!-- ===== WEEK 7 ===== -->
+                    <div class="slide">
+                        <h2 class="week-title">Week 7: [topic]</h2>
 
-                        document.querySelector('.next').addEventListener('click', () => show(current + 1));
-                        document.querySelector('.prev').addEventListener('click', () => show(current - 1));
-                    </script>
-    </section>
-</body>
+                        <!-- Placeholder: move this chart to its real week -->
+                        <div class="chart">
+                            <div class="chart-description">
+                                <h3>Header 8</h3>
+                                <p>Description 8</p>
+                            </div>
+                            <figure class="graph" data-spec="pe_ratio_chart.json"></figure>
+                        </div>
+                    </div>
+
+                    <!-- ===== WEEK 8 ===== -->
+                    <div class="slide">
+                        <h2 class="week-title">Week 8: [topic]</h2>
+                        <p class="empty-week">Charts for this week are coming soon.</p>
+                    </div>
+
+                    <!-- ===== WEEK 9 ===== -->
+                    <div class="slide">
+                        <h2 class="week-title">Week 9: [topic]</h2>
+                        <p class="empty-week">Charts for this week are coming soon.</p>
+                    </div>
+
+                    <!-- ===== WEEK 10 ===== -->
+                    <div class="slide">
+                        <h2 class="week-title">Week 10: [topic]</h2>
+                        <p class="empty-week">Charts for this week are coming soon.</p>
+                    </div>
+                </section>
+            </main>
+        </div>
+
+        <script>
+            // 1. Shared chart theme, so every chart matches the site
+            const chartTheme = {
+                font: 'Poppins, "Helvetica Neue", Arial, sans-serif',
+                title: { fontSize: 14, fontWeight: 600, color: '#000000', anchor: 'start', subtitleColor: '#5f5f5f' },
+                axis: {
+                    labelColor: '#5f5f5f', labelFontSize: 11,
+                    titleColor: '#000000', titleFontSize: 12, titleFontWeight: 500,
+                    gridColor: '#f3dfe3', domainColor: '#5f5f5f', tickColor: '#5f5f5f'
+                },
+                legend: { labelColor: '#5f5f5f', titleColor: '#000000', titleFontWeight: 500 },
+                view: { stroke: null },
+                mark: { color: '#7a1f35' },
+                range: { category: ['#7a1f35', '#d4899a', '#3d3d3d', '#e0b84f', '#4a7c80', '#a8a8a8'] }
+            };
+
+            const CHART_HEIGHT = 340;
+
+            // Single charts stretch to fill their column; combined charts (e.g. a pyramid) keep their own size
+            function canFillColumn(spec) {
+                return !(spec.hconcat || spec.vconcat || spec.concat || spec.facet || spec.repeat);
+            }
+
+            // 2. Draw every chart that has a data-spec
+            const ROW_STEP = 20;   // px per category for data-height="rows"; increase if labels still touch
+
+document.querySelectorAll('.graph[data-spec]').forEach(figure => {
+    fetch(figure.dataset.spec)
+        .then(response => response.json())
+        .then(spec => {
+            const h = figure.dataset.height;
+
+            if (canFillColumn(spec)) {
+                spec.width = 'container';
+
+                if (h === 'rows') {
+                    // Height grows with the number of categories; width still fills the column
+                    spec.height = { step: ROW_STEP };
+                    spec.autosize = { type: 'fit-x', contains: 'padding' };
+                } else {
+                    spec.height = h ? Number(h) : CHART_HEIGHT;
+                    spec.autosize = { type: 'fit', contains: 'padding' };
+                }
+            }
+
+            spec.background = 'transparent';   // let the page tint show through
+            return vegaEmbed(figure, spec, { config: chartTheme, actions: false });
+        })
+        .catch(error => {
+            figure.textContent = 'This chart could not be loaded.';
+            console.error(figure.dataset.spec, error);
+        });
+});
+
+            // 3. Week tabs and arrows
+            const slider = document.querySelector('.slider');
+            const slides = slider.querySelectorAll('.slide');
+            const tabsBox = slider.querySelector('.week-tabs');
+            let current = 0;
+
+            const tabs = Array.from(slides).map((slide, i) => {
+                const tab = document.createElement('button');
+                tab.className = 'week-tab';
+                tab.textContent = i + 1;
+                tab.setAttribute('aria-label', 'Week ' + (i + 1));
+                tab.setAttribute('aria-pressed', i === 0 ? 'true' : 'false');
+                tab.addEventListener('click', () => show(i));
+                tabsBox.appendChild(tab);
+                return tab;
+            });
+
+            function show(i) {
+                slides[current].classList.remove('active');
+                tabs[current].setAttribute('aria-pressed', 'false');
+
+                current = (i + slides.length) % slides.length;
+
+                slides[current].classList.add('active');
+                tabs[current].setAttribute('aria-pressed', 'true');
+
+                if (slider.getBoundingClientRect().top < 0) {
+                    slider.scrollIntoView();
+                }
+                window.dispatchEvent(new Event('resize'));   // charts in hidden weeks resize once visible
+            }
+
+            slider.querySelector('.next').addEventListener('click', () => show(current + 1));
+            slider.querySelector('.prev').addEventListener('click', () => show(current - 1));
+        </script>
+    </body>
 </html>

@@ -92,14 +92,15 @@
       "encoding": {"text": {"field": "rightLabel"}}
     },
     {
-    "data": {"values": [{}]},
-    "mark": {"type": "text", "align": "left", "baseline": "top", "fontSize": 12},
-    "encoding": {
-      "x": {"value": 0},
-      "y": {"value": 470},
-      "text": {"value": "Source: Global Innovation Index, WIPO, 2026"},
-      "color": {"value": "#666666"}
-    }}
+  "data": {"values": [{}]},
+  "mark": {"type": "text", "align": "left", "baseline": "top", "fontSize": 12},
+  "encoding": {
+    "x": {"value": 0},
+    "y": {"value": {"expr": "height + 20"}},
+    "text": {"value": "Source: Global Innovation Index, WIPO, 2026"},
+    "color": {"value": "#666666"}
+  }
+}
   ],
   "config": {
     "view": {"stroke": null},
