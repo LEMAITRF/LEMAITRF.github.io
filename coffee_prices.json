@@ -6,7 +6,7 @@
   "mark": {
     "type": "area",
     "interpolate": "step-after",
-    "color": "#6F4E37"
+    "color": "#7a1f35"
   },
   "encoding": {
     "x": {"field": "date", "type": "temporal", "title": "date"},
