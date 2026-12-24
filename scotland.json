@@ -1,0 +1,60 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "url": "https://raw.githubusercontent.com/LEMAITRF/LEMAITRF.github.io/refs/heads/main/data_SCO-housing_combined.json",
+    "format": {"type": "json"}
+  },
+  "title": {
+    "text": [
+      "After 2008, Scottish house sales fell by more than half,",
+      "while prices dipped only slightly"
+    ],
+    "subtitle": [
+      "Scotland, 2008–2017. Each panel has its own scale, and every scale starts at zero",
+      "Source: Scottish Government"
+    ]
+  },
+  "facet": {
+    "field": "series",
+    "type": "nominal",
+    "title": null,
+    "sort": ["Median house price (£)", "House sales", "Total dwellings", "Flats (% of dwellings)", "1–2 rooms (% of dwellings)", "Long-term empty (% of dwellings)"],
+    "header": {"labelAnchor": "start", "labelFontSize": 12, "labelFontWeight": 600, "labelColor": "#000000", "labelPadding": 6}
+  },
+  "columns": 2,
+  "spacing": {"row": 28, "column": 32},
+  "spec": {
+    "width": 250,
+    "height": 110,
+    "layer": [
+      {
+        "mark": {"type": "line", "strokeWidth": 2.5, "color": "#7a1f35"},
+        "encoding": {
+          "x": {
+            "field": "year", "type": "temporal", "timeUnit": "utcyear", "title": null,
+            "axis": {"format": "%Y", "tickCount": 3, "grid": false}
+          },
+          "y": {
+            "field": "value", "type": "quantitative", "title": null,
+            "scale": {"zero": true},
+            "axis": {"tickCount": 3, "labelExpr": "datum.value >= 1000 ? format(datum.value, '~s') : format(datum.value, '~g')"}
+          },
+          "tooltip": [
+            {"field": "series", "title": "Measure"},
+            {"field": "year", "title": "Year"},
+            {"field": "value", "format": ",", "title": "Value"}
+          ]
+        }
+      },
+      {
+        "mark": {"type": "circle", "size": 22, "color": "#7a1f35", "opacity": 1},
+        "encoding": {
+          "x": {"field": "year", "type": "temporal", "timeUnit": "utcyear"},
+          "y": {"field": "value", "type": "quantitative"}
+        }
+      }
+    ]
+  },
+  "resolve": {"scale": {"y": "independent"}},
+  "config": {"view": {"stroke": null}}
+}

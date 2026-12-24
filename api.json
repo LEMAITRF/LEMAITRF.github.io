@@ -1,0 +1,291 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Line chart of euro area annual HICP inflation, monthly, since 2016. Inflation peaked at 10.6% in October 2022, was close to the ECB's 2% target through 2025, and rose to 3.7% by November 2026.",
+  "title": {
+    "text": "Euro area inflation has risen again after settling near 2% in 2025",
+    "subtitle": [
+      "Annual rate of change in consumer prices (HICP, all items), monthly",
+      "Source: Eurostat (prc_hicp_minr), euro area (changing composition)"
+    ],
+    "anchor": "start",
+    "subtitlePadding": 4,
+    "offset": 14
+  },
+  "data": {
+    "url": "https://raw.githubusercontent.com/LEMAITRF/LEMAITRF.github.io/refs/heads/main/api_data.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "value": "number",
+        "date": "utc:'%Y-%m-%d'"
+      }
+    }
+  },
+  "transform": [
+    {
+      "joinaggregate": [
+        {
+          "op": "max",
+          "field": "value",
+          "as": "max_value"
+        },
+        {
+          "op": "max",
+          "field": "date",
+          "as": "last_date"
+        }
+      ]
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "rule",
+        "color": "#9b9195",
+        "strokeWidth": 1
+      },
+      "encoding": {
+        "y": {
+          "datum": 0,
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "rule",
+        "color": "#9b9195",
+        "strokeDash": [
+          4,
+          4
+        ],
+        "strokeWidth": 1.2
+      },
+      "encoding": {
+        "y": {
+          "datum": 2,
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "baseline": "bottom",
+        "dy": -4,
+        "color": "#6b5f63",
+        "fontSize": 11
+      },
+      "encoding": {
+        "x": {
+          "value": 4
+        },
+        "y": {
+          "datum": 2,
+          "type": "quantitative"
+        },
+        "text": {
+          "value": "ECB target: 2%"
+        }
+      },
+      "transform": [
+        {
+          "filter": "time(datum.date) === time(datum.last_date)"
+        }
+      ]
+    },
+    {
+      "mark": {
+        "type": "line",
+        "color": "#d6bcc5",
+        "strokeWidth": 2,
+        "point": "transparent"
+      },
+      "encoding": {
+        "x": {
+          "field": "date",
+          "type": "temporal",
+          "timeUnit": "utcyearmonth",
+          "title": null,
+          "axis": {
+            "format": "%Y",
+            "tickCount": {
+              "interval": "year",
+              "step": 1
+            },
+            "labelFlush": true
+          }
+        },
+        "y": {
+          "field": "value",
+          "type": "quantitative",
+          "title": null,
+          "axis": {
+            "format": ".0f",
+            "labelExpr": "datum.label + '%'",
+            "tickCount": 6,
+            "tickMinStep": 1
+          }
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.date >= utc(2024, 11, 1)"
+        }
+      ],
+      "mark": {
+        "type": "line",
+        "color": "#7a1f35",
+        "strokeWidth": 2.5,
+        "point": "transparent"
+      },
+      "encoding": {
+        "x": {
+          "field": "date",
+          "type": "temporal",
+          "timeUnit": "utcyearmonth",
+          "title": null,
+          "axis": {
+            "format": "%Y",
+            "tickCount": {
+              "interval": "year",
+              "step": 1
+            },
+            "labelFlush": true
+          }
+        },
+        "y": {
+          "field": "value",
+          "type": "quantitative",
+          "title": null,
+          "axis": {
+            "format": ".0f",
+            "labelExpr": "datum.label + '%'",
+            "tickCount": 6,
+            "tickMinStep": 1
+          }
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.value === datum.max_value"
+        },
+        {
+          "calculate": "'Peak: ' + format(datum.value, '.1f') + '% (' + utcFormat(datum.date, '%b %Y') + ')'",
+          "as": "label"
+        }
+      ],
+      "layer": [
+        {
+          "mark": {
+            "type": "point",
+            "filled": true,
+            "size": 45,
+            "color": "#9b6a7a",
+            "opacity": 1
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "dx": 8,
+            "fontWeight": 600,
+            "fontSize": 12,
+            "color": "#9b6a7a"
+          },
+          "encoding": {
+            "text": {
+              "field": "label"
+            }
+          }
+        }
+      ],
+      "encoding": {
+        "x": {
+          "field": "date",
+          "type": "temporal",
+          "timeUnit": "utcyearmonth",
+          "title": null
+        },
+        "y": {
+          "field": "value",
+          "type": "quantitative",
+          "title": null
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "time(datum.date) === time(datum.last_date)"
+        },
+        {
+          "calculate": "format(datum.value, '.1f') + '% (' + utcFormat(datum.date, '%b %Y') + ')'",
+          "as": "label"
+        }
+      ],
+      "layer": [
+        {
+          "mark": {
+            "type": "point",
+            "filled": true,
+            "size": 60,
+            "color": "#7a1f35",
+            "opacity": 1
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "right",
+            "dy": -26,
+            "fontWeight": 600,
+            "fontSize": 12,
+            "color": "#7a1f35"
+          },
+          "encoding": {
+            "text": {
+              "field": "label"
+            }
+          }
+        }
+      ],
+      "encoding": {
+        "x": {
+          "field": "date",
+          "type": "temporal",
+          "timeUnit": "utcyearmonth",
+          "title": null
+        },
+        "y": {
+          "field": "value",
+          "type": "quantitative",
+          "title": null
+        }
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "domain": false,
+      "ticks": false,
+      "labelColor": "#6b5f63",
+      "labelFontSize": 11,
+      "labelPadding": 6,
+      "grid": false
+    },
+    "axisY": {
+      "grid": true,
+      "gridColor": "#f0e4e8"
+    }
+  }
+}
