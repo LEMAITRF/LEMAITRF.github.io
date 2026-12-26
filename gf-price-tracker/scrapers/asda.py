@@ -27,14 +27,20 @@ STORE = "4565"
 HITS_PER_PAGE = 1000
 MAX_PAGES = 10
 
-# (name, aisle ID, page taxonomy or None)
+# Asda's "View All Beer, Lager & Ales" page turned out not to contain every beer (e.g. Peroni Nastro
+# Azzurro is listed elsewhere in Beer, Lager & Ales). Set BEER_DEPT_ID to the DEPT_ID of
+# "Beer, Lager & Ales" to fetch the whole department instead; while it is None, the old page is used.
+BEER_DEPT_ID = None
+
+# (name, taxonomy level, ID, page taxonomy or None)
 SECTIONS = [
-    ("beer-all",     "1215686251329", "Beer, Wine & Spirits > Beer, Lager & Ales > View All Beer, Lager & Ales"),
-    ("beer-gfshelf", "1215684641138", "Beer, Wine & Spirits > Beer, Lager & Ales > Gluten Free Beer"),
-    ("bread-all",    "1215686354871", "Bakery > Bread & Rolls > Bread"),
-    ("pasta-all",    "1215337189706", "Food Cupboard > Rice, Pasta & Noodles > Pasta"),
-    ("flour-all",    "1215686261440", "Food Cupboard > Home Baking > Flour"),
-    ("biscuits-all", "1215337554818", None),   # whole Biscuits aisle; savoury shelves dropped in parsing
+    ("beer-all",     "DEPT_ID", BEER_DEPT_ID, None) if BEER_DEPT_ID else
+    ("beer-all",     "AISLE_ID", "1215686251329", "Beer, Wine & Spirits > Beer, Lager & Ales > View All Beer, Lager & Ales"),
+    ("beer-gfshelf", "AISLE_ID", "1215684641138", "Beer, Wine & Spirits > Beer, Lager & Ales > Gluten Free Beer"),
+    ("bread-all",    "AISLE_ID", "1215686354871", "Bakery > Bread & Rolls > Bread"),
+    ("pasta-all",    "AISLE_ID", "1215337189706", "Food Cupboard > Rice, Pasta & Noodles > Pasta"),
+    ("flour-all",    "AISLE_ID", "1215686261440", "Food Cupboard > Home Baking > Flour"),
+    ("biscuits-all", "AISLE_ID", "1215337554818", None),   # whole Biscuits aisle; savoury shelves flagged in parsing
 ]
 
 ATTRIBUTES = ["NAME", "BRAND", "CIN", "PACK_SIZE", "SIZE_DESC", "PRICES.EN", "PROMOS.EN", "REWARDS",
@@ -42,13 +48,13 @@ ATTRIBUTES = ["NAME", "BRAND", "CIN", "PACK_SIZE", "SIZE_DESC", "PRICES.EN", "PR
               "PAGE_TAXONOMY", "START_DATE", "END_DATE", "ICONS", "LABEL"]
 
 
-def payload(aisle_id, page_taxonomy=None, page=0):
+def payload(section_id, page_taxonomy=None, page=0, level="AISLE_ID"):
     now = int(time.time())   # the site's filter excludes products not yet on sale or ended
     filters = (
         f"(STATUS:A OR STATUS:I) AND NOT DISPLAY_ONLINE:false AND NOT UNTRAITED_STORES:{STORE} "
         f"AND (IS_FTO=0 OR PURCHASE_END_DATE_FTO > {now}) "
         f"AND (START_DATE<{now} OR CS_YES=1) AND END_DATE>{now} "
-        f"AND ( PRIMARY_TAXONOMY.AISLE_ID:'{aisle_id}' OR SECONDARY_TAXONOMY.AISLE_ID:{aisle_id} )"
+        f"AND ( PRIMARY_TAXONOMY.{level}:'{section_id}' OR SECONDARY_TAXONOMY.{level}:{section_id} )"
     )
     if page_taxonomy:
         filters += f' AND PAGE_TAXONOMY: "{page_taxonomy}"'
@@ -78,10 +84,10 @@ def post_page(body, retries=2, wait=10):
     return r
 
 
-def fetch_section(name, aisle_id, page_taxonomy, out_dir):
+def fetch_section(name, level, section_id, page_taxonomy, out_dir):
     total, collected, page, n_pages = None, 0, 0, 1
     while page < n_pages and page < MAX_PAGES:
-        r = post_page(payload(aisle_id, page_taxonomy, page))
+        r = post_page(payload(section_id, page_taxonomy, page, level))
         if r.status_code != 200:
             print(f"  {name} page {page + 1}: status {r.status_code}")
             break
@@ -101,6 +107,6 @@ def fetch_section(name, aisle_id, page_taxonomy, out_dir):
 
 def scrape(out_dir):
     summary = []
-    for name, aisle_id, page_taxonomy in SECTIONS:
-        summary.append(fetch_section(name, aisle_id, page_taxonomy, out_dir))
+    for name, level, section_id, page_taxonomy in SECTIONS:
+        summary.append(fetch_section(name, level, section_id, page_taxonomy, out_dir))
     return summary
