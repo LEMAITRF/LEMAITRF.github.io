@@ -1,0 +1,482 @@
+"""
+build_dataset.py - turn every saved raw page into a set of linked CSV tables.
+
+Usage (from the gf-price-tracker folder):   python build_dataset.py
+
+Reads   data/raw/<date>/<retailer>/*.gz      (every date; one run per retailer per day)
+        config/gf_overrides.csv              (optional: hand-checked gluten-free corrections)
+        config/pairs.csv                     (optional: gluten-free / standard matches, made by hand)
+Writes  data/processed/
+          prices.csv           one row per product per day          key: date + product_key
+          offers.csv           one row per offer per product per day
+          products.csv         one row per product                  key: product_key
+          stores.csv           one row per retailer                 key: store_id
+          categories.csv       one row per product type             key: category_id
+          pairs.csv            validated gluten-free / standard matches (from config/pairs.csv)
+          pair_candidates.csv  suggested matches, to help fill in config/pairs.csv
+
+Rerun it whenever new data has arrived; it rebuilds every table from scratch.
+"""
+
+import csv
+import datetime
+import difflib
+import glob
+import gzip
+import json
+import os
+import re
+from collections import Counter, defaultdict
+
+RAW_DIR = os.path.join("data", "raw")
+OUT_DIR = os.path.join("data", "processed")
+OVERRIDES = os.path.join("config", "gf_overrides.csv")
+PAIRS = os.path.join("config", "pairs.csv")
+
+STORES = [
+    {"store_id": "sainsburys", "name": "Sainsbury's",
+     "gf_definition": "Listed under Sainsbury's 'certified gluten free' filter, corrected by hand checks",
+     "method": "Category pages' data requests (Next.js), no cookies"},
+    {"store_id": "waitrose", "name": "Waitrose",
+     "gf_definition": "Listed under Waitrose's 'No Gluten' filter (Suitable for those avoiding gluten), corrected by hand checks",
+     "method": "Waitrose product API (productcontent/browse), no cookies"},
+    {"store_id": "asda", "name": "Asda",
+     "gf_definition": "'Gluten free' lifestyle tag or 'Gluten Free' sticker, corrected by hand checks",
+     "method": "Algolia search index used by asda.com, public search key, no cookies"},
+]
+CATEGORIES = [
+    {"category_id": "bread", "name": "Bread", "comparison_unit": "kg"},
+    {"category_id": "pasta", "name": "Pasta (incl. gnocchi, tagged in subtype)", "comparison_unit": "kg"},
+    {"category_id": "flour", "name": "Flour", "comparison_unit": "kg"},
+    {"category_id": "biscuits", "name": "Sweet biscuits", "comparison_unit": "kg"},
+    {"category_id": "beer", "name": "Beer", "comparison_unit": "litre"},
+]
+KNOWN_CATEGORIES = {c["category_id"] for c in CATEGORIES}
+
+OWN_LABEL = {
+    "sainsburys": r"sainsbury|taste the difference",
+    "waitrose": r"waitrose|\bno\.?\s?1\b|duchy",
+    "asda": r"asda|exceptional|extra special|just essentials",
+}
+GF_NAME = re.compile(r"gluten[ -]?free|\bgf\b", re.I)
+CIDER = re.compile(r"\b(cider|cyder)\b", re.I)
+LOW_ALCOHOL = re.compile(r"0\.0%|0\.5%|alcohol[ -]free|low alcohol|\bzero\b", re.I)
+SAVOURY = re.compile(r"cracker|crispbread|oatcake|rice cake|savoury", re.I)
+SIZE = re.compile(r"(?:(\d+)\s*[x×]\s*)?(\d+(?:\.\d+)?)\s*(kg|g|ml|cl|ltr|litres?|l)\b", re.I)
+ABV = re.compile(r"(\d+(?:\.\d+)?)\s*%")
+
+
+# ---------------------------------------------------------------- helpers
+
+def read_gz(path):
+    with gzip.open(path, "rt", encoding="utf-8") as f:
+        return f.read()
+
+
+def iso_date(value):
+    """ISO string or Unix timestamp -> 'YYYY-MM-DD', or None."""
+    if value in (None, ""):
+        return None
+    if isinstance(value, (int, float)):
+        return datetime.datetime.fromtimestamp(float(value), datetime.timezone.utc).date().isoformat()
+    return str(value)[:10]
+
+
+def money(text):
+    if not text:
+        return None
+    m = re.search(r"£\s*([\d,]+(?:\.\d+)?)", text)
+    if m:
+        return float(m.group(1).replace(",", ""))
+    m = re.search(r"([\d.]+)\s*p\b", text)
+    return float(m.group(1)) / 100 if m else None
+
+
+def pack_size(*texts):
+    """Total pack size in g or ml from text like '4 x 330ml', '400g', '1.5kg', '4X330ML'."""
+    for text in texts:
+        matches = list(SIZE.finditer(str(text or "")))
+        if not matches:
+            continue
+        count, qty, unit = matches[-1].groups()
+        qty = float(qty) * (int(count) if count else 1)
+        unit = unit.lower()
+        if unit == "kg":
+            return qty * 1000, "g"
+        if unit == "g":
+            return qty, "g"
+        if unit == "cl":
+            return qty * 10, "ml"
+        if unit in ("l", "ltr", "litre", "litres"):
+            return qty * 1000, "ml"
+        return qty, "ml"
+    return None, None
+
+
+def per_standard_unit(price, size, unit):
+    """Price per kg (solids) or per litre (liquids), from our own pack size."""
+    if price is None or not size:
+        return None
+    return round(price / (size / 1000), 4)
+
+
+def exclusion(category, name, alcohol_type=None, shelf=None):
+    name = name or ""
+    if category == "beer":
+        if CIDER.search(name) or "cider" in str(alcohol_type or "").lower():
+            return "cider"
+        abv = ABV.search(name)
+        if LOW_ALCOHOL.search(name) or (abv and float(abv.group(1)) <= 0.5):
+            return "low/no alcohol"
+    if category == "biscuits" and (SAVOURY.search(name) or SAVOURY.search(str(shelf or ""))):
+        return "savoury biscuit"
+    return None
+
+
+def section_category(section):
+    return section.split("-")[0]
+
+
+# ---------------------------------------------------------------- Sainsbury's
+
+def sainsburys_products(text):
+    """Yield (product, source) from a saved response; source 'listing' or 'other' (carousels, adverts)."""
+    def walk(obj, in_listing=False):
+        if isinstance(obj, dict):
+            if "sainId" in obj and "product_uid" in obj and "name" in obj:
+                yield obj, ("listing" if in_listing else "other")
+                return
+            listing = in_listing or obj.get("eventName") == "productImpressions"
+            for v in obj.values():
+                yield from walk(v, listing)
+        elif isinstance(obj, list):
+            for v in obj:
+                yield from walk(v, in_listing)
+
+    for line in text.splitlines():
+        _, sep, rest = line.partition(":")
+        if not sep or rest[:1] not in "[{":
+            continue
+        try:
+            data = json.loads(rest)
+        except json.JSONDecodeError:
+            continue
+        yield from walk(data)
+
+
+def parse_sainsburys(path, section):
+    out = []
+    for p, source in sainsburys_products(read_gz(path)):
+        retail = (p.get("retail_price") or {}).get("price")
+        unit_now = p.get("unit_price") or {}
+        unit_reg = p.get("original_unit_price") or unit_now
+        promos = p.get("promotions") or []
+        simple = [pr for pr in promos if pr.get("promo_group") == "simple"]
+        if simple:
+            regular, offer = simple[0].get("original_price"), retail
+            reg_unit, off_unit = unit_reg.get("price"), unit_now.get("price")
+        else:
+            regular, offer, reg_unit, off_unit = retail, None, unit_reg.get("price"), None
+        amount = unit_reg.get("measure_amount")
+        unit = unit_reg.get("measure")
+        unit_label = f"{amount}{unit}" if amount not in (None, 1) and unit else unit
+        out.append({
+            "retailer_product_id": str(p.get("product_uid")),
+            "name": p.get("name"),
+            "brand": None,
+            "size_text": p.get("name"),
+            "source": source,
+            "regular_price": regular, "offer_price": offer,
+            "regular_unit_price_retailer": reg_unit, "offer_unit_price_retailer": off_unit,
+            "unit_retailer": unit_label,
+            "offers": [{"offer_text": pr.get("strap_line"), "offer_type": pr.get("promo_type"),
+                        "member_only": bool(pr.get("is_nectar")),
+                        "offer_start": iso_date(pr.get("start_date")), "offer_end": iso_date(pr.get("end_date"))}
+                       for pr in promos],
+            "gf_signals": {"certified_gf_filter"} if section.endswith("-cgf") and source == "listing" else set(),
+            "alcohol_type": None, "shelf": None,
+        })
+    return out
+
+
+# ---------------------------------------------------------------- Waitrose
+
+def parse_waitrose(path, section):
+    data = json.loads(read_gz(path))
+    out = []
+    for item in data.get("componentsAndProducts", []):
+        p = item.get("searchProduct")
+        if not p:
+            continue
+        current = ((p.get("currentSaleUnitPrice") or {}).get("price") or {}).get("amount")
+        qualifier = p.get("displayPriceQualifier") or ""
+        unit_now = money(qualifier)
+        unit = qualifier.split("/", 1)[1].strip(" )") if "/" in qualifier else None
+        promos = p.get("promotions") or []
+        descriptions = [pr.get("promotionDescription") or "" for pr in promos]
+        was = next((money(d) for d in descriptions if d.lower().startswith("was")), None)
+        if was and current:
+            regular, offer = was, current
+            reg_unit = round(unit_now * was / current, 2) if unit_now else None
+            off_unit = unit_now
+        else:
+            regular, offer, reg_unit, off_unit = current, None, unit_now, None
+        out.append({
+            "retailer_product_id": str(p.get("lineNumber")),
+            "name": p.get("name"),
+            "brand": p.get("brand"),
+            "size_text": p.get("size"),
+            "source": "sponsored" if p.get("sponsored") else "listing",
+            "regular_price": regular, "offer_price": offer,
+            "regular_unit_price_retailer": reg_unit, "offer_unit_price_retailer": off_unit,
+            "unit_retailer": unit,
+            "offers": [{"offer_text": pr.get("promotionDescription"), "offer_type": pr.get("promotionTypeCode"),
+                        "member_only": bool(pr.get("myWaitrosePromotion")),
+                        "offer_start": None, "offer_end": iso_date(pr.get("promotionExpiryDate"))}
+                       for pr in promos],
+            "gf_signals": {"no_gluten_filter"} if "-gf-" in section and not p.get("sponsored") else set(),
+            "alcohol_type": None, "shelf": None,
+        })
+    return out
+
+
+# ---------------------------------------------------------------- Asda
+
+def parse_asda(path, section):
+    data = json.loads(read_gz(path))
+    out = []
+    for h in data.get("hits", []):
+        p = ((h.get("PRICES") or {}).get("EN")) or {}
+        price, was = p.get("PRICE"), p.get("WASPRICE")
+        unit_now = p.get("PRICEPERUOM")
+        formatted = p.get("PRICEPERUOMFORMATTED") or ""
+        unit = formatted.split("/", 1)[1].strip() if "/" in formatted else None
+        price_cut = bool(was and price and was > price)
+        if price_cut:
+            regular, offer = was, price
+            reg_unit = round(unit_now * was / price, 2) if unit_now else None
+            off_unit = unit_now
+        else:
+            regular, offer, reg_unit, off_unit = price, None, unit_now, None
+        promos = h.get("PROMOS")
+        promos = (promos.get("EN") if isinstance(promos, dict) else promos) or []
+        offers = []
+        if price_cut:
+            offers.append({"offer_text": p.get("OFFER") or "Price cut", "offer_type": "PRICE_CUT",
+                           "member_only": False, "offer_start": None, "offer_end": None})
+        offers += [{"offer_text": pr.get("NAME"), "offer_type": f"MULTIBUY_{pr.get('TYPE')}",
+                    "member_only": False, "offer_start": iso_date(pr.get("START_DATE")),
+                    "offer_end": iso_date(pr.get("END_DATE"))} for pr in promos]
+
+        signals = set()
+        if any("gluten free" in str(x).lower() for x in (h.get("LIFESTYLES") or [])):
+            signals.add("lifestyle_tag")
+        if "Gluten Free" in [i.get("ICON_NAME") for i in (h.get("ICONS") or [])]:
+            signals.add("gf_sticker")
+        ni = h.get("NUTRITIONAL_INFO") if isinstance(h.get("NUTRITIONAL_INFO"), dict) else {}
+        if str(ni.get("NoGluten")) == "1":
+            signals.add("no_gluten_attribute")      # evidence only: rejected as a definition
+        if section.endswith("-gfshelf"):
+            signals.add("gf_shelf")                 # evidence only
+        tax = h.get("PRIMARY_TAXONOMY")
+        tax = (tax[0] if isinstance(tax, list) and tax else tax) or {}
+
+        out.append({
+            "retailer_product_id": str(h.get("CIN")),
+            "name": h.get("NAME"),
+            "brand": h.get("BRAND"),
+            "size_text": h.get("PACK_SIZE") or h.get("SIZE_DESC"),
+            "source": "sponsored" if h.get("IS_SPONSORED") else "listing",
+            "regular_price": regular, "offer_price": offer,
+            "regular_unit_price_retailer": reg_unit, "offer_unit_price_retailer": off_unit,
+            "unit_retailer": unit,
+            "offers": offers,
+            "gf_signals": signals,
+            "alcohol_type": h.get("ALCOHOL_TYPE"),
+            "shelf": tax.get("SHELF_NAME") if isinstance(tax, dict) else None,
+        })
+    return out
+
+
+PARSERS = {"sainsburys": parse_sainsburys, "waitrose": parse_waitrose, "asda": parse_asda}
+GF_RULES = {   # which signals make a product gluten-free at each retailer (before hand-check overrides)
+    "sainsburys": {"certified_gf_filter"},
+    "waitrose": {"no_gluten_filter"},
+    "asda": {"lifestyle_tag", "gf_sticker"},
+}
+
+
+# ---------------------------------------------------------------- main
+
+def pick_runs(date_dir):
+    """One folder per retailer per day: the latest run (folders like 'asda-1643' come after 'asda')."""
+    runs = defaultdict(list)
+    for folder in os.listdir(date_dir):
+        if os.path.isdir(os.path.join(date_dir, folder)):
+            runs[folder.split("-")[0]].append(folder)
+    return {store: sorted(folders, key=lambda f: (f != store, f))[-1] for store, folders in runs.items()}
+
+
+def write_csv(name, rows, fields):
+    path = os.path.join(OUT_DIR, name)
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
+        w.writeheader()
+        w.writerows(rows)
+    print(f"  {name}: {len(rows)} rows")
+
+
+def main():
+    os.makedirs(OUT_DIR, exist_ok=True)
+    prices, offers = {}, {}
+    product_obs = defaultdict(list)          # product_key -> list of (date, observation, category)
+
+    dates = sorted(d for d in os.listdir(RAW_DIR) if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d))
+    print(f"Reading {len(dates)} dates: {dates[0] if dates else '-'} to {dates[-1] if dates else '-'}")
+    for date in dates:
+        date_dir = os.path.join(RAW_DIR, date)
+        for store, folder in pick_runs(date_dir).items():
+            if store not in PARSERS:
+                continue
+            for path in sorted(glob.glob(os.path.join(date_dir, folder, "*.gz"))):
+                section = os.path.basename(path).rsplit("-p", 1)[0]
+                category = section_category(section)
+                for obs in PARSERS[store](path, section):
+                    if not obs["retailer_product_id"] or obs["retailer_product_id"] == "None":
+                        continue
+                    key = f"{store}:{obs['retailer_product_id']}"
+                    product_obs[key].append((date, obs, category))
+                    pk = (date, key)
+                    # one price row per product per day; prefer the main list over carousels/adverts
+                    rank = {"listing": 0, "other": 1, "sponsored": 2}.get(obs["source"], 3)
+                    if pk not in prices or rank < prices[pk]["_rank"]:
+                        prices[pk] = {"date": date, "product_key": key, "store_id": store, "_rank": rank,
+                                      "source": obs["source"], "run": folder, **{k: obs[k] for k in (
+                                          "regular_price", "offer_price", "regular_unit_price_retailer",
+                                          "offer_unit_price_retailer", "unit_retailer")},
+                                      "on_offer": bool(obs["offers"]) or obs["offer_price"] is not None}
+                        for o in obs["offers"]:
+                            offers[(date, key, o["offer_text"])] = {"date": date, "product_key": key,
+                                                                    "store_id": store, **o}
+
+    # ---- products: one row per product, from its most recent observation + all gluten-free evidence
+    overrides = {}
+    if os.path.exists(OVERRIDES):
+        with open(OVERRIDES, newline="", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                overrides[f"{r['retailer'].strip()}:{str(r['product_id']).strip()}"] = r
+    products = []
+    for key, observations in product_obs.items():
+        store = key.split(":", 1)[0]
+        date, latest, _ = max(observations, key=lambda t: t[0])
+        cats = Counter(c for _, _, c in observations if c in KNOWN_CATEGORIES)
+        category = cats.most_common(1)[0][0] if cats else "other"
+        signals = set().union(*(o["gf_signals"] for _, o, _ in observations))
+        name_says_gf = bool(GF_NAME.search(latest["name"] or ""))
+        is_gf = bool(signals & GF_RULES[store])
+        override = overrides.get(key)
+        if override:
+            is_gf = override["override"].strip().lower() == "gf"
+        size, size_unit = pack_size(latest["size_text"], latest["name"])
+        excluded = exclusion(category, latest["name"], latest["alcohol_type"], latest["shelf"])
+        listed = any(o["source"] == "listing" for _, o, _ in observations)
+        asda_split = store == "asda" and len(signals & {"lifestyle_tag", "gf_sticker"}) == 1
+        abv = ABV.search(latest["name"] or "") if category == "beer" else None
+        brand_text = f"{latest['brand'] or ''} {latest['name'] or ''}"
+        products.append({
+            "product_key": key, "store_id": store, "retailer_product_id": key.split(":", 1)[1],
+            "name": latest["name"], "brand": latest["brand"],
+            "own_label": bool(re.search(OWN_LABEL[store], brand_text, re.I)),
+            "category_id": category,
+            "subtype": "gnocchi" if "gnocchi" in (latest["name"] or "").lower() else None,
+            "pack_size": size, "pack_unit": size_unit,
+            "abv": float(abv.group(1)) if abv else None,
+            "is_gf": is_gf,
+            "gf_evidence": ";".join(sorted(signals | ({"name"} if name_says_gf else set()))),
+            "gf_override": override["reason"] if override else None,
+            # flag for a hand check: name and status disagree, or Asda's two signals disagree
+            "gf_needs_check": (not override) and (not excluded) and (name_says_gf != is_gf or asda_split),
+            "exclude_reason": excluded,
+            "seen_in_listing": listed,
+            "first_seen": min(d for d, _, _ in observations), "last_seen": date,
+            "days_observed": len({d for d, _, _ in observations}),
+        })
+    by_key = {p["product_key"]: p for p in products}
+
+    # ---- add per-kg / per-litre prices from our own pack sizes
+    for row in prices.values():
+        p = by_key[row["product_key"]]
+        row["regular_price_per_std_unit"] = per_standard_unit(row["regular_price"], p["pack_size"], p["pack_unit"])
+        row["offer_price_per_std_unit"] = per_standard_unit(row["offer_price"], p["pack_size"], p["pack_unit"])
+
+    # ---- pairs: validate the hand-made list
+    pairs = []
+    if os.path.exists(PAIRS):
+        with open(PAIRS, newline="", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                gf, std = by_key.get(r["gf_product_key"]), by_key.get(r["std_product_key"])
+                problems = []
+                if not gf: problems.append("gf product not found")
+                elif not gf["is_gf"]: problems.append("gf product is not gluten-free")
+                if not std: problems.append("standard product not found")
+                elif std["is_gf"]: problems.append("standard product is gluten-free")
+                if gf and std and gf["category_id"] != std["category_id"]: problems.append("different categories")
+                if gf and std and gf["store_id"] != std["store_id"]: problems.append("different stores")
+                pairs.append({**r, "valid": not problems, "problems": "; ".join(problems)})
+
+    # ---- pair candidates: for each GF product, the 3 most similar standard products in the same store and category
+    def clean(n):
+        return re.sub(r"gluten[ -]?free|free from|\bgf\b", " ", (n or "").lower())
+    candidates = []
+    pool = defaultdict(list)
+    for p in products:
+        if not p["is_gf"] and not p["exclude_reason"] and p["seen_in_listing"]:
+            pool[(p["store_id"], p["category_id"], p["subtype"])].append(p)
+    for g in products:
+        if not g["is_gf"] or g["exclude_reason"] or not g["seen_in_listing"]:
+            continue
+        scored = []
+        for s in pool[(g["store_id"], g["category_id"], g["subtype"])]:
+            score = difflib.SequenceMatcher(None, clean(g["name"]), clean(s["name"])).ratio()
+            if g["brand"] and s["brand"] and g["brand"].lower() == s["brand"].lower():
+                score += 0.3
+            if g["own_label"] and s["own_label"]:
+                score += 0.2
+            if g["pack_size"] and s["pack_size"] and g["pack_unit"] == s["pack_unit"]:
+                score -= min(abs(g["pack_size"] - s["pack_size"]) / max(g["pack_size"], s["pack_size"]), 1) * 0.2
+            scored.append((score, s))
+        for rank, (score, s) in enumerate(sorted(scored, key=lambda t: -t[0])[:3], 1):
+            candidates.append({"gf_product_key": g["product_key"], "gf_name": g["name"], "rank": rank,
+                               "std_product_key": s["product_key"], "std_name": s["name"],
+                               "score": round(score, 3), "store_id": g["store_id"], "category_id": g["category_id"]})
+
+    # ---- write
+    print(f"Writing to {OUT_DIR}/")
+    price_rows = sorted(prices.values(), key=lambda r: (r["date"], r["product_key"]))
+    write_csv("prices.csv", price_rows, [
+        "date", "product_key", "store_id", "regular_price", "offer_price", "on_offer",
+        "regular_price_per_std_unit", "offer_price_per_std_unit",
+        "regular_unit_price_retailer", "offer_unit_price_retailer", "unit_retailer", "source", "run"])
+    write_csv("offers.csv", sorted(offers.values(), key=lambda r: (r["date"], r["product_key"])), [
+        "date", "product_key", "store_id", "offer_text", "offer_type", "member_only", "offer_start", "offer_end"])
+    write_csv("products.csv", sorted(products, key=lambda r: r["product_key"]), [
+        "product_key", "store_id", "retailer_product_id", "name", "brand", "own_label", "category_id",
+        "subtype", "pack_size", "pack_unit", "abv", "is_gf", "gf_evidence", "gf_override", "gf_needs_check",
+        "exclude_reason", "seen_in_listing", "first_seen", "last_seen", "days_observed"])
+    write_csv("stores.csv", STORES, ["store_id", "name", "gf_definition", "method"])
+    write_csv("categories.csv", CATEGORIES, ["category_id", "name", "comparison_unit"])
+    write_csv("pairs.csv", pairs, ["pair_id", "gf_product_key", "std_product_key", "match_basis", "notes",
+                                   "valid", "problems"])
+    write_csv("pair_candidates.csv", candidates, ["store_id", "category_id", "gf_product_key", "gf_name", "rank",
+                                                  "std_product_key", "std_name", "score"])
+
+    gf = Counter((p["store_id"], p["category_id"]) for p in products if p["is_gf"] and not p["exclude_reason"])
+    print("\nGluten-free products (after exclusions) by store and category:")
+    for (store, cat), n in sorted(gf.items()):
+        print(f"  {store:11} {cat:9} {n}")
+    print(f"Products needing a hand check (name and status, or Asda's two signals, disagree): "
+          f"{sum(p['gf_needs_check'] for p in products)}")
+
+
+if __name__ == "__main__":
+    main()
