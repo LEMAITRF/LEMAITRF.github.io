@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-26",
+  "started_utc": "2026-12-26T12:59:38+00:00",
+  "retailers": {
+    "sainsburys": {
+      "status": "incomplete",
+      "out_dir": "data/raw/2026-12-26/sainsburys-1259",
+      "incomplete_sections": [
+        "beer-all",
+        "beer-cgf",
+        "biscuits-all",
+        "biscuits-cgf",
+        "bread-all",
+        "bread-cgf",
+        "flour-all",
+        "flour-cgf",
+        "pasta-all",
+        "pasta-cgf"
+      ],
+      "sections": [
+        {
+          "section": "beer-all",
+          "collected": 0,
+          "collected_incl_carousels": 0,
+          "site_total": null,
+          "shortfall": null,
+          "ended_naturally": false,
+          "last_status": 403,
+          "complete": false
+        },
+        {
+          "section": "beer-cgf",
+          "collected": 0,
+          "collected_incl_carousels": 0,
+          "site_total": null,
+          "shortfall": null,
+          "ended_naturally": false,
+          "last_status": 403,
+          "complete": false
+        },
+        {
+          "section": "biscuits-all",
+          "collected": 0,
+          "collected_incl_carousels": 0,
+          "site_total": null,
+          "shortfall": null,
+          "ended_naturally": false,
+          "last_status": 403,
+          "complete": false
+        },
+        {
+          "section": "biscuits-cgf",
+          "collected": 0,
+          "collected_incl_carousels": 0,
+          "site_total": null,
+          "shortfall": null,
+          "ended_naturally": false,
+          "last_status": 403,
+          "complete": false
+        },
+        {
+          "section": "bread-all",
+          "collected": 0,
+          "collected_incl_carousels": 0,
+          "site_total": null,
+          "shortfall": null,
+          "ended_naturally": false,
+          "last_status": 403,
+          "complete": false
+        },
+        {
+          "section": "bread-cgf",
+          "collected": 0,
+          "collected_incl_carousels": 0,
+          "site_total": null,
+          "shortfall": null,
+          "ended_naturally": false,
+          "last_status": 403,
+          "complete": false
+        },
+        {
+          "section": "flour-all",
+          "collected": 0,
+          "collected_incl_carousels": 0,
+          "site_total": null,
+          "shortfall": null,
+          "ended_naturally": false,
+          "last_status": 403,
+          "complete": false
+        },
+        {
+          "section": "flour-cgf",
+          "collected": 0,
+          "collected_incl_carousels": 0,
+          "site_total": null,
+          "shortfall": null,
+          "ended_naturally": false,
+          "last_status": 403,
+          "complete": false
+        },
+        {
+          "section": "pasta-all",
+          "collected": 0,
+          "collected_incl_carousels": 0,
+          "site_total": null,
+          "shortfall": null,
+          "ended_naturally": false,
+          "last_status": 403,
+          "complete": false
+        },
+        {
+          "section": "pasta-cgf",
+          "collected": 0,
+          "collected_incl_carousels": 0,
+          "site_total": null,
+          "shortfall": null,
+          "ended_naturally": false,
+          "last_status": 403,
+          "complete": false
+        }
+      ]
+    },
+    "waitrose": {
+      "status": "ok",
+      "out_dir": "data/raw/2026-12-26/waitrose-1303",
+      "incomplete_sections": [],
+      "sections": [
+        {
+          "section": "bread-all-300121",
+          "collected": 99,
+          "site_total": 98,
+          "complete": true
+        },
+        {
+          "section": "bread-gf-300121",
+          "collected": 9,
+          "site_total": 9,
+          "complete": true
+        },
+        {
+          "section": "pasta-all-300704",
+          "collected": 58,
+          "site_total": 58,
+          "complete": true
+        },
+        {
+          "section": "pasta-gf-300704",
+          "collected": 6,
+          "site_total": 6,
+          "complete": true
+        },
+        {
+          "section": "flour-all-300720",
+          "collected": 64,
+          "site_total": 63,
+          "complete": true
+        },
+        {
+          "section": "flour-gf-300720",
+          "collected": 10,
+          "site_total": 10,
+          "complete": true
+        },
+        {
+          "section": "beer-all-300469",
+          "collected": 321,
+          "site_total": 320,
+          "complete": true
+        },
+        {
+          "section": "beer-gf-300469",
+          "collected": 26,
+          "site_total": 25,
+          "complete": true
+        },
+        {
+          "section": "biscuits-all-300680",
+          "collected": 98,
+          "site_total": 98,
+          "complete": true
+        },
+        {
+          "section": "biscuits-gf-300680",
+          "collected": 9,
+          "site_total": 9,
+          "complete": true
+        },
+        {
+          "section": "biscuits-all-300679",
+          "collected": 36,
+          "site_total": 36,
+          "complete": true
+        },
+        {
+          "section": "biscuits-gf-300679",
+          "collected": 0,
+          "site_total": 0,
+          "complete": true
+        },
+        {
+          "section": "biscuits-all-347064",
+          "collected": 109,
+          "site_total": 108,
+          "complete": true
+        },
+        {
+          "section": "biscuits-gf-347064",
+          "collected": 5,
+          "site_total": 5,
+          "complete": true
+        },
+        {
+          "section": "biscuits-all-347077",
+          "collected": 44,
+          "site_total": 44,
+          "complete": true
+        },
+        {
+          "section": "biscuits-gf-347077",
+          "collected": 30,
+          "site_total": 30,
+          "complete": true
+        },
+        {
+          "section": "biscuits-all-300684",
+          "collected": 20,
+          "site_total": 20,
+          "complete": true
+        },
+        {
+          "section": "biscuits-gf-300684",
+          "collected": 4,
+          "site_total": 4,
+          "complete": true
+        },
+        {
+          "section": "biscuits-all-301112",
+          "collected": 5,
+          "site_total": 5,
+          "complete": true
+        },
+        {
+          "section": "biscuits-gf-301112",
+          "collected": 0,
+          "site_total": 0,
+          "complete": true
+        },
+        {
+          "section": "biscuits-all-264176",
+          "collected": 23,
+          "site_total": 23,
+          "complete": true
+        },
+        {
+          "section": "biscuits-gf-264176",
+          "collected": 1,
+          "site_total": 1,
+          "complete": true
+        },
+        {
+          "section": "biscuits-all-240177",
+          "collected": 7,
+          "site_total": 7,
+          "complete": true
+        },
+        {
+          "section": "biscuits-gf-240177",
+          "collected": 0,
+          "site_total": 0,
+          "complete": true
+        }
+      ]
+    },
+    "asda": {
+      "status": "ok",
+      "out_dir": "data/raw/2026-12-26/asda-1304",
+      "incomplete_sections": [],
+      "sections": [
+        {
+          "section": "beer-all",
+          "collected": 408,
+          "site_total": 408,
+          "complete": true
+        },
+        {
+          "section": "beer-gfshelf",
+          "collected": 22,
+          "site_total": 22,
+          "complete": true
+        },
+        {
+          "section": "bread-all",
+          "collected": 215,
+          "site_total": 215,
+          "complete": true
+        },
+        {
+          "section": "pasta-all",
+          "collected": 78,
+          "site_total": 78,
+          "complete": true
+        },
+        {
+          "section": "flour-all",
+          "collected": 41,
+          "site_total": 41,
+          "complete": true
+        },
+        {
+          "section": "biscuits-all",
+          "collected": 535,
+          "site_total": 535,
+          "complete": true
+        }
+      ]
+    }
+  },
+  "finished_utc": "2026-12-26T13:04:26+00:00"
+}
