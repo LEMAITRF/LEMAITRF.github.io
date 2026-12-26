@@ -30,17 +30,20 @@ MAX_PAGES = 10
 # Asda's "View All Beer, Lager & Ales" page turned out not to contain every beer (e.g. Peroni Nastro
 # Azzurro is listed elsewhere in Beer, Lager & Ales). Set BEER_DEPT_ID to the DEPT_ID of
 # "Beer, Lager & Ales" to fetch the whole department instead; while it is None, the old page is used.
-BEER_DEPT_ID = None
+BEER_DEPT_ID = "1215345814764"   # Beer, Lager & Ales (408 products vs 117 on "View All")
 
 # (name, taxonomy level, ID, page taxonomy or None)
 SECTIONS = [
     ("beer-all",     "DEPT_ID", BEER_DEPT_ID, None) if BEER_DEPT_ID else
     ("beer-all",     "AISLE_ID", "1215686251329", "Beer, Wine & Spirits > Beer, Lager & Ales > View All Beer, Lager & Ales"),
     ("beer-gfshelf", "AISLE_ID", "1215684641138", "Beer, Wine & Spirits > Beer, Lager & Ales > Gluten Free Beer"),
-    ("bread-all",    "AISLE_ID", "1215686354871", "Bakery > Bread & Rolls > Bread"),
+    # Whole departments where gluten-free products are filed outside the main aisle
+    # (e.g. Schar Farmhouse Seeded under "Wholemeal & Seeded Rolls", Free From cookies under
+    # "Gluten Free Food & Drink"). Rolls, cereal bars, crackers etc. are flagged in parsing.
+    ("bread-all",    "DEPT_ID",  "1215686354847", None),   # Bread & Rolls (215 products)
     ("pasta-all",    "AISLE_ID", "1215337189706", "Food Cupboard > Rice, Pasta & Noodles > Pasta"),
     ("flour-all",    "AISLE_ID", "1215686261440", "Food Cupboard > Home Baking > Flour"),
-    ("biscuits-all", "AISLE_ID", "1215337554818", None),   # whole Biscuits aisle; savoury shelves flagged in parsing
+    ("biscuits-all", "DEPT_ID",  "1215686353224", None),   # Biscuits (535 products)
 ]
 
 ATTRIBUTES = ["NAME", "BRAND", "CIN", "PACK_SIZE", "SIZE_DESC", "PRICES.EN", "PROMOS.EN", "REWARDS",

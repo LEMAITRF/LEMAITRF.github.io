@@ -4,7 +4,7 @@ build_dataset.py - turn every saved raw page into a set of linked CSV tables.
 Usage (from the gf-price-tracker folder):   python build_dataset.py
 
 Reads   data/raw/<date>/<retailer>/*.gz      (every date; one run per retailer per day)
-        config/gf_overrides.csv              (optional: hand-checked gluten-free corrections)
+        config/gf_overrides.csv              (optional: hand-checked corrections; override = gf, not_gf or exclude)
         config/pairs.csv                     (optional: gluten-free / standard matches, made by hand)
 Writes  data/processed/
           prices.csv           one row per product per day          key: date + product_key
@@ -35,13 +35,13 @@ PAIRS = os.path.join("config", "pairs.csv")
 
 STORES = [
     {"store_id": "sainsburys", "name": "Sainsbury's",
-     "gf_definition": "Listed under Sainsbury's 'certified gluten free' filter, corrected by hand checks",
+     "gf_definition": "Sainsbury's 'certified gluten free' filter, or a gluten-free claim on the product; corrected by hand checks",
      "method": "Category pages' data requests (Next.js), no cookies"},
     {"store_id": "waitrose", "name": "Waitrose",
-     "gf_definition": "Listed under Waitrose's 'No Gluten' filter (Suitable for those avoiding gluten), corrected by hand checks",
+     "gf_definition": "Waitrose's 'No Gluten' filter (Suitable for those avoiding gluten), or a gluten-free claim on the product; corrected by hand checks",
      "method": "Waitrose product API (productcontent/browse), no cookies"},
     {"store_id": "asda", "name": "Asda",
-     "gf_definition": "'Gluten free' lifestyle tag or 'Gluten Free' sticker, corrected by hand checks",
+     "gf_definition": "'Gluten free' lifestyle tag or 'Gluten Free' sticker, or a gluten-free claim on the product; corrected by hand checks",
      "method": "Algolia search index used by asda.com, public search key, no cookies"},
 ]
 CATEGORIES = [
@@ -58,7 +58,24 @@ OWN_LABEL = {
     "waitrose": r"waitrose|\bno\.?\s?1\b|duchy",
     "asda": r"asda|exceptional|extra special|just essentials",
 }
-GF_NAME = re.compile(r"gluten[ -]?free|\bgf\b", re.I)
+GF_NAME = re.compile(r"gluten[ -]?free|free from gluten|\bw?gf\b", re.I)
+# Brands that make only gluten-free products (brands that make both, e.g. Warburtons, are not listed)
+GF_BRANDS = re.compile(r"sch[aä]r|\bgenius\b|\bpromise\b|juvela|glutafin|\bbfree\b|newburn|lazy day|rhythm ?108", re.I)
+# Scope: products listed in a category that aren't what the category compares
+NOT_BISCUIT = re.compile(r"\bbars?\b|flapjack|protein ball|kit ?kat|chocolate squares|\bsweets\b|madeleine|"
+                         r"mini rolls|cake bar", re.I)
+# Asda aisles inside the Biscuits department that are outside the biscuit comparison
+ASDA_NOT_BISCUIT_AISLES = {"cereal bars", "crackers & rice cakes", "crackers", "on the go breakfast",
+                           "baby snacks (under 12 months)", "toddler snacks (12+ months)", "kids snacks (3+ years)",
+                           "multipack chocolate", "sharing crisps", "sharing chocolate bars", "cake bars & mini rolls",
+                           "protein bars & snacks", "sports nutrition", "european breads & croissants"}
+NOT_LOAF = re.compile(r"\brolls?\b|\bbuns?\b|\bthins\b|bagels?|\bbaps?\b|hot dog|\bwraps?\b|pitta|flatbread|"
+                      r"\bnaans?\b|croissant|crumpet|english muffin|pancake|teacake|crumpets", re.I)
+NOT_FLOUR = re.compile(r"\byeast\b|baking powder|bicarbonate|cream of tartar", re.I)
+# Single-ingredient flours from grains/pulses without gluten: no wheat-flour equivalent to compare with
+NATURALLY_GF_FLOUR = re.compile(r"corn ?flour|maize|gram flour|chickpea|ground rice|rice flour|coconut flour|"
+                                r"almond flour|ground almond|buckwheat|tapioca|potato (flour|starch)|oat flour|teff|arrowroot", re.I)
+NOT_BEER = re.compile(r"ginger beer|pouring device|\bdevice\b|\bglass(es)?\b|gift set", re.I)
 CIDER = re.compile(r"\b(cider|cyder)\b", re.I)
 LOW_ALCOHOL = re.compile(r"0\.0%|0\.5%|alcohol[ -]free|low alcohol|\bzero\b", re.I)
 SAVOURY = re.compile(r"cracker|crispbread|oatcake|rice cake|savoury", re.I)
@@ -120,9 +137,11 @@ def per_standard_unit(price, size, unit):
     return round(price / (size / 1000), 4)
 
 
-def exclusion(category, name, alcohol_type=None, shelf=None):
+def exclusion(category, name, alcohol_type=None, shelf=None, aisle=None):
     name = name or ""
     if category == "beer":
+        if NOT_BEER.search(name):
+            return "not beer"
         if CIDER.search(name) or "cider" in str(alcohol_type or "").lower():
             return "cider"
         abv = ABV.search(name)
@@ -130,6 +149,16 @@ def exclusion(category, name, alcohol_type=None, shelf=None):
             return "low/no alcohol"
     if category == "biscuits" and (SAVOURY.search(name) or SAVOURY.search(str(shelf or ""))):
         return "savoury biscuit"
+    if category == "biscuits" and str(aisle or "").lower() in ASDA_NOT_BISCUIT_AISLES:
+        return f"not a biscuit (Asda aisle: {aisle})"
+    if category == "bread" and NOT_LOAF.search(name):
+        return "not a loaf (rolls, buns, wraps etc.)"
+    if category == "biscuits" and NOT_BISCUIT.search(name):
+        return "not a biscuit (bar, flapjack, confectionery)"
+    if category == "flour" and NOT_FLOUR.search(name):
+        return "not flour"
+    if category == "flour" and NATURALLY_GF_FLOUR.search(name):
+        return "naturally gluten-free flour (no wheat equivalent)"
     return None
 
 
@@ -194,7 +223,7 @@ def parse_sainsburys(path, section):
                         "offer_start": iso_date(pr.get("start_date")), "offer_end": iso_date(pr.get("end_date"))}
                        for pr in promos],
             "gf_signals": {"certified_gf_filter"} if section.endswith("-cgf") and source == "listing" else set(),
-            "alcohol_type": None, "shelf": None,
+            "alcohol_type": None, "shelf": None, "aisle": None,
         })
     return out
 
@@ -235,7 +264,7 @@ def parse_waitrose(path, section):
                         "offer_start": None, "offer_end": iso_date(pr.get("promotionExpiryDate"))}
                        for pr in promos],
             "gf_signals": {"no_gluten_filter"} if "-gf-" in section and not p.get("sponsored") else set(),
-            "alcohol_type": None, "shelf": None,
+            "alcohol_type": None, "shelf": None, "aisle": None,
         })
     return out
 
@@ -294,6 +323,7 @@ def parse_asda(path, section):
             "gf_signals": signals,
             "alcohol_type": h.get("ALCOHOL_TYPE"),
             "shelf": tax.get("SHELF_NAME") if isinstance(tax, dict) else None,
+            "aisle": tax.get("AISLE_NAME") if isinstance(tax, dict) else None,
         })
     return out
 
@@ -372,13 +402,25 @@ def main():
         cats = Counter(c for _, _, c in observations if c in KNOWN_CATEGORIES)
         category = cats.most_common(1)[0][0] if cats else "other"
         signals = set().union(*(o["gf_signals"] for _, o, _ in observations))
-        name_says_gf = bool(GF_NAME.search(latest["name"] or ""))
-        is_gf = bool(signals & GF_RULES[store])
+        name_says_gf = bool(GF_NAME.search(latest["name"] or "") or GF_NAME.search(latest["brand"] or "")
+                            or GF_BRANDS.search(f"{latest['brand'] or ''} {latest['name'] or ''}"))
+        # Gluten-free if the retailer tags it OR the product itself claims to be gluten-free (a
+        # "gluten free" claim is only legal at <=20mg/kg gluten in the UK; dedicated gluten-free brands
+        # count as a claim). Retailer filters missed claimed products (e.g. Schar at Waitrose).
+        is_gf = bool(signals & GF_RULES[store]) or name_says_gf
+        if category == "beer":
+            # Retailer tags on beer proved unreliable (stouts, porters, lagers brewed with barley were
+            # tagged), so for beer only the product's own gluten-free claim counts.
+            is_gf = name_says_gf
         override = overrides.get(key)
-        if override:
-            is_gf = override["override"].strip().lower() == "gf"
+        verdict = override["override"].strip().lower() if override else None
+        if verdict in ("gf", "not_gf"):
+            is_gf = verdict == "gf"
         size, size_unit = pack_size(latest["size_text"], latest["name"])
-        excluded = exclusion(category, latest["name"], latest["alcohol_type"], latest["shelf"])
+        excluded = exclusion(category, latest["name"], latest["alcohol_type"], latest["shelf"], latest.get("aisle"))
+        if verdict == "exclude":
+            excluded = "excluded by hand: " + (override.get("reason") or "")
+
         listed = any(o["source"] == "listing" for _, o, _ in observations)
         asda_split = store == "asda" and len(signals & {"lifestyle_tag", "gf_sticker"}) == 1
         abv = ABV.search(latest["name"] or "") if category == "beer" else None
@@ -388,7 +430,9 @@ def main():
             "name": latest["name"], "brand": latest["brand"],
             "own_label": bool(re.search(OWN_LABEL[store], brand_text, re.I)),
             "category_id": category,
-            "subtype": "gnocchi" if "gnocchi" in (latest["name"] or "").lower() else None,
+            "subtype": ("gnocchi" if "gnocchi" in (latest["name"] or "").lower()
+                        else "legume pasta" if category == "pasta" and re.search(r"lentil|chickpea|pea\b|bean|edamame", latest["name"] or "", re.I)
+                        else None),
             "pack_size": size, "pack_unit": size_unit,
             "abv": float(abv.group(1)) if abv else None,
             "is_gf": is_gf,
