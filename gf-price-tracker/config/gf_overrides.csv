@@ -1,1 +1,28 @@
 retailer,product_id,product_name,override,reason,checked_on
+asda,5892374,The Bakery Wholemeal Toastie Thick Sliced 800g,not_gf,contains wheat,2026-12-26
+asda,9137877,Exceptional Multigrain Loaf 800g,not_gf,contains wheat,2026-12-26
+waitrose,055041,Waitrose Wholemeal Farmhouse 800g,not_gf,contains wheat,2026-12-26
+asda,5364088,Prewett's Chocoful 5 x 20g,exclude,chocolate snack bar not a biscuit,2026-12-26
+asda,9168679,Eat Natural Protein Peanuts Almonds Salted Caramel 3x40g,exclude,snack bar not a biscuit,2026-12-26
+asda,9203783,Eat Natural Almond & Apricot Yoghurt Coating 3x40g,exclude,snack bar not a biscuit,2026-12-26
+asda,9247846,Nairn's Caramelised Biscuit 170g,gf,checked: labelled gluten free,2026-12-26
+sainsburys,8220547,Nairn's Caramelised Biscuit 170g,gf,checked: labelled gluten free,2026-12-26
+sainsburys,8263264,Nairn's 45g Mini Choc Chip Bakes Biscuits,gf,checked: labelled gluten free,2026-12-26
+waitrose,932588,Nairn's Mini Choc Chip Bakes,gf,checked: labelled gluten free,2026-12-26
+sainsburys,8196757,Rummo Spaghetti No 3 400g,gf,checked: labelled gluten free,2026-12-26
+sainsburys,8196884,Rummo Mezzi Rigatoni No 51 400g,gf,checked: labelled gluten free,2026-12-26
+sainsburys,8212387,Crave Pink Cheetahs 100g,gf,checked: gluten-free cream-filled wafers (biscuit),2026-12-26
+asda,7517271,Virtuous Aromatic Session IPA 440ml,not_gf,product page: contains gluten; tagged gluten-free by Asda,2026-12-16
+asda,9394844,Bear Polar Beer 440ml,not_gf,product page: contains gluten; on Asda Gluten Free Beer shelf,2026-12-16
+asda,9351033,WGF Farmhouse Tiger 360g,gf,checked: Warburtons Gluten Free sticker,2026-12-26
+asda,9353328,WGF Farmhouse Seeded 360g,gf,checked: Warburtons Gluten Free sticker,2026-12-26
+asda,9331988,Pastificio Liguori Spaghetti with Brown Rice and Corn 400g,gf,checked: brown rice and corn pasta labelled gluten free,2026-12-26
+asda,9334762,Pastificio Liguori Penne Rigate with Brown Rice and Corn 400g,gf,checked: brown rice and corn pasta labelled gluten free,2026-12-26
+asda,9334795,Pastificio Liguori Fusilli with Brown Rice and Corn 400g,gf,checked: brown rice and corn pasta labelled gluten free,2026-12-26
+sainsburys,7967268,Sainsbury's Red Lentil Penne Pasta 250g,gf,checked: lentil pasta labelled gluten free,2026-12-26
+sainsburys,7967294,Sainsbury's Brown Rice Fusilli Pasta 250g,gf,checked: rice pasta labelled gluten free,2026-12-26
+sainsburys,8254240,Vitto Freefrom Oat Mezzi Rigatoni Pasta 400g,gf,checked: certified gluten-free oats,2026-12-26
+asda,4242133,Nairn's Fruit Oat Biscuit Breaks 160g,gf,checked: labelled gluten free,2026-12-26
+asda,4617436,Nairn's Chocolate Chip Oat Biscuit Breaks 160g,gf,checked: labelled gluten free,2026-12-26
+asda,5132899,Nairn's Stem Ginger Oat Biscuit Breaks 160g,gf,checked: labelled gluten free,2026-12-26
+asda,9350866,Nairn's Mini Choc Chip Bakes 45g,gf,same product confirmed gluten free at Sainsbury's and Waitrose,2026-12-26

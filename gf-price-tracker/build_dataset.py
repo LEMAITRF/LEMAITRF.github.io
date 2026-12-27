@@ -63,7 +63,10 @@ GF_NAME = re.compile(r"gluten[ -]?free|free from gluten|\bw?gf\b", re.I)
 GF_BRANDS = re.compile(r"sch[aä]r|\bgenius\b|\bpromise\b|juvela|glutafin|\bbfree\b|newburn|lazy day|rhythm ?108", re.I)
 # Scope: products listed in a category that aren't what the category compares
 NOT_BISCUIT = re.compile(r"\bbars?\b|flapjack|protein ball|kit ?kat|chocolate squares|\bsweets\b|madeleine|"
-                         r"mini rolls|cake bar", re.I)
+                         r"mini rolls|cake bar|breakfast bakes|macaroon", re.I)
+# Snack-bar brands whose products in biscuit sections are bars, even when the name doesn't say so
+SNACK_BAR_BRANDS = re.compile(r"\bkind\b|eat natural|\bnakd\b|\btrek\b|nature valley|\bbounce\b|"
+                              r"deliciously ella|bio ?& ?me|\bgraze\b", re.I)
 # Asda aisles inside the Biscuits department that are outside the biscuit comparison
 ASDA_NOT_BISCUIT_AISLES = {"cereal bars", "crackers & rice cakes", "crackers", "on the go breakfast",
                            "baby snacks (under 12 months)", "toddler snacks (12+ months)", "kids snacks (3+ years)",
@@ -78,7 +81,7 @@ NATURALLY_GF_FLOUR = re.compile(r"corn ?flour|maize|gram flour|chickpea|ground r
 NOT_BEER = re.compile(r"ginger beer|pouring device|\bdevice\b|\bglass(es)?\b|gift set", re.I)
 CIDER = re.compile(r"\b(cider|cyder)\b", re.I)
 LOW_ALCOHOL = re.compile(r"0\.0%|0\.5%|alcohol[ -]free|low alcohol|\bzero\b", re.I)
-SAVOURY = re.compile(r"cracker|crispbread|oatcake|rice cake|savoury", re.I)
+SAVOURY = re.compile(r"cracker|crispbread|oatcake|rice cake|savoury|flatbread", re.I)
 SIZE = re.compile(r"(?:(\d+)\s*[x×]\s*)?(\d+(?:\.\d+)?)\s*(kg|g|ml|cl|ltr|litres?|l)\b", re.I)
 ABV = re.compile(r"(\d+(?:\.\d+)?)\s*%")
 
@@ -137,7 +140,7 @@ def per_standard_unit(price, size, unit):
     return round(price / (size / 1000), 4)
 
 
-def exclusion(category, name, alcohol_type=None, shelf=None, aisle=None):
+def exclusion(category, name, alcohol_type=None, shelf=None, aisle=None, brand=None):
     name = name or ""
     if category == "beer":
         if NOT_BEER.search(name):
@@ -153,6 +156,8 @@ def exclusion(category, name, alcohol_type=None, shelf=None, aisle=None):
         return f"not a biscuit (Asda aisle: {aisle})"
     if category == "bread" and NOT_LOAF.search(name):
         return "not a loaf (rolls, buns, wraps etc.)"
+    if category == "biscuits" and SNACK_BAR_BRANDS.search(f"{brand or ''} {name}"):
+        return "not a biscuit (snack-bar brand)"
     if category == "biscuits" and NOT_BISCUIT.search(name):
         return "not a biscuit (bar, flapjack, confectionery)"
     if category == "flour" and NOT_FLOUR.search(name):
@@ -339,12 +344,17 @@ GF_RULES = {   # which signals make a product gluten-free at each retailer (befo
 # ---------------------------------------------------------------- main
 
 def pick_runs(date_dir):
-    """One folder per retailer per day: the latest run (folders like 'asda-1643' come after 'asda')."""
+    """One folder per retailer per day. With several runs on a day, use the one that saved the most
+    pages, so a later run that was blocked part-way never replaces a complete earlier one; on a tie,
+    the latest run (folders like 'asda-1643' come after 'asda')."""
     runs = defaultdict(list)
     for folder in os.listdir(date_dir):
-        if os.path.isdir(os.path.join(date_dir, folder)):
-            runs[folder.split("-")[0]].append(folder)
-    return {store: sorted(folders, key=lambda f: (f != store, f))[-1] for store, folders in runs.items()}
+        path = os.path.join(date_dir, folder)
+        if os.path.isdir(path):
+            n_pages = len(glob.glob(os.path.join(path, "*.gz")))
+            if n_pages:
+                runs[folder.split("-")[0]].append((n_pages, folder != folder.split("-")[0], folder))
+    return {store: max(options)[2] for store, options in runs.items()}
 
 
 def write_csv(name, rows, fields):
@@ -417,7 +427,8 @@ def main():
         if verdict in ("gf", "not_gf"):
             is_gf = verdict == "gf"
         size, size_unit = pack_size(latest["size_text"], latest["name"])
-        excluded = exclusion(category, latest["name"], latest["alcohol_type"], latest["shelf"], latest.get("aisle"))
+        excluded = exclusion(category, latest["name"], latest["alcohol_type"], latest["shelf"], latest.get("aisle"),
+                             latest["brand"])
         if verdict == "exclude":
             excluded = "excluded by hand: " + (override.get("reason") or "")
 
