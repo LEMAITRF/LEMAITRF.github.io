@@ -1,0 +1,1151 @@
+date,category,source,product_id,product_name,regular_price,regular_unit_price,unit,on_offer,offer_price,offer_unit_price,offer_nectar_only,offer_text,offer_type,offer_start,offer_end
+2026-12-15,beer-all,listing,7376852,Stella 18 x 440ml Artois Premium Lager Beer Cans,18.5,2.34,ltr,True,12.0,1.52,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-04T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8262705,Rakusen's of Yorkshire 150g Ginger Biscuits,2.15,14.33,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8224720,Milky Way Milk Chocolate Crispy Rolls 22.5g,0.75,32.61,kg,True,,,False,Meal Deal for £3.95 | Meal Deal for £7.00 | Meal Deal for £5.50,MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X,2026-11-02T00:00:00Z,2027-11-02T00:00:00Z
+2026-12-15,biscuits-all,listing,8278541,Lotte Pepero 47g Original Chocolate,1.0,21.28,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8262703,Rakusen's of Yorkshire 200g Digestive Wholemeal Biscuits,2.3,11.5,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,7783517,Sainsbury's Free From Chocolate Chip Cookies 150g,1.7,11.33,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,7783494,Sainsbury's Free From Ginger Crunch Cookies 150g,1.7,11.33,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8265072,Sainsbury's Free From 75g Mini Chocolate Chip Star Biscuit,1.5,20.0,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8232267,Sainsbury's Free From 166g Digestive Chocolate,2.0,12.05,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8234041,Sainsbury's Free From 250g Shortbread Rounds,3.5,14.0,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8232269,Sainsbury's Free From Digestive Biscuits 188g,2.0,10.64,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8187995,Sainsbury's Free From Bourbon Creams 150g,1.5,10.0,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8189119,Sainsbury's Free From Custard Creams 125g,1.5,12.0,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,7783467,"Sainsbury's Free From Triple Chocolate Cookies, Taste the Difference 150g",2.75,18.33,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,7791920,Sainsbury's Free From 32g Gingerbread Snowman Biscuit,1.1,34.38,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,7854977,McVitie's Gluten Free Hobnobs Original Biscuits 150g,1.8,12.0,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8249385,Arnott's Tim Tam 7 x Gluten Free Original Chocolatey Biscuits 150g,3.5,23.33,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,7854984,McVitie's Gluten Free Chocolate Hobnobs 150g,2.75,18.33,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8212387,Crave Pink Cheetahs 100g,2.25,22.5,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8263264,Nairn's 45g Mini Choc Chip Bakes Biscuits,1.0,22.22,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8028408,Schär 100g Spekulatius Gluten Free Biscuits,1.7,17.0,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8152263,Schär Gluten Free Wafer Pocket 50g,1.15,23.0,kg,True,0.95,19.0,True,Buy 1 for .95,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-cgf,listing,7783471,"Sainsbury's Free From Oat & Sultana Cookies, Taste the Difference 150g",2.75,18.33,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8265076,Sainsbury's Free From 150g White Chocolate & Gingerbread Cookies,2.75,18.33,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7648347,Trek Cocoa Oat Protein Flapjack 50g,1.85,37.0,kg,True,,,False,Meal Deal for £5.50 | Meal Deal for £3.95 | Meal Deal for £7.00,MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X,2026-11-02T00:00:00Z,2027-11-02T00:00:00Z
+2026-12-15,biscuits-cgf,listing,8267140,Schär 200g Gluten Free Savoiardi,4.0,20.0,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8185351,Sainsbury's Free From Cookies & Cream Biscuits 160g,1.75,10.94,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8152420,Rhythm 108 Vegan Hazelnut Chocolate Praline Biscuit Share Bag 135g,3.0,22.22,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8160765,"Sainsbury's Free From 150g Ginger & Chocolate Tiffin Traybake, Taste the Difference",3.5,23.33,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8197167,Sainsbury's Free From Shortbread 160g,1.9,11.88,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8061353,Walker's Gluten Free Shortbread Rounds x9 140g,2.5,17.86,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,7507401,Lazy Day Foods Millionaire's Shortbread 150g,2.8,0.56,ea,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,7510732,Schar Gluten Free Chocolate Fingers 150g,2.75,18.33,kg,True,2.25,15.0,True,Buy 1 for 2.25,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8002001,Trek Salted Caramel Protein Flapjack 50g,1.85,37.0,kg,True,,,False,Meal Deal for £7.00 | Meal Deal for £3.95 | Meal Deal for £5.50,MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X,2026-11-02T00:00:00Z,2027-11-02T00:00:00Z
+2026-12-15,biscuits-all,listing,8224722,Twix Chocolate & Caramel Crispy Rolls 22.5g,0.75,32.47,kg,True,,,False,Meal Deal for £5.50 | Meal Deal for £3.95 | Meal Deal for £7.00,MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X,2026-11-02T00:00:00Z,2027-11-02T00:00:00Z
+2026-12-15,biscuits-all,listing,8235418,Schär Maxi Break Milk Chocolate 38g,1.55,39.74,kg,True,1.2,30.77,True,Buy 1 for 1.2,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8232040,"McVitie's Digestive Pink Raspberry & Cream Flavour, Limited Edition 232g",2.25,9.7,kg,True,1.85,7.98,True,Buy 1 for 1.85,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8259209,Walker's 125g Chocolate & Caramel Wee Chunkies Shortbread,2.5,20.0,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8185651,Schär Maxi Sorrisi 250g,3.35,13.4,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8268436,Fox's Favourites Crunch Creams 200g Chocolate & Vanilla Flavour Biscuits,1.5,7.5,kg,True,1.0,5.0,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8190121,Jammie Dodgers 50g Giant Raspberry Flavour Biscuit,1.0,20.0,kg,True,,,False,Meal Deal for £5.50 | Meal Deal for £3.95 | Meal Deal for £7.00,MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X,2026-11-02T00:00:00Z,2027-11-02T00:00:00Z
+2026-12-15,biscuits-all,listing,8188334,Rhythm108 Chocolate & Salted Caramel Biscuits 135g,3.0,22.22,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8268401,McVitie's Moments 150g Milk Chocolate Dipped Shortcake Biscuits,1.5,10.0,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8269158,McVitie's 165g Jaffa Cookies,2.5,15.72,kg,True,1.75,11.0,True,Buy 1 for 1.75,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8271466,Walker's 250g Festive Shortbread Assortment Tin,9.0,36.0,kg,True,8.0,32.0,True,Buy 1 for 8,SIMPLE_FIXED_PRICE,2026-12-09T00:00:00Z,2026-12-24T00:00:00Z
+2026-12-15,biscuits-all,listing,8259051,Walker's 125g Triple Chocolate Wee Chunkies Shortbread,2.5,20.0,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7977032,"Oreo Original 440g Vanilla Yard Stick Sandwich Biscuits, Limited Edition",4.0,9.09,kg,True,3.25,7.39,True,Buy 1 for 3.25,SIMPLE_FIXED_PRICE,2026-12-11T00:00:00Z,2026-12-25T00:00:00Z
+2026-12-15,biscuits-all,listing,8171002,Loacker Classic Double Choc 90g,1.35,15.0,kg,True,1.0,11.11,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8267708,Sainsbury's Free From 250g Mini Chocolate Chip Shortbreads,8.0,32.0,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8201049,Cadbury Snack Shortcake Chocolate Biscuit 40g,0.85,21.25,kg,True,,,False,Meal Deal for £5.50 | Meal Deal for £7.00 | Meal Deal for £3.95,MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X,2026-11-02T00:00:00Z,2027-11-02T00:00:00Z
+2026-12-15,biscuits-all,listing,8154400,Cadbury Dairy Milk Fingers Salted Caramel Flavour Biscuits 114g,2.25,19.74,kg,True,1.25,10.97,True,Buy 1 for 1.25,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-cgf,listing,8251310,Sainsbury's Free From 141g Caramelised Biscuits,1.75,12.41,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8267793,Reese's 3 x 21g Milk Chocolate & Peanut Butter Trio Cups,1.5,23.81,kg,True,,,False,Meal Deal for £5.50 | Meal Deal for £7.00 | Meal Deal for £3.95,MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X,2026-11-02T00:00:00Z,2027-11-02T00:00:00Z
+2026-12-15,biscuits-all,listing,8254675,KitKat 29g F1 Car Figure Chocolate Bar,1.0,34.48,kg,True,,,False,Meal Deal for £7.00 | Meal Deal for £5.50 | Meal Deal for £3.95,MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X,2026-11-02T00:00:00Z,2027-11-02T00:00:00Z
+2026-12-15,biscuits-all,listing,8262145,Orion 6 x 39g Choco Pie with Marshmallow Filling,3.0,12.82,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8091858,Britannia Good Day Butter Cookies 216g,1.5,6.94,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8236453,McVitie's Club Layers Orange 39g,0.9,22.78,kg,True,,,False,Meal Deal for £5.50 | Meal Deal for £3.95 | Meal Deal for £7.00,MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X,2026-11-02T00:00:00Z,2027-11-02T00:00:00Z
+2026-12-15,biscuits-all,listing,8031503,Mikado Milk Chocolate Biscuits 39g,1.25,32.05,kg,True,,,False,Meal Deal for £5.50 | Meal Deal for £7.00 | Meal Deal for £3.95,MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X,2026-11-02T00:00:00Z,2027-11-02T00:00:00Z
+2026-12-15,biscuits-all,listing,8203763,Ritter Sport 100g Butter Biscuit Milk Chocolate Bar,1.9,19.0,kg,True,,,False,Meal Deal for £3.95 | Meal Deal for £5.50 | Meal Deal for £7.00,MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X,2026-11-02T00:00:00Z,2027-11-02T00:00:00Z
+2026-12-15,biscuits-all,listing,8198920,Organix 135g Banana Bread Biscuits 36+ Months Kids Snacks,2.65,19.63,kg,True,2.3,17.04,True,Buy 1 for 2.3,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8257441,McVitie's 100g Milk Chocolate Digestive Biscuits,1.2,12.0,kg,True,,,False,Meal Deal for £3.95 | Meal Deal for £5.50 | Meal Deal for £7.00,MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X,2026-11-02T00:00:00Z,2027-11-02T00:00:00Z
+2026-12-15,biscuits-all,listing,8267791,Reese's 59g White Peanut Butter Trio Cups,1.5,25.42,kg,True,,,False,Meal Deal for £3.95 | Meal Deal for £5.50 | Meal Deal for £7.00,MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X,2026-11-02T00:00:00Z,2027-11-02T00:00:00Z
+2026-12-15,biscuits-all,listing,8234310,KitKat Chunky Duo Salted Caramel Chocolate Bar 68g,1.4,20.59,kg,True,,,False,Meal Deal for £3.95 | Meal Deal for £5.50 | Meal Deal for £7.00,MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X,2026-11-02T00:00:00Z,2027-11-02T00:00:00Z
+2026-12-15,biscuits-all,listing,8221266,White Rabbit Gluten Free Italian Almond Biscotti 150g,2.95,19.67,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8251113,Oreo 66g Original Vanilla Sandwich Biscuit Snack Pack,0.85,12.88,kg,True,,,False,Meal Deal for £7.00 | Meal Deal for £5.50 | Meal Deal for £3.95,MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X,2026-11-02T00:00:00Z,2027-11-02T00:00:00Z
+2026-12-15,biscuits-all,listing,8236834,McVitie's Jaffa Cakes Original Chocolate Biscuits Singles 44g,0.85,19.32,kg,True,,,False,Meal Deal for £5.50 | Meal Deal for £3.95 | Meal Deal for £7.00,MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X,2026-11-02T00:00:00Z,2027-11-02T00:00:00Z
+2026-12-15,biscuits-all,listing,8251034,Sainsbury's Free From 5 x Confetti Cookies 135g,2.5,18.52,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8257777,McVitie's 90g the Original Digestives Biscuits,1.0,11.11,kg,True,,,False,Meal Deal for £5.50 | Meal Deal for £7.00 | Meal Deal for £3.95,MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X,2026-11-02T00:00:00Z,2027-11-02T00:00:00Z
+2026-12-15,biscuits-all,listing,8269544,Fox's Chocolatey 122g Indulgent Creams Matcha Biscuits,3.0,24.59,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8231786,Schär 6 x 35g Gluten Free Cinnamon Soft Cookies,2.7,12.86,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8220547,Nairn's Caramelised Biscuit 170g,2.2,12.94,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8045452,Rhythm108 Swiss Chocolate Peanut Butter Soft Baked Filled Cookie 50g,1.5,30.0,kg,True,,,False,Meal Deal for £3.95 | Meal Deal for £5.50 | Meal Deal for £7.00,MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X,2026-11-02T00:00:00Z,2027-11-02T00:00:00Z
+2026-12-15,bread-all,listing,2690483,Warburtons Soft Sliced White Rolls x12,1.95,0.16,ea,False,,,,,,,
+2026-12-15,bread-all,listing,8041303,"Sainsbury's Bake at Home Stonebaked White Pave Rolls, Taste the Difference x4 300g",2.15,0.54,ea,True,,,True,Buy any 2 for £3.00 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-10-31T00:00:00Z,2027-04-26T23:00:00Z
+2026-12-15,bread-all,listing,8088958,Warburtons Danish Lighter Wholemeal Bread 400g,1.25,3.13,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7981509,Black Sheep Craft Tiger Bloomer Bread 800g,2.15,2.69,kg,False,,,,,,,
+2026-12-15,bread-all,listing,2753355,Hovis Granary Thick Sliced Bread 400g,1.3,3.25,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8041308,"Sainsbury's Bake at Home Stonebaked White Baguettes, Taste the Difference x2 250g",2.15,1.08,ea,True,,,True,Buy any 2 for £3.00 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-10-31T00:00:00Z,2027-04-26T23:00:00Z
+2026-12-15,bread-all,listing,8144404,Sainsbury's Thick Lightly Seeded Bread 800g,0.85,1.06,kg,False,,,,,,,
+2026-12-15,bread-all,listing,6528103,Kingsmill Soft Medium Sliced White Bread 800g,1.35,1.69,kg,False,,,,,,,
+2026-12-15,bread-all,listing,2300757,Hovis Medium Sliced Wholemeal Bread 800g,1.5,1.88,kg,False,,,,,,,
+2026-12-15,bread-all,listing,2046136,Warburtons Medium Sliced White Bread 800g,1.4,1.75,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7758944,"Sainsbury's Multiseed Loaf Bread, Taste the Difference 800g",1.7,2.13,kg,False,,,,,,,
+2026-12-15,bread-all,listing,315289,Sainsbury's Thick Sliced Wholemeal Bread 800g,0.79,0.99,kg,False,,,,,,,
+2026-12-15,bread-all,listing,6528198,Kingsmill Thick Sliced 50/50 Bread 800g,1.35,1.69,kg,False,,,,,,,
+2026-12-15,bread-all,listing,2362847,Hovis Granary Medium Sliced Bread 800g,2.1,2.63,kg,True,1.8,2.25,True,Buy 1 for 1.8,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,bread-all,listing,7972367,"Sainsbury's Wholemeal Sourdough Half Bloomer Bread, Taste the Difference 400g",2.0,5.0,kg,True,1.5,3.75,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-11-04T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,bread-all,listing,7585546,Hovis Seed Sensations Seven Seeds Medium Sliced Seeded Bread 400g,1.2,3.0,kg,True,1.0,2.5,True,Buy 1 for 1,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,bread-all,listing,7961735,"Sainsbury's Soft Multiseed Wholemeal Bread, Taste the Difference 430g",1.5,3.49,kg,False,,,,,,,
+2026-12-15,bread-all,listing,2315386,Hovis Thick Sliced Wholemeal Bread 800g,1.5,1.88,kg,False,,,,,,,
+2026-12-15,bread-all,listing,6528105,Kingsmill Soft White Bread Thick 800g,1.35,1.69,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7758559,"Sainsbury's Multiseed Bread, Taste the Difference 400g",1.4,3.5,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7897123,Sainsbury's Wholemeal Bread Medium 400g,0.65,1.63,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7715038,"Sainsbury's 400g Sourdough Pave Bread, Taste the Difference",2.25,5.63,kg,False,,,,,,,
+2026-12-15,bread-all,listing,6528110,Kingsmill Tasty Medium Wholemeal Bread 800g,1.35,1.69,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7973008,"Sainsbury's 400g Ancient Grain Pave Bread, Taste the Difference",2.5,6.25,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8173450,Jason's Recipe No 06 Majestic Malted Straight Up Sourdough Bread 450g,2.3,5.11,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7738662,"Sainsbury's 400g San Francisco Style Sourdough Bread, Taste the Difference",2.25,5.63,kg,False,,,,,,,
+2026-12-15,bread-all,listing,6767562,"Sainsbury's 400g Kalamata Olive Bloomer Bread, Taste the Difference",2.25,5.63,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7844456,Allinson's The Champion Medium Sliced Wholemeal Bread 650g,2.0,3.08,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7715028,"Sainsbury's 400g Pain De Campagne Bread, Taste the Difference",2.25,5.63,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8173448,Jason's Sourdough Superb Sprouted Grains Bread 450g,2.3,5.11,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8190875,"Sainsbury's Tiger Loaf Bread, Taste the Difference 800g",1.8,2.25,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7714537,Warburtons Premium Old English White Bread 400g,1.9,4.75,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8144090,Sainsbury's Medium Both in One Bread 800g,0.79,0.99,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8262017,Sainsbury's 200g Mini Star Vanilla Flavoured Biscuits Snowman Tin,6.0,30.0,kg,True,4.5,22.5,True,Save 25% with Nectar | Save 25% with Nectar,SIMPLE_FIXED_PRICE | SIMPLE_FIXED_PRICE,2026-12-10T00:00:00Z,2026-12-24T00:00:00Z
+2026-12-15,bread-all,listing,3375532,Warburtons Soft Farmhouse Medium Sliced Bread 400g,1.3,3.25,kg,False,,,,,,,
+2026-12-15,bread-all,listing,2682273,Warburtons Lighter Medium Sliced Danish White Bread 400g,1.3,3.25,kg,False,,,,,,,
+2026-12-15,bread-all,listing,3067161,Hovis Soft Medium Sliced White Bread 800g,1.4,1.75,kg,False,,,,,,,
+2026-12-15,bread-all,listing,3236048,Warburtons Soft Farmhouse Thick Sliced White Bread 800g,1.65,2.06,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,7648347,Trek Cocoa Oat Protein Flapjack 50g,1.85,37.0,kg,True,,,False,Meal Deal for £5.50 | Meal Deal for £3.95 | Meal Deal for £7.00,MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X,2026-11-02T00:00:00Z,2027-11-02T00:00:00Z
+2026-12-15,biscuits-cgf,listing,8002001,Trek Salted Caramel Protein Flapjack 50g,1.85,37.0,kg,True,,,False,Meal Deal for £7.00 | Meal Deal for £3.95 | Meal Deal for £5.50,MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X,2026-11-02T00:00:00Z,2027-11-02T00:00:00Z
+2026-12-15,biscuits-cgf,listing,8235418,Schär Maxi Break Milk Chocolate 38g,1.55,39.74,kg,True,1.2,30.77,True,Buy 1 for 1.2,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-cgf,listing,8221266,White Rabbit Gluten Free Italian Almond Biscotti 150g,2.95,19.67,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7583476,Hovis Seed Sensations Seven Seeds Medium Sliced Seeded Bread 800g,2.0,2.5,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8251034,Sainsbury's Free From 5 x Confetti Cookies 135g,2.5,18.52,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8185651,Schär Maxi Sorrisi 250g,3.35,13.4,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8188334,Rhythm108 Chocolate & Salted Caramel Biscuits 135g,3.0,22.22,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8267708,Sainsbury's Free From 250g Mini Chocolate Chip Shortbreads,8.0,32.0,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8265074,"Sainsbury's Free From 150g Festive Shortbread, Taste the Difference",2.75,18.33,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8245544,Rhythm 108 Pistachio Biscuits 135g,3.5,25.93,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8154182,Sainsbury's Free From Chocolate Chips 100g,1.7,17.0,kg,False,,,,,,,
+2026-12-15,biscuits-cgf,listing,8254675,KitKat 29g F1 Car Figure Chocolate Bar,1.0,34.48,kg,True,,,False,Meal Deal for £7.00 | Meal Deal for £5.50 | Meal Deal for £3.95,MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X,2026-11-02T00:00:00Z,2027-11-02T00:00:00Z
+2026-12-15,bread-all,listing,8260988,"New York Bakery Co. Bagels, Sourdough x5",2.2,0.44,ea,False,,,,,,,
+2026-12-15,bread-all,listing,7158190,Sainsbury's Toastie Thick Sliced White Bread 800g,0.79,0.99,kg,False,,,,,,,
+2026-12-15,bread-all,listing,2048178,Warburtons Medium Sliced Wholemeal Bread 400g,0.95,2.38,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8127550,Jason's Sourdough Grains & Seeds Ciabatt Bread,2.3,3.97,kg,False,,,,,,,
+2026-12-15,bread-all,listing,2046518,Warburtons Medium Wholemeal Bread 800g,1.35,1.69,kg,False,,,,,,,
+2026-12-15,bread-all,listing,2682112,Warburtons Toastie Thick Sliced White Bread 400g,0.95,2.38,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7972372,"Sainsbury's Seeded Sourdough Loaf Bread, Taste the Difference 400g",2.0,5.0,kg,True,1.5,3.75,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-11-04T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,bread-all,listing,7957320,Warburtons Soft Tiger Bloomer Bread 600g,1.7,2.83,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8127556,Jason's Sourdough White Ciabattin Bread 580g,2.3,3.97,kg,False,,,,,,,
+2026-12-15,bread-all,listing,6528180,Kingsmill Medium Sliced 50/50 Bread 800g,1.35,1.69,kg,False,,,,,,,
+2026-12-15,bread-all,listing,3463505,Warburtons Thick Sliced Seeded Bread 800g,1.9,2.38,kg,False,,,,,,,
+2026-12-15,bread-all,listing,1318180,"Sainsbury's Soft Multiseed Farmhouse Thick Sliced Wholemeal Bread, Taste the Difference 800g",1.8,2.25,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7820324,"Sainsbury's Sourdough Medium Sliced White Bread, Taste the Difference 400g",2.0,5.0,kg,True,1.5,3.75,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-11-04T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,bread-all,listing,14137,Sainsbury's Soft Medium Sliced White Bread 800g,0.79,0.99,kg,False,,,,,,,
+2026-12-15,bread-all,listing,280457,Sainsbury's Medium Sliced Wholemeal Bread 800g,0.79,0.99,kg,False,,,,,,,
+2026-12-15,bread-all,listing,1344899,Sainsbury's Bake at Home White Baguettes x2,1.6,0.8,ea,True,,,True,Buy any 2 for £2.00 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-04-02T23:00:00Z,2027-04-26T23:00:00Z
+2026-12-15,bread-all,listing,2256481,Warburtons Toastie Thick Sliced White Bread 800g,1.4,1.75,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8127552,Jason's Sourdough The Great White Bread 450g,2.3,5.11,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7758505,"Sainsbury's French Stonebaked White Baguette, Taste the Difference",1.8,4.5,kg,True,1.5,3.75,True,Buy 1 for 1.5,SIMPLE_FIXED_PRICE,2026-11-25T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8265074,"Sainsbury's Free From 150g Festive Shortbread, Taste the Difference",2.75,18.33,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8204507,Maryland 200g Cookies White Chocolate Chip,1.7,8.5,kg,True,1.0,5.0,True,Buy 1 for 1,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8142870,McVitie's Penguin Orange Biscuit Bar 7 x 24.6g,2.0,11.61,kg,True,1.25,7.26,True,Buy 1 for 1.25,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8030944,Cadbury Fingers White Chocolate Covered Biscuits 114g,2.25,19.74,kg,True,1.25,10.97,True,Buy 1 for 1.25,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8262677,Jammie Dodgers Minis 6 x 20g Cherry Flavour Multipack Biscuits,1.5,12.5,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8268432,Maryland S'Wich 150g Terry's Chocolate Orange Flavoured Cookies,1.7,11.33,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8174828,Thomas Fudge's 6 Dark Chocolate Florentines,3.25,21.67,kg,True,2.75,18.34,True,Buy 1 for 2.75,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,6313196,Organix Gingerbread Men Biscuits Toddler Snacks 12 months+ 135g,2.65,19.63,kg,True,2.3,17.04,True,Buy 1 for 2.3,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8230545,Jammie Dodgers 140g Cherry Flavour Biscuits,1.0,7.14,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8236816,McVitie's Penguin Caramel Flavour Bars 7 x 24.6g,2.0,11.61,kg,True,1.25,7.26,True,Buy 1 for 1.25,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,7791920,Sainsbury's Free From 32g Gingerbread Snowman Biscuit,1.1,34.38,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8212078,Arnott's Tim Tam 9 x Chewy Caramel Chocolatey Biscuit Bars 175g,2.5,14.29,kg,True,1.5,8.57,True,Buy 1 for 1.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8190223,Border Dark Chocolate Raspberry 150g,2.25,15.0,kg,True,1.5,10.0,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,7854977,McVitie's Gluten Free Hobnobs Original Biscuits 150g,1.8,12.0,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7450266,Sainsbury's Multigrain Melba Toast 100g,1.35,13.5,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8268279,Mr Kipling 4 x Custard Cream Whirls Cakes,1.8,0.45,ea,False,,,,,,,
+2026-12-15,biscuits-all,listing,8249385,Arnott's Tim Tam 7 x Gluten Free Original Chocolatey Biscuits 150g,3.5,23.33,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8238131,Walker's 6 x 25g Wee Shorties Mini Choc Chip Shortbread,2.15,14.33,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8250081,Loacker 90g Classic Vanilla Wafers,1.35,15.0,kg,True,1.0,11.11,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8166344,McVitie's 239g Jaffa Tree Christmas Original Biscuits Cakes & Jonuts,3.0,12.55,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8220940,KitKat Salted Caramel Chocolate Sharing Bar 99g,2.0,20.2,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8240358,McVitie's Hobnobs Milk Chocolate Flavour Chips Oaty Cookies 155g,1.75,11.29,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8257128,McVitie's 250g Jaffa Cakes Digestive Biscuits,2.25,9.0,kg,True,1.85,7.4,True,Buy 1 for 1.85,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8230689,"Sainsbury's Pistachio & Milk Chocolate Cookies, Taste the Difference 200g",2.95,14.75,kg,True,2.25,11.25,True,Buy 1 for 2.25,SIMPLE_FIXED_PRICE,2026-12-03T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8190001,Arden & Amici Almond Cantuccini 180g,2.65,14.72,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8248929,Go Ahead 4 x 43.6g Banana Crispy Fruit Slices Multipack Snack Bars,1.5,8.6,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8265372,Nairn's 170g Gluten Free Decadent Dark Chocolate & Cherry Chunky Oat Biscuit Breaks,2.5,14.71,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8230637,Sainsbury's All Butter Double Chocolate Shortbread 175g,1.65,9.43,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7752239,Fox's 275g Biscuits Festive Favourites Biscuit Selection,5.4,19.64,kg,True,3.5,12.73,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8230842,KitKat 2 Finger Mocha Flavour Chocolate Biscuit Bars Multipack 8 x 20.7g,2.2,13.29,kg,True,1.6,9.67,True,Buy 1 for 1.6,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8240188,Thomas Fudge's 228g Mixed Florentine Selection Biscuits,6.5,28.51,kg,True,6.0,26.32,True,Buy 1 for 6,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2026-12-25T00:00:00Z
+2026-12-15,biscuits-all,listing,8196751,Nairn's 235g Gluten Free Savoury Biscuit Selection,4.0,17.02,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8230669,"Sainsbury's 250g Mini Chocolate Chip Shortbread, Taste the Difference",8.0,32.0,kg,True,6.0,24.0,True,Save 25% with Nectar | Save 25% with Nectar,SIMPLE_FIXED_PRICE | SIMPLE_FIXED_PRICE,2026-11-25T00:00:00Z,2026-12-24T00:00:00Z
+2026-12-15,biscuits-all,listing,7955598,Organix Jammie Monsters Biscuits Toddler Snacks Multipack 18 months+ 8x8g,2.85,44.53,kg,True,2.5,39.06,True,Buy 1 for 2.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8246334,Lu Le Petit 100g Chocolat Dark Chocolate Biscuits,2.25,22.5,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7955664,Sainsbury's Oat & Sultana Cookies 200g,1.45,7.25,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8233230,Arnott's Tim Tam Extra Chocolaty Biscuits 200g,2.5,12.5,kg,True,1.5,7.5,True,Buy 1 for 1.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,7843112,Fox's 105g Chocolatey Biscuits Viennese Milk Chocolate Dipped Fingers,2.5,23.81,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8194027,LU Le Petit Cookie with Chunky Rich Chocolate Chips 184g,2.25,12.23,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8205109,Sainsbury's Lighter Ginger Snaps 250g,0.65,2.6,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8170974,Bahlsen Choco Leibniz Orange 111g,2.25,20.27,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8254942,Sainsbury's 200g Cheese Selection Biscuits,2.75,13.75,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8230846,KitKat 2 Finger Caramel Chocolate Biscuit Bar Multipack 8 x 20.7g,2.2,13.29,kg,True,1.6,9.67,True,Buy 1 for 1.6,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8222554,"Sainsbury's Lemon Scottish Shortbread Fingers, Taste the Difference 160g",2.6,16.25,kg,True,2.15,13.44,True,Buy 1 for 2.15,SIMPLE_FIXED_PRICE,2026-12-03T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,7241410,Organix Farm Animal Biscuits Toddler Snacks 12 months+ 100g,2.25,22.5,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8182751,Bahlsen Pick Up Choco & Milk Chocolate Biscuit Bars x5,2.0,14.29,kg,True,1.25,8.93,True,Buy 1 for 1.25,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8164504,Fox's 180g Chocolatey Biscuits Millionaire's Chocolate Cookies,2.5,13.89,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7956796,McVitie's Hobnobs Milk Choc Jumbo Pack Biscuits 431g,3.5,8.12,kg,True,2.25,5.22,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8202206,KitKat 230.5g F1 Collection Selection Box,4.5,19.23,kg,True,3.0,12.82,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-02T00:00:00Z,2026-12-25T00:00:00Z
+2026-12-15,biscuits-all,listing,8170525,McVitie's Jaffa Cakes Original Raspberry Flavour Biscuits x10 110g,1.5,13.64,kg,True,1.0,9.09,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,pasta-cgf,listing,7976784,"Sainsbury's Free From Linguine, Taste the Difference 400g",2.15,5.38,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8232269,Sainsbury's Free From Digestive Biscuits 188g,2.0,10.64,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7854984,McVitie's Gluten Free Chocolate Hobnobs 150g,2.75,18.33,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7735291,Sainsbury's Chocolate Chunk Cookies 200g,1.45,7.25,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7802070,Loacker Napolitaner Wafer 90g,1.35,15.0,kg,True,1.0,11.11,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,7707190,Border Lemon Drizzle Melts 150g,2.25,15.0,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7783467,"Sainsbury's Free From Triple Chocolate Cookies, Taste the Difference 150g",2.75,18.33,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8189119,Sainsbury's Free From Custard Creams 125g,1.5,12.0,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8161099,McVitie's Penguin Mint Biscuit Bar 7 x 24.6g,2.0,11.61,kg,True,1.25,7.26,True,Buy 1 for 1.25,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8182547,Pick Up Salted Caramel 5x28g,2.0,14.29,kg,True,1.25,8.93,True,Buy 1 for 1.25,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,7900138,Siro Vanilla Sugar Free Wafer Biscuits 260g,1.55,5.96,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7647256,Nairn's Biscuit Break Oat & Fruit 160g,2.25,14.06,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,6435402,"Sainsbury's Belgian Chocolate & Hazelnut Cookies, Taste the Difference 200g",2.95,14.75,kg,True,2.25,11.25,True,Buy 1 for 2.25,SIMPLE_FIXED_PRICE,2026-12-03T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8253942,Sainsbury's 300g Chocolate Chip Oaty Biscuits,1.3,4.33,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8187995,Sainsbury's Free From Bourbon Creams 150g,1.5,10.0,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8101821,Fox's 200g Biscuits Ginger Crunch Creams,1.5,7.5,kg,True,1.0,5.0,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8269435,Oreo Mini 110g Crunchy Sandwich Cookies,1.25,11.36,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7900145,Siro Oaty Sugar Free Biscuits 300g,1.55,5.17,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8268393,McVitie's Victoria 245g Our Classic Biscuit Selection,3.5,14.29,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8070582,Nairn's Chocolate Orange Oat Biscuits 200g,1.75,8.75,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8100973,LU Le Petit Biscotte Crunchy Cinnamon Brown Sugar Biscuits 200g,2.25,11.25,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8190005,Arden & Amici 140g Soft Amaretti,2.65,18.93,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8173418,Thomas Fudge's 6 Milk Chocolate Florentines,3.25,23.21,kg,True,2.75,19.64,True,Buy 1 for 2.75,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8263264,Nairn's 45g Mini Choc Chip Bakes Biscuits,1.0,22.22,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8028408,Schär 100g Spekulatius Gluten Free Biscuits,1.7,17.0,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8257138,McVitie's 5 x 23g Iced Gems Chocolate Flavour Multipack Biscuits,1.5,13.04,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8263292,Nairn's 170g Gluten Free Sweet Biscuit Selection,4.0,23.53,kg,True,3.5,20.59,True,Buy 1 for 3.5,SIMPLE_FIXED_PRICE,2026-12-05T00:00:00Z,2026-12-25T00:00:00Z
+2026-12-15,biscuits-all,listing,8100969,LU Le Petit Citron Lemon Flavoured Soft Bakes Biscuits 140g,2.25,16.07,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8205057,McVitie's Jaffa Cakes 440g Christmas Pole Cakes,4.0,9.09,kg,True,3.75,8.52,True,Buy 1 for 3.75,SIMPLE_FIXED_PRICE,2026-12-11T00:00:00Z,2026-12-25T00:00:00Z
+2026-12-15,biscuits-all,listing,8017302,Flipz Salted Caramel Flavour Coated Pretzel 90g,2.0,22.22,kg,True,1.75,19.44,True,Buy 1 for 1.75,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8152263,Schär Gluten Free Wafer Pocket 50g,1.15,23.0,kg,True,0.95,19.0,True,Buy 1 for .95,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,7783471,"Sainsbury's Free From Oat & Sultana Cookies, Taste the Difference 150g",2.75,18.33,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8265076,Sainsbury's Free From 150g White Chocolate & Gingerbread Cookies,2.75,18.33,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8269623,Lyons Toffypops 120g Chocolate Biscuits,1.0,8.33,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8268425,Oreo Double Crème 157g Cookie Dough Flavour Cocoa Sandwich Biscuits,1.5,9.55,kg,True,0.9,5.73,True,Buy 1 for .9,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8267140,Schär 200g Gluten Free Savoiardi,4.0,20.0,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7510732,Schar Gluten Free Chocolate Fingers 150g,2.75,18.33,kg,True,2.25,15.0,True,Buy 1 for 2.25,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8265996,Sapporo 10 x 440ml Premium Multipack Beer Cans,16.0,3.64,ltr,True,,,True,Buy any 2 for £20.00 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-12-16T00:00:00Z,2026-12-21T00:00:00Z
+2026-12-15,biscuits-all,listing,6419600,Border Milk Chocolate Vienese 150g,2.25,15.0,kg,True,1.5,10.0,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8206749,Fox's 120g Biscuits Double Chocolate Viennese,2.5,20.83,kg,True,1.5,12.5,True,Buy 1 for 1.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8251310,Sainsbury's Free From 141g Caramelised Biscuits,1.75,12.41,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8245544,Rhythm 108 Pistachio Biscuits 135g,3.5,25.93,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8230605,"Sainsbury's Earl Grey Scottish Shortbread Fingers, Taste the Difference 160g",2.6,16.25,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8154182,Sainsbury's Free From Chocolate Chips 100g,1.7,17.0,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8045452,Rhythm108 Swiss Chocolate Peanut Butter Soft Baked Filled Cookie 50g,1.5,30.0,kg,True,,,False,Meal Deal for £3.95 | Meal Deal for £5.50 | Meal Deal for £7.00,MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X | MEAL_MULTI_DEAL_FOR_X,2026-11-02T00:00:00Z,2027-11-02T00:00:00Z
+2026-12-15,biscuits-all,listing,8171644,Maryland 200g Cookies Caramel & Chocolate Chip,1.7,8.5,kg,True,1.0,5.0,True,Buy 1 for 1,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8233228,Arnott's Tim Tam White Biscuits 165g,2.5,15.15,kg,True,1.5,9.09,True,Buy 1 for 1.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8212387,Crave Pink Cheetahs 100g,2.25,22.5,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7741778,Border Milk Chocolate Ginger 150g,2.25,15.0,kg,True,1.5,10.0,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8231786,Schär 6 x 35g Gluten Free Cinnamon Soft Cookies,2.7,12.86,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8259501,McVitie's Signature 109g Cocoa Truffle Gold Rounds Biscuits,2.25,20.64,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8255153,KitKat 8 x Finger Cookie Dough Flavour Multipack Chocolate Bar 165g,2.2,13.29,kg,True,1.6,9.67,True,Buy 1 for 1.6,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8262015,Sainsbury's 200g Festive Friends Mixed Spice Biscuits Gingerbread Tin,6.0,30.0,kg,True,4.0,20.0,True,Save 1/3 with Nectar | Save 1/3 with Nectar,SIMPLE_FIXED_PRICE | SIMPLE_FIXED_PRICE,2026-12-10T00:00:00Z,2026-12-24T00:00:00Z
+2026-12-15,biscuits-all,listing,8268389,McVitie's Jammys 136.5g Apple Flavour Biscuits,1.2,8.79,kg,True,0.6,4.4,True,Half Price with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8220936,KitKat Double Chocolate Sharing Bar 99g,2.0,20.2,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8220547,Nairn's Caramelised Biscuit 170g,2.2,12.94,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7659334,Bahlsen Ohne Gleichen Milk Chocolate Praline Wafers 125g,2.5,20.0,kg,True,1.75,14.0,True,Buy 1 for 1.75,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8230748,Bahlsen Choco Leibniz Caramel Flavour 111g,2.25,20.27,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8033899,Oreo Choco Brownie Cookie Sandwich Biscuits Pack 154g,1.5,9.74,kg,True,0.9,5.84,True,Buy 1 for .9,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8209621,McVitie's Signature Chocolate Cream Swirls Biscuits 142g,2.25,15.85,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8268397,McVitie's Hobnobs 232g White Chocolate Biscuits,2.25,9.7,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8160765,"Sainsbury's Free From 150g Ginger & Chocolate Tiffin Traybake, Taste the Difference",3.5,23.33,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8169120,Plant Pioneers Shortbread Rounds 175g,1.75,10.0,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8108358,Maryland 200g Cookies Double Chocolate,1.7,8.5,kg,True,1.0,5.0,True,Buy 1 for 1,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8197167,Sainsbury's Free From Shortbread 160g,1.9,11.88,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8131603,Walker's 350g Shortbread Festive Assortment,7.5,21.43,kg,True,6.0,17.14,True,Buy 1 for 6,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2026-12-25T00:00:00Z
+2026-12-15,biscuits-all,listing,8236814,KitKat 2 Finger Hazelnut Flavour Chocolate Bar Multipack x8 165.6g,2.2,13.29,kg,True,1.6,9.67,True,Buy 1 for 1.6,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8061353,Walker's Gluten Free Shortbread Rounds x9 140g,2.5,17.86,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8230792,Sainsbury's Milk Chocolate Nice Biscuits 250g,1.7,6.8,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8269548,Blue Riband 12 x Wafer Multipack Biscuit Bars 216g,2.0,9.26,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7507401,Lazy Day Foods Millionaire's Shortbread 150g,2.8,0.56,ea,False,,,,,,,
+2026-12-15,biscuits-all,listing,8259451,McVitie's 10 x Mango Flavour Original Chocolate Jaffa Biscuit Cakes 110g,1.5,13.64,kg,True,1.0,9.09,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8108754,Nutella Chocolate & Hazelnut Biscuits x20 276g,3.7,13.41,kg,True,2.75,9.97,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8269329,Fox's Chocolatey Rounds 117g Double Chocolate Biscuits,2.5,21.37,kg,True,1.75,14.96,True,Buy 1 for 1.75,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8204955,Fox's 7 Biscuits Rocky Mint Multipack 138g Biscuit Bars,1.55,11.23,kg,True,1.25,9.06,True,Buy 1 for 1.25,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8269546,McVitie's Club 14 x 22g Orange Multipack Biscuit Bars,2.5,8.12,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8130142,Nutella Chocolate & Hazelnut Biscuits x12 166g,2.65,15.96,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8269748,Fox's Chocolatey Rounds 117g Salted Caramel Biscuits,2.5,21.37,kg,True,1.75,14.96,True,Buy 1 for 1.75,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,3169421,Tunnock's Snowballs Coconut Covered Marshmallows 8x30g,2.75,28.65,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8206742,McVitie's Seriously Chocolatey Digestive Biscuits 250g,2.25,9.0,kg,True,1.85,7.4,True,Buy 1 for 1.85,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8220931,KitKat Hazelnut Chocolate Sharing Bar 99g,2.0,20.2,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,2036410,McVitie's Thin Arrowroot 200g,1.55,7.75,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8257781,Oreo Original 396g Open & Share Vanilla Sandwich Cookies,2.5,6.31,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8152420,Rhythm 108 Vegan Hazelnut Chocolate Praline Biscuit Share Bag 135g,3.0,22.22,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8209756,Sainsbury's Sweet Biscuit Assortment 400g,3.25,8.13,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8236812,KitKat 2 Finger 8 x Gingerbread Flavour Multipack Chocolate Biscuit Bar 165.6g,2.2,13.29,kg,True,1.6,9.67,True,Buy 1 for 1.6,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8078973,McVitie's Victoria 307g Chocolate Creations Biscuit Collection,6.0,19.54,kg,True,5.0,16.28,True,Buy 1 for 5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2026-12-25T00:00:00Z
+2026-12-15,biscuits-all,listing,8238129,Walker's Wee Shorties Mini Oat Shortbread Triangles 6 x 25g,2.15,14.33,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8266255,Oreo BTS 157g Brown Sugar Pancake Cocoa Sandwich Biscuit,1.5,9.55,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8185351,Sainsbury's Free From Cookies & Cream Biscuits 160g,1.75,10.94,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8268391,McVitie's Jammys 136.5g Raspberry Flavour Biscuits,1.2,8.79,kg,True,0.6,4.4,True,Half Price with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8230728,Leibniz Original Keks 200g,1.65,8.25,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7758532,Sainsbury's Wholemeal Loaf Bread 400g,1.35,3.38,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8263870,"Sainsbury's 400g Red Leicester & West Country Cheddar Rarebit Half Bloomer White Sourdough Bread, Taste the Difference",2.0,5.0,kg,True,1.5,3.75,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-11-04T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,bread-all,listing,7938719,"Sainsbury's 400g White Sourdough Bloomer Bread, Taste the Difference",2.25,5.63,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,416764,Sainsbury's Italian Rigatoni Tubes Pasta 500g,0.69,1.38,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,1226270,Sainsbury's Fusilli Pasta 1kg,1.19,1.19,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,32056,Sainsbury's Spaghetti Pasta 500g,0.75,1.5,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,336314,Sainsbury's Conchiglie Shells Pasta 500g,0.69,1.38,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,536257,Sainsbury's Penne Pasta 1kg,1.38,1.38,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,84260,Sainsbury's Macaroni Pasta 500g,0.69,1.38,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,321518,Sainsbury's Fusilli Pasta 500g,0.6,1.2,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8189740,Stamford Street Co. Spaghetti 500g,0.28,0.56,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,369695,Sainsbury's Wholewheat Fusilli Pasta 500g,0.75,1.5,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,33312,Sainsbury's Spaghetti Wholewheat Pasta 500g,0.75,1.5,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,6372340,Sainsbury's Wholewheat Penne Pasta 500g,0.69,1.38,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,579124,Sainsbury's Linguine Pasta 500g,0.75,1.5,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,491112,Sainsbury's Spirali Pasta 500g,0.69,1.38,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,1066005,Sainsbury's Lasagne Sheets Pasta 500g,0.75,1.5,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8189738,Stamford Street Co. Penne Pasta 500g,0.41,0.82,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8143604,Barilla Fusilli Pasta 500g,1.5,3.0,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,336321,Sainsbury's Farfalle Pasta 500g,0.69,1.38,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,3539057,De Cecco Linguine Pasta 500g,2.0,4.0,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,7967298,"Sainsbury's Mezzi Rigatoni Pasta, Taste the Difference 500g",2.15,4.3,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,1011289,Sainsbury's Macaroni Pasta 1kg,1.38,1.38,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,7967273,"Sainsbury's Orzo Pasta, Taste the Difference 500g",2.15,4.3,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,6372360,Sainsbury's Wholewheat Fusilli Pasta 1kg,1.5,1.5,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,6505834,De Cecco Penne Rigate Pasta 500g,2.0,4.0,kg,False,,,,,,,
+2026-12-15,flour-cgf,listing,8090669,Doves Farm Organic Chickpea Flour 260g,2.3,8.85,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,392532,Sainsbury's Fusilli Tricolori Pasta 500g,0.6,1.2,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,2564838,De Cecco Fusilli Pasta 500g,2.0,4.0,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8201671,Napolina Orzo 500g,1.5,3.0,kg,True,1.0,2.0,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,pasta-all,listing,8143597,Barilla Spaghetti Pasta 500g,1.5,3.0,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,2564852,De Cecco Spaghetti Pasta 500g,2.0,4.0,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,321587,Sainsbury's Penne Rigate Pasta 500g,0.69,1.38,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,32155,Sainsbury's Spaghetti Pasta 1kg,1.5,1.5,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8235069,Barilla Pasta Tortiglioni 500g,1.5,3.0,kg,False,,,,,,,
+2026-12-15,flour-cgf,listing,6812865,Freee Gluten Free Self Raising White Flour 1kg,1.85,1.85,kg,False,,,,,,,
+2026-12-15,flour-cgf,listing,3272176,Freee Gluten Free Plain White Flour 1kg,1.85,1.85,kg,False,,,,,,,
+2026-12-15,flour-cgf,listing,8090665,Doves Farm Organic Oat Flour 450g,4.0,8.89,kg,False,,,,,,,
+2026-12-15,flour-all,listing,8090665,Doves Farm Organic Oat Flour 450g,4.0,8.89,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7279847,"Sainsbury's Extra Fine Sponge Flour, Taste the Difference 1kg",2.0,2.0,kg,False,,,,,,,
+2026-12-15,flour-all,listing,8274051,Matthews Cotswold Flour Regeneratively Farmed 1.5kg Strong White Flour,2.75,1.83,kg,False,,,,,,,
+2026-12-15,flour-all,listing,1159813,Sainsbury's Sauce Flour 500g,1.0,2.0,kg,False,,,,,,,
+2026-12-15,flour-all,listing,8098010,"Sainsbury's White Sourdough Bread, Taste the Difference 500g",1.5,3.0,kg,False,,,,,,,
+2026-12-15,flour-all,listing,6025445,Wright's Ciabatta Bread Mix 500g,1.4,2.8,kg,False,,,,,,,
+2026-12-15,flour-all,listing,3272176,Freee Gluten Free Plain White Flour 1kg,1.85,1.85,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7882616,Wright's Cheddar & Sundried Tomato Bread Mix 500g,1.4,2.8,kg,False,,,,,,,
+2026-12-15,flour-all,listing,4002536,Doves Farm Organic White Self Raising Flour 1kg,2.7,2.7,kg,True,2.15,2.15,True,Buy 1 for 2.15,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,flour-all,listing,4002871,Doves Farm Organic Strong Wholemeal Flour 1.5kg,2.9,1.93,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7279565,Sainsbury's Multiseed Bread Mix 500g,1.15,2.3,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7279561,Sainsbury's Crusty White Bread Mix 500g,1.15,2.3,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7279567,Sainsbury's Wholemeal Bread Mix 500g,1.15,2.3,kg,False,,,,,,,
+2026-12-15,flour-all,listing,8156389,Allinson's Very Strong White Bread Flour 1kg,1.95,1.95,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7764017,Doves Farm Wholemeal Buckwheat Flour 1kg,3.8,3.8,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,6787227,De Cecco Tortiglioni Pasta 500g,2.0,4.0,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7720241,Sainsbury's Arrowroot 80g,1.1,13.75,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7306915,Doves Farm Organic Self Raising Wholemeal Flour 1kg,2.3,2.3,kg,False,,,,,,,
+2026-12-15,flour-cgf,listing,8169124,Brown & Polson 500g Cornflour,3.25,6.5,kg,True,2.5,5.0,True,Buy 1 for 2.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,flour-cgf,listing,7001397,Freee Gluten Free Rice Flour 1kg,1.95,1.95,kg,False,,,,,,,
+2026-12-15,flour-cgf,listing,8252702,Sainsbury's Free From 1kg Gluten Free Plain Flour,1.75,1.75,kg,False,,,,,,,
+2026-12-15,flour-cgf,listing,8252709,Sainsbury's Free From 1kg Gluten Free Self Raising Flour,1.75,1.75,kg,False,,,,,,,
+2026-12-15,flour-all,listing,8274057,Matthews Cotswold Flour Regeneratively Farmed 1.5kg Eight Grain Flour,3.3,2.2,kg,False,,,,,,,
+2026-12-15,flour-all,listing,8274053,Matthews Cotswold Flour Regeneratively Farmed 1.5kg Cotswold Crunch Flour,2.75,1.83,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7306924,Doves Farm Organic Fine Plain Wholemeal Flour 1kg,2.3,2.3,kg,False,,,,,,,
+2026-12-15,flour-all,listing,8274061,Matthews Cotswold Flour Regeneratively Farmed 1.5kg Strong Wholegrain Flour,2.75,1.83,kg,False,,,,,,,
+2026-12-15,flour-all,listing,8274055,Matthews Cotswold Flour Regeneratively Farmed 1.5kg White Spelt Flour,3.5,2.33,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7952989,Natco Multigrain Atta Flour 5kg,9.0,1.8,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7763973,Doves Farm Organic White Rye Flour 1kg,1.9,1.9,kg,False,,,,,,,
+2026-12-15,flour-all,listing,8090669,Doves Farm Organic Chickpea Flour 260g,2.3,8.85,kg,False,,,,,,,
+2026-12-15,flour-all,listing,6812865,Freee Gluten Free Self Raising White Flour 1kg,1.85,1.85,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7901544,Elephant Atta 1.5kg Medium Chapatti Flour,2.75,1.83,kg,False,,,,,,,
+2026-12-15,flour-all,listing,8274643,Doves Farm 1.5Kg Organic Oaty White Strong Bread Flour,2.9,1.93,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,7862067,Sainsbury's Fusilli Pasta 3kg,3.57,1.19,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,4041009,Napolina Spaghetti Pasta 500g,1.5,3.0,kg,True,1.0,2.0,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,pasta-all,listing,6306000,Napolina Rigatoni Pasta 500g,1.5,3.0,kg,True,1.0,2.0,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,pasta-all,listing,8275361,Northern Pasta Co. 360g British Spelt Conchiglie Pasta,3.95,10.97,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8214519,Dolmio Classics Carbonara Fusilli Pasta Ready Meal 250g,3.0,12.0,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8275363,Northern Pasta Co. 360g British Spelt Rigatoni Pasta,3.95,10.97,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8235839,Freee Gluten Free Pasta Brown Rice Fusilli 400g,2.5,6.25,kg,True,2.0,5.0,True,Buy 1 for 2,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,pasta-all,listing,8206888,Sainsbury's Pesto Pasta 200g,1.25,6.25,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8266847,Barilla Collezione 250g Cannelloni Pasta,1.75,7.0,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8277680,Napolina 375g Lasagne,1.5,4.0,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8214526,Dolmio Feasts Cheesy Mac & Cheese Pasta Ready Meal 250g,3.0,12.0,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8230169,Sainsbury's Spinach & Ricotta Filled Tortellini 250g,1.75,7.0,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8242554,Napolina Linguine 500g,1.5,3.0,kg,True,1.0,2.0,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,pasta-all,listing,8277270,Napolina 1kg Rigatoni Pasta,2.25,2.25,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,7779640,"Sainsbury's Conchiglioni Pasta, Taste the Difference 500g",2.15,4.3,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,7974491,Napolina Spaghetti Pasta 1kg,2.25,2.25,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,7827200,Lubella Little Squares Pasta 250g,1.0,4.0,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8275365,Northern Pasta Co. 360g British Spelt Radiatori Pasta,3.95,10.97,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8253514,Rummo 400g Gluten Free No 48 Fusilli Pasta,2.5,6.25,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8277274,Napolina 500g Cavatappi Pasta,1.5,3.0,kg,True,1.0,2.0,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,pasta-all,listing,8206890,Sainsbury's Tomato & Chilli Pasta 200g,1.25,6.25,kg,False,,,,,,,
+2026-12-15,pasta-cgf,listing,8253514,Rummo 400g Gluten Free No 48 Fusilli Pasta,2.5,6.25,kg,False,,,,,,,
+2026-12-15,pasta-cgf,listing,7874674,Sainsbury's Free from Tagliatelle Pasta 250g,0.75,3.0,kg,False,,,,,,,
+2026-12-15,pasta-cgf,listing,8196722,Rummo Gluten Free Gnocchi 500g,3.5,7.0,kg,False,,,,,,,
+2026-12-15,pasta-cgf,listing,7789953,Sainsbury's Free From Lasagne Sheets 250g,0.75,3.0,kg,False,,,,,,,
+2026-12-15,pasta-cgf,listing,7967294,Sainsbury's Brown Rice Fusilli Pasta 250g,1.7,6.8,kg,False,,,,,,,
+2026-12-15,pasta-cgf,listing,8196757,Rummo Spaghetti No 3 400g,2.5,6.25,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,7976784,"Sainsbury's Free From Linguine, Taste the Difference 400g",2.15,5.38,kg,False,,,,,,,
+2026-12-15,pasta-cgf,listing,7967268,Sainsbury's Red Lentil Penne Pasta 250g,1.9,7.6,kg,False,,,,,,,
+2026-12-15,pasta-cgf,listing,8196884,Rummo Mezzi Rigatoni No 51 400g,2.5,6.25,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8214905,Ankara Risoni Pasta 500g,1.0,2.0,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8254240,Vitto 400g Freefrom Oat Mezzi Rigatoni Pasta,2.5,6.25,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8183441,Osem Toasted Pasta Pearl Couscous 500g,2.1,4.2,kg,True,1.65,3.3,True,Buy 1 for 1.65,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,pasta-all,listing,8206349,Sainsbury's Garlic & Mushroom Pasta 200g,1.25,6.25,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8214903,Nuh'an Ankara Makarnasi Vermicelli Pasta 500g,1.0,2.0,kg,False,,,,,,,
+2026-12-15,pasta-cgf,listing,7782893,Sainsbury's Free from Spaghetti Pasta 500g,0.75,1.5,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7306893,Doves Farm Organic White Spelt Flour 1kg,2.8,2.8,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,7874674,Sainsbury's Free from Tagliatelle Pasta 250g,0.75,3.0,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,7974942,Napolina Potato Gnocchi Pasta 500g,2.0,4.0,kg,True,1.75,3.5,True,Buy 1 for 1.75,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,pasta-all,listing,8085443,Sainsbury's Tricolore Chifferi Rigati 500g,0.69,1.38,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,7795260,"Sainsbury's Pappardelle Pasta, Taste the Difference 500g",2.15,4.3,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,4041030,Napolina Penne Pasta 500g,1.5,3.0,kg,True,1.0,2.0,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,pasta-all,listing,8238539,De Cecco 500g Casareccia Pasta,2.0,4.0,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,7967268,Sainsbury's Red Lentil Penne Pasta 250g,1.9,7.6,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,7782893,Sainsbury's Free from Spaghetti Pasta 500g,0.75,1.5,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,7650093,Sainsbury's Wholewheat Lasagne Sheets Pasta 500g,0.75,1.5,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,7779656,"Sainsbury's Mafalda Corta Pasta, Taste the Difference 500g",2.15,4.3,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8196884,Rummo Mezzi Rigatoni No 51 400g,2.5,6.25,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8192352,"Sainsbury's Fusilli Bucati Corti, Taste the Difference 500g",2.15,4.3,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8090517,De Cecco Conchiglie Rigate Pasta 500g,2.0,4.0,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,6794535,Napolina Wholewheat Spaghetti Pasta 500g,1.55,3.1,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,7650343,Sainsbury's Quick Cook Fusilli Pasta 500g,0.6,1.2,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,7967277,"Sainsbury's Bucatini Spaghetti Pasta, Taste the Difference 500g",2.15,4.3,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8143609,Barilla Linguine Pasta 500g,1.5,3.0,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,6305990,Napolina Farfalle Pasta 500g,1.5,3.0,kg,True,1.0,2.0,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,pasta-all,listing,7650022,Sainsbury's Stars Pasta 500g,0.69,1.38,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8196757,Rummo Spaghetti No 3 400g,2.5,6.25,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8214501,Dolmio Classics Rigatoni Bolognese Pasta Ready Meal 250g,3.0,12.0,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,7778801,Sainsbury's Spelt Fusilli Pasta 500g,1.65,3.3,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8266512,Barilla Collezione 500g Tagliatelle Pasta,1.75,3.5,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8143599,Barilla 500g Penne Rigate Pasta,1.4,2.8,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8196722,Rummo Gluten Free Gnocchi 500g,3.5,7.0,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8266653,Barilla 500g Conchiglie Rigate n.93 Pasta,1.5,3.0,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,1854,Sainsbury's Quick Cook Spaghetti Pasta 500g,0.75,1.5,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,7779651,"Sainsbury's Casarecce Pasta, Taste the Difference 500g",2.15,4.3,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,7789953,Sainsbury's Free From Lasagne Sheets 250g,0.75,3.0,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,4041061,Napolina Fusilli Pasta 500g,1.5,3.0,kg,True,1.0,2.0,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,pasta-all,listing,1189490,"Sainsbury's Penne Pasta, SO Organic 500g",1.35,2.7,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,1189506,"Sainsbury's Spaghetti Pasta, SO Organic 500g",1.25,2.5,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,7967294,Sainsbury's Brown Rice Fusilli Pasta 250g,1.7,6.8,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8143529,Barilla Lasagne Sheets Pasta 500g,1.75,3.5,kg,False,,,,,,,
+2026-12-15,pasta-all,listing,8192555,"Sainsbury's Gigli, Taste the Difference 500g",2.15,4.3,kg,False,,,,,,,
+2026-12-15,flour-all,listing,4002734,Allinson's Wholemeal Self Raising Flour 1kg,2.3,2.3,kg,False,,,,,,,
+2026-12-15,flour-all,listing,287319,Sainsbury's Strong Brown Flour 1.5kg,1.6,1.07,kg,False,,,,,,,
+2026-12-15,flour-all,listing,4002697,Allinson Wholemeal Plain Flour 1kg,2.3,2.3,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8181943,"Sainsbury's 350g Mixed Fruit Bloomer Bread, Taste the Difference",2.5,2.5,ea,False,,,,,,,
+2026-12-15,bread-all,listing,7787321,Kelderman Stone Baked Rye Bread 500g,2.1,4.2,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8242425,Sainsbury's Sandwich Loaf Bread 800g,1.6,2.0,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7981498,Black Sheep Craft White Bloomer Bread 800g,2.15,2.69,kg,False,,,,,,,
+2026-12-15,bread-all,listing,6410184,Kingsmill 400g No Crusts 50/50 Crustless Bread,2.0,5.0,kg,True,1.5,3.75,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,bread-all,listing,8171255,Sainsbury's White Bloomer Bread 800g,1.6,2.0,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8204931,"Sainsbury's Bake at Home Stonebaked White Baguette, Taste the Difference 250g",2.15,8.6,kg,True,,,True,Buy any 2 for £3.00 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-10-31T00:00:00Z,2027-04-26T23:00:00Z
+2026-12-15,bread-all,listing,2453347,Kelderman German Style Rye Bread 400g,2.1,5.25,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8249986,Ernest 450g Sourdough Wonderful 100%  White Bread,2.1,4.67,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7781270,"Sainsbury's 400g Stonebaked Ciabatta Bread, Taste the Difference",2.25,5.63,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7965142,Promise Gluten Free Soft White Loaf 480g,3.9,8.12,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7758918,"Sainsbury's French Stonebaked Small White Baguette Baton, Taste the Difference",1.25,1.25,ea,True,1.0,1.0,True,Buy 1 for 1,SIMPLE_FIXED_PRICE,2026-11-25T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,bread-all,listing,7758547,Sainsbury's Giraffe Bloomer Bread 800g,1.6,2.0,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8000800,Schär Wholesome Vitality Loaf 350g,3.2,9.14,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8252089,"Warburtons 12 Pulses, Seeds & Grains Protein Power Bread 500g",2.0,4.0,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7559900,"Sainsbury's Wholemeal Tin Loaf, SO Organic 400g",1.3,3.25,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7972999,"Sainsbury's 400g Brown Sourdough Bloomer Bread, Taste the Difference",2.25,5.63,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7746118,Warburtons Gluten Free White Bread Sourdough 400g,3.5,8.75,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8278545,Warburtons 600g Tiger Bloomer with Sourdough Bread,2.0,3.33,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7981513,Black Sheep Seeded Bloomer Bread 800g,2.15,2.69,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7559875,"Sainsbury's White Tin Loaf, SO Organic 400g",1.3,3.25,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8032547,Promise Gluten Free Handcrafted Sourdough Rustic White 400g,4.5,11.25,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8169904,"Sainsbury's 350g Sage, Onion & Cranberry Bloomer, Taste the Difference",2.5,7.14,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8235474,Schär Free From Farmhouse Seeded 500g,3.9,7.8,kg,True,3.0,6.0,True,Buy 1 for 3,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,bread-all,listing,8205040,"Sainsbury's White Tinned Sourdough Bread, Taste the Difference 500g",2.0,4.0,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8200226,Modern Baker Superloaf Seeded & Sliced Bread 400g,2.2,5.5,kg,True,1.85,4.62,True,Buy 1 for 1.85,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,bread-all,listing,8189234,"Sainsbury's 400g Black Pepper Half Bloomer White Sourdough Bread, Taste the Difference",2.0,5.0,kg,True,1.5,3.75,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-11-04T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,bread-all,listing,8225776,Sainsbury's Free From Seeded Sliced Bread 535g,1.9,3.55,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8260721,"Sainsbury's 250g Green Olive, Feta & Oregano Focaccia Bread, Taste the Difference",2.75,11.0,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8243146,Celtic Bakers Organic Multiseed Sourdough Bread 500g,2.5,5.0,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8243164,Celtic Bakers Organic White Sourdough Bread 500g,2.5,5.0,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7758530,Sainsbury's Giraffe Bloomer Bread 400g,1.35,3.38,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8032552,Promise Gluten Free Chia and Quinoa Loaf 480g,3.9,8.12,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8249975,Ernest 450g Sourdough Marvellous 100% Malted Brown Bread,2.1,4.67,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8013508,Warburtons Gluten Free Multiseed Loaf 300g,1.95,6.5,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8171235,Sainsbury's Bakery White Bloomer Bread 400g,1.35,3.38,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8221713,"Sainsbury's Bake at Home Multigrain Baguettes, Taste the Difference 2 x 125g",2.15,1.08,ea,True,,,True,Buy any 2 for £3.00 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-10-31T00:00:00Z,2027-04-26T23:00:00Z
+2026-12-15,bread-all,listing,8214273,"Sainsbury's Free From Gluten Tiger Loaf, Taste the Difference 400g",3.15,7.88,kg,False,,,,,,,
+2026-12-15,bread-all,listing,3304624,Warburtons Seeded Thick Sliced White Bread 400g,1.2,3.0,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7554555,Kingsmill Medium Sliced 50/50 Bread 400g,1.15,2.88,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8259435,Warburtons 800g Seven Seeds Bread,2.0,2.5,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7758528,Sainsbury's White Loaf Bread 400g,1.35,3.38,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7961716,"Sainsbury's Sunflower & Pumpkin Bread, Taste the Difference 800g",1.8,2.25,kg,False,,,,,,,
+2026-12-15,bread-all,listing,2682037,Warburtons Medium Sliced White Bread 400g,0.95,2.38,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8032550,Promise Gluten Free Multigrain Loaf 480g,3.9,8.12,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8263866,"Sainsbury's 400g Green Olive & Rosemary Half Bloomer White Sourdough Bread, Taste the Difference",2.0,5.0,kg,True,1.5,3.75,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-11-04T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,bread-all,listing,6633244,Sainsbury's Bake at Home Brown Baguettes x2,1.6,0.8,ea,True,,,True,Buy any 2 for £2.00 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-04-02T23:00:00Z,2027-04-26T23:00:00Z
+2026-12-15,bread-all,listing,8232733,Kingsmill 50/50 Farmhouse Bread 800g,1.65,2.06,kg,False,,,,,,,
+2026-12-15,bread-all,listing,2513140,Warburtons Milk Roll Soft Medium Sliced White Bread 400g,1.5,3.75,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7758542,Sainsbury's White Farmhouse Loaf Bread 800g,1.6,2.0,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7961677,Sainsbury's Thick Soft White Farmhouse Bread 800g,0.89,1.11,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7791746,Schar White Wholesome Loaf 300g,3.15,10.5,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7781182,"Sainsbury's 250g Rosemary & Sea Salt Focaccia Bread, Taste the Difference",2.75,11.0,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7961691,"Sainsbury's Super Seeds White Farmhouse Bread, Taste the Difference 800g",1.8,2.25,kg,False,,,,,,,
+2026-12-15,bread-all,listing,6410181,Kingsmill No Crusts Soft Medium Sliced White Bread 400g,2.0,5.0,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8225780,Sainsbury's Free From White Sliced Bread 535g,1.9,3.55,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7758550,Sainsbury's 800g Wholemeal Loaf,1.6,2.0,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8181941,"Sainsbury's 350g Rye Sourdough Bloomer Bread, Taste the Difference",2.5,2.5,ea,False,,,,,,,
+2026-12-15,bread-all,listing,7873267,Schar Gluten Free Wholesome Seeded Loaf 300g,3.15,10.5,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8190420,"Sainsbury's 400g Seeded Sourdough Bloomer Bread, Taste the Difference",2.25,2.25,ea,False,,,,,,,
+2026-12-15,bread-all,listing,6909870,Stamford Street Co. Medium Wholemeal Bread 800g,0.55,0.69,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8214271,"Sainsbury's Free From Tiger Rolls, Taste the Difference x4 260g",2.85,0.71,ea,False,,,,,,,
+2026-12-15,bread-all,listing,7981501,Black Sheep Malted Bloomer Bread 800g,2.15,2.69,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7857744,"Warburtons Tiger Artisan Bloomer, Gluten Free 400g",3.5,8.75,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8204781,"Sainsbury's White Loaf with Sourdough Bread, Taste the Difference 800g",1.8,2.25,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8225759,Sainsbury's Free From Brown Sliced Bread 535g,1.9,3.55,kg,False,,,,,,,
+2026-12-15,bread-all,listing,1048063,Stamford Street Co. Medium White Bread 800g,0.55,0.69,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8232084,Baker Street Seeded Rye Bread 500g,2.0,4.0,kg,False,,,,,,,
+2026-12-15,bread-all,listing,7897125,Sainsbury's Toastie Sliced White Bread 400g,0.65,1.63,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8238035,Maryland 150g Cookies S'wich Choc Creme Biscuits,1.7,11.33,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8243148,Celtic Bakers Organic Olive Sourdough Bread 500g,2.95,5.9,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8153142,"Sainbury's 350g Sundried Tomato, Jalapeno & Cheddar Bloomer, Taste the Difference",2.5,7.14,kg,False,,,,,,,
+2026-12-15,flour-all,listing,2225395,McDougalls 170g Instant Thickening Granules,1.0,5.88,kg,False,,,,,,,
+2026-12-15,flour-all,listing,8156391,Allinson's Strong White Bread Flour 1kg,1.75,1.75,kg,False,,,,,,,
+2026-12-15,flour-all,listing,8181860,"Sainsbury's Plain White Flour, SO Organic 1kg",1.8,1.8,kg,False,,,,,,,
+2026-12-15,flour-all,listing,8156379,Allinson's Very Strong Wholemeal Bread Flour 1kg,1.95,1.95,kg,False,,,,,,,
+2026-12-15,flour-all,listing,8252702,Sainsbury's Free From 1kg Gluten Free Plain Flour,1.75,1.75,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7610868,"Sainsbury's Golden Multiseed Bread Mix, Taste the Difference 500g",1.5,3.0,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7889661,Allinson's White Strong Bread Flour 3kg,3.8,1.27,kg,False,,,,,,,
+2026-12-15,flour-all,listing,8187591,Homepride Self Raising Pre Sieved Flour 1.5kg,1.5,1.0,kg,False,,,,,,,
+2026-12-15,flour-all,listing,475730,Sainsbury's Strong Stoneground 100% Wholemeal Flour 1.5kg,1.5,1.0,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7279959,"Sainsbury's Wholegrain Seeded Flour, Taste the Difference 1kg",2.0,2.0,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7935748,McDougalls 1.1kg Pre-Sifted Self Raising Flour,1.65,1.5,kg,False,,,,,,,
+2026-12-15,flour-all,listing,113595,Sainsbury's Crumble Mix 225g,0.65,2.89,kg,False,,,,,,,
+2026-12-15,flour-all,listing,8252709,Sainsbury's Free From 1kg Gluten Free Self Raising Flour,1.75,1.75,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7935697,McDougalls 1.1kg Pre-Sifted Plain Flour,1.65,1.5,kg,False,,,,,,,
+2026-12-15,flour-all,listing,8187600,Homepride Plain Pre Sieved Flour 1.5kg,1.5,1.0,kg,False,,,,,,,
+2026-12-15,flour-all,listing,88886,Sainsbury's Self Raising Flour 500g,0.45,0.9,kg,False,,,,,,,
+2026-12-15,flour-all,listing,4002567,Doves Farm Organic Strong White Flour 1.5kg,2.9,1.93,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7279949,"Sainsbury's 00 Grade Pasta Flour, Taste the Difference 1kg",2.1,2.1,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7306164,Wright's Mixed Grain Bread Mix 500g,1.4,2.8,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7306931,Doves Farm Organic Wholemeal Rye Flour 1kg,2.4,2.4,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7607547,Sainsbury's Oaty Crumble 225g,0.75,3.33,kg,False,,,,,,,
+2026-12-15,flour-all,listing,8169124,Brown & Polson 500g Cornflour,3.25,6.5,kg,True,2.5,5.0,True,Buy 1 for 2.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,flour-all,listing,2959016,"Wright's Bread Mix, Premium White 500g",1.4,2.8,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7001397,Freee Gluten Free Rice Flour 1kg,1.95,1.95,kg,False,,,,,,,
+2026-12-15,flour-all,listing,3931042,Carrs Breadmaker Strong White Flour 1.5kg,1.65,1.1,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7837821,Sainsbury's Cream of Tartar 160g,1.35,8.44,kg,False,,,,,,,
+2026-12-15,flour-all,listing,2813011,Doves Farm Organic Wholemeal Spelt Flour 1kg,2.8,2.8,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7279569,"Sainsbury's Very Strong Canadian Bread Flour, Taste the Difference 1kg",2.0,2.0,kg,False,,,,,,,
+2026-12-15,flour-all,listing,2377988,Doves Farm Organic White Flour 1kg,2.5,2.5,kg,True,2.0,2.0,True,Buy 1 for 2,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,flour-all,listing,8237156,Allinson's Vitamin D Fast Action Yeast 6 x 7g,1.6,38.1,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7914201,Aunt Bessie's Golden Crumble Mix 400g,1.4,3.5,kg,False,,,,,,,
+2026-12-15,flour-all,listing,3387566,Allinson's Country Grain Bread Flour 1kg,2.3,2.3,kg,False,,,,,,,
+2026-12-15,flour-all,listing,4002635,Carrs Breadmaker Wholemeal Flour 1.5kg,1.65,1.1,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8220959,Warburtons Gluten Free Seeded Tiger Bloomer 400g,3.5,8.75,kg,False,,,,,,,
+2026-12-15,flour-all,listing,7609558,Sainsbury's Cornflour 500g,2.65,5.3,kg,False,,,,,,,
+2026-12-15,flour-all,listing,88862,Sainsbury's Plain Flour 500g,0.45,0.9,kg,False,,,,,,,
+2026-12-15,bread-cgf,listing,7857744,"Warburtons Tiger Artisan Bloomer, Gluten Free 400g",3.5,8.75,kg,False,,,,,,,
+2026-12-15,bread-cgf,listing,8225759,Sainsbury's Free From Brown Sliced Bread 535g,1.9,3.55,kg,False,,,,,,,
+2026-12-15,bread-cgf,listing,8214273,"Sainsbury's Free From Gluten Tiger Loaf, Taste the Difference 400g",3.15,7.88,kg,False,,,,,,,
+2026-12-15,bread-cgf,listing,8032550,Promise Gluten Free Multigrain Loaf 480g,3.9,8.12,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8273210,"Sainsbury's 400g Bombay Potato Boule, Taste the Difference",2.5,6.25,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8283208,"Sainsbury's 1kg Stonebaked Grande Pave, Taste the Difference",4.0,4.0,kg,False,,,,,,,
+2026-12-15,bread-cgf,listing,8214271,"Sainsbury's Free From Tiger Rolls, Taste the Difference x4 260g",2.85,0.71,ea,False,,,,,,,
+2026-12-15,bread-all,listing,8248005,Promise Gluten Free 400g Olive Bread,4.5,11.25,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8266023,Ernest 100% 450g Seeds Fibre & Protein Sourdough Bread,2.25,5.0,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8238214,Genius 400g Gluten Free Nothing Artificial Tiger Bloomer Bread,3.25,8.13,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8265658,Hovis 450g White Sourdough Bread,2.1,4.67,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8254066,Schär 500g Farmhouse White Made with Sourdough Bread,3.9,7.8,kg,True,3.0,6.0,True,Buy 1 for 3,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,bread-all,listing,8267174,Baker Street 500g Light Rye Bread,2.0,4.0,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8265652,Hovis 450g Seeded Sourdough Bread,2.1,5.25,kg,False,,,,,,,
+2026-12-15,bread-all,listing,8265460,Kingsmill 800g Protein Mighty Soft White Bread,1.95,2.44,kg,True,1.5,1.88,True,Buy 1 for 1.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,flour-all,listing,61575,Sainsbury's Strong White Unbleached Bread Flour 1.5kg,1.45,0.97,kg,False,,,,,,,
+2026-12-15,bread-cgf,listing,7873267,Schar Gluten Free Wholesome Seeded Loaf 300g,3.15,10.5,kg,False,,,,,,,
+2026-12-15,bread-cgf,listing,7791746,Schar White Wholesome Loaf 300g,3.15,10.5,kg,False,,,,,,,
+2026-12-15,flour-all,listing,88879,Sainsbury's Self Raising Flour 1.5kg,0.7,0.47,kg,False,,,,,,,
+2026-12-15,flour-all,listing,3629,Sainsbury's Plain Flour 1.5kg,0.7,0.47,kg,False,,,,,,,
+2026-12-15,bread-cgf,listing,8248005,Promise Gluten Free 400g Olive Bread,4.5,11.25,kg,False,,,,,,,
+2026-12-15,bread-cgf,listing,8238214,Genius 400g Gluten Free Nothing Artificial Tiger Bloomer Bread,3.25,8.13,kg,False,,,,,,,
+2026-12-15,bread-cgf,listing,8254066,Schär 500g Farmhouse White Made with Sourdough Bread,3.9,7.8,kg,True,3.0,6.0,True,Buy 1 for 3,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,bread-cgf,listing,8220959,Warburtons Gluten Free Seeded Tiger Bloomer 400g,3.5,8.75,kg,False,,,,,,,
+2026-12-15,bread-cgf,listing,8225780,Sainsbury's Free From White Sliced Bread 535g,1.9,3.55,kg,False,,,,,,,
+2026-12-15,bread-cgf,listing,8032547,Promise Gluten Free Handcrafted Sourdough Rustic White 400g,4.5,11.25,kg,False,,,,,,,
+2026-12-15,bread-cgf,listing,8032552,Promise Gluten Free Chia and Quinoa Loaf 480g,3.9,8.12,kg,False,,,,,,,
+2026-12-15,bread-cgf,listing,8225776,Sainsbury's Free From Seeded Sliced Bread 535g,1.9,3.55,kg,False,,,,,,,
+2026-12-15,bread-cgf,listing,7746118,Warburtons Gluten Free White Bread Sourdough 400g,3.5,8.75,kg,False,,,,,,,
+2026-12-15,bread-cgf,listing,7965142,Promise Gluten Free Soft White Loaf 480g,3.9,8.12,kg,False,,,,,,,
+2026-12-15,bread-cgf,listing,8000800,Schär Wholesome Vitality Loaf 350g,3.2,9.14,kg,False,,,,,,,
+2026-12-15,bread-cgf,listing,8013508,Warburtons Gluten Free Multiseed Loaf 300g,1.95,6.5,kg,False,,,,,,,
+2026-12-15,bread-cgf,listing,8235474,Schär Free From Farmhouse Seeded 500g,3.9,7.8,kg,True,3.0,6.0,True,Buy 1 for 3,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8158722,McVitie's White Digestive Biscuits 232g,2.25,9.7,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7900165,Siro Sugar Free Digestive Biscuits 300g,1.55,5.17,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8250935,Belvita Sandwich 253g Chocolate Hazelnut Breakfast Biscuits,2.75,10.87,kg,False,,,,,,,
+2026-12-15,beer-all,listing,3217719,Adnams Broadside Ale 500ml,2.5,5.0,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8228649,Proper Job 0.5% 4 x 440ml,5.15,2.93,ltr,True,4.5,2.56,True,Buy 1 for 4.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8149934,Vocation Life & Death Classic IPA 4x330ml,7.5,5.68,ltr,True,5.5,4.17,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,7727757,Hobgoblin Gold Ale Beer Bottle 500ml,2.0,4.0,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,6332408,Carling Original Lager Beer Cans x4 440ml,4.0,2.27,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8131085,Leffe Blonde Abbey Beer Bottles 12x330ml,19.0,4.8,ltr,True,14.0,3.54,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8256551,Tegernseer 500ml Hell Lager Beer Bottle,3.45,6.9,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8230160,Chouffe Cherry Belgian Cherry Beer 330ml,3.15,9.55,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,2947525,Fuller's 1845 6.3% Bottle Conditioned Ale Beer Bottle 500ml,2.95,5.9,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,6726385,Badger The Cranborne Poacher Ale 500ml,2.45,4.9,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,7792617,Warsteiner Premium Lager Beer 660ml Bottle,2.85,4.32,ltr,True,,,True,Buy any 3 for £6.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8200194,"Sainsbury's 500ml Winter Porter Ale Beer, Seasonal Edition, Taste the Difference",2.2,4.4,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8088874,Estrella Galicia Spanish World Lager Beer 620ml,3.1,5.0,ltr,True,2.2,3.55,True,Buy 1 for 2.2 | Buy any 3 for £6.50 with Nectar,SIMPLE_FIXED_PRICE | MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,6797873,Foster's Lager Beer Can 10x440ml,9.0,2.05,ltr,True,7.5,1.71,True,Buy 1 for 7.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8032243,Carlsberg Lager Beer 4x568ml,4.8,2.11,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,3422533,Badger The Blandford Fly Ale 500ml,2.45,4.9,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8265996,Sapporo 10 x 440ml Premium Multipack Beer Cans,16.0,3.64,ltr,True,,,True,Buy any 2 for £20.00 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-12-16T00:00:00Z,2026-12-21T00:00:00Z
+2026-12-15,beer-all,listing,8111277,BrewDog Gluten Free Punk IPA 4x330ml,6.6,5.0,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8210336,Adnams Southwold Double Ghost IPA 500ml,2.75,5.5,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,4088646,Mackeson Stout Beer Cans 4x330ml,4.6,3.48,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,6443192,Heineken Premium Lager Beer Bottle 650ml,3.0,4.62,ltr,True,,,True,Buy any 3 for £6.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8266877,Stella Artois Premium Lager Beer Bottles 4x330ml,5.0,3.79,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8270357,Peroni 4 x 330ml Alcohol Free Beer with Lemon,5.5,4.17,ltr,True,4.25,3.22,True,Buy 1 for 4.25,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-05T00:00:00Z
+2026-12-15,beer-all,listing,6331073,Depot No.90 Bitter 4x440ml,1.7,0.97,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,7962659,Infinite Session 0.5% Low Alcohol IPA 4 x 330ml,4.5,3.41,ltr,True,3.25,2.46,True,Buy 1 for 3.25,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8131059,La Chouffe Strong Blonde Golden Ale 330ml,3.15,9.55,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8185218,Birra 4 x 330ml Moretti Sale Di Mare Unfiltered Lager Beer Bottles,7.0,5.3,ltr,True,5.5,4.16,True,Buy 1 for 5.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8206449,Guinness Original & Beanie Hat,12.0,12.0,ea,True,10.0,10.0,True,Buy 1 for 10,SIMPLE_FIXED_PRICE,2026-12-12T00:00:00Z,2026-12-25T00:00:00Z
+2026-12-15,beer-all,listing,7452242,San Miguel Premium Lager Beer Cans 4x440ml,6.25,3.55,ltr,True,5.25,2.98,True,Buy 1 for 5.25,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8266883,Modelo 4 x 355ml Especial Lager Beer Bottles,7.6,5.35,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8159406,BrewDog Black Heart Draught Stout 4x440ml,5.65,3.21,ltr,True,4.5,2.56,True,Buy 1 for 4.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8159663,Hobgoblin Session IPA Ale Beer Can 4x440ml,4.5,2.56,ltr,True,4.0,2.28,True,Buy 1 for 4,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,7777551,BrewDog Punk India Pale Ale (IPA) 4x330ml,6.5,4.92,ltr,True,5.0,3.78,True,Buy 1 for 5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8171651,Duvel The Original Specialty Beer 330ml,2.9,8.79,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,7564390,Desperados Tequila Lager Beer Bottles 3 x 330ml,6.1,6.16,ltr,True,5.0,5.05,True,Buy 1 for 5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8159675,Hobgoblin Gold Beer x10 440ml,12.35,2.81,ltr,True,10.25,2.33,True,Buy 1 for 10.25,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8193287,Greene King Abbot Reserve 500ml,3.0,6.0,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,7578739,Franziskaner Weissbier German Wheat Beer Bottle 500ml,2.65,5.3,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8266596,Budweiser 4 x 330ml Zero 0% Alcohol Free Beer Bottles,4.25,3.22,ltr,True,3.0,2.27,True,Buy 1 for 3,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8112784,Madri Excepcional Premium Lager Beer Bottle 660ml,2.95,4.47,ltr,True,,,True,Buy any 3 for £6.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8185983,Peroni Nastro Azzurro ABV 5% Cans 4 x 440ml,8.0,4.55,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8185423,Estrella 4 x 440ml Damm Spanish Lager Beer Cans,7.0,3.98,ltr,True,5.5,3.13,True,Buy 1 for 5.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8221822,St. Cervois Continental Lager 6 x 250ml,2.5,1.67,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8253089,Stella Artois 4 x 440ml 0.0% Alcohol Free Premium Lager Beer Cans,4.5,2.56,ltr,True,4.0,2.28,False,Only £4.00: Save 50p,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8267385,Tiny Rebel 8 x 330ml Mixed Pack Cans,13.0,4.92,ltr,True,10.0,3.78,True,Buy 1 for 10,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-05T00:00:00Z
+2026-12-15,beer-all,listing,8185223,Birra Moretti Sale Di Mare Unfiltered Lager Beer Bottle 660ml,3.6,5.45,ltr,True,2.2,3.33,True,Buy 1 for 2.2 | Buy any 3 for £6.50 with Nectar,SIMPLE_FIXED_PRICE | MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,2012773,Guinness Original 4x440ml,6.3,3.58,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8264298,Carling 4 x 568ml Black Label Premium Lager Beer Cans,6.5,2.86,ltr,True,6.0,2.64,True,Buy 1 for 6,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8261884,Madri Excepcional 4 x 440ml 0.0% Alcohol Free Lager Beer Can,5.0,2.84,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,7796949,Kronenbourg 1664 Lager Beer Cans 4 x 568ml Pint,6.4,2.82,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,7577186,Budweiser Lager Beer Pint Cans 4x568ml,6.75,2.97,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8169714,Greene King IPA India Pale Ale Cans 4 x 500ml,5.1,2.55,ltr,True,4.0,2.0,True,Buy 1 for 4,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,2525136,Black Sheep Ale 500ml,2.35,4.7,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8112780,Madri Excepcional Premium Lager Beer Can 4x440ml,6.6,3.75,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8206502,Leffe Blonde 500ml,2.85,5.7,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8232072,Paulaner Munchner Hell Munich Lager 0.5L,3.05,6.1,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,2829890,Fuller's London Pride 4.7% Amber Ale Beer Bottle 500ml,2.7,5.4,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,7825180,Shipyard American IPA Ale Beer Bottle 500ml,2.5,5.0,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,3373125,Stella Artois Premium Lager Beer Bottle 660ml,2.85,4.32,ltr,True,,,True,Buy any 3 for £6.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,7691861,Estrella Damm Lager Spanish Beer Bottle 660ml,3.0,4.55,ltr,True,2.2,3.34,True,Save 25% with Nectar | Buy any 3 for £6.50 with Nectar,SIMPLE_FIXED_PRICE | MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,7921219,John Smith's Extra Smooth Ale Cans 10x440ml,12.25,2.78,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8193273,Jubel Mixed Pack 8x330ml,13.5,5.11,ltr,True,11.5,4.35,True,Buy 1 for 11.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8111445,Jubel Beer Cut with Peach 4x330ml,6.75,5.11,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8200196,"Sainsbury's 500ml Winter Warmer Ale Beer, Seasonal Edition, Taste the Difference",2.2,4.4,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8266962,"Sainsbury's 500ml Winter Special Ale Beer, Taste the Difference",2.85,5.7,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8205605,BrewDog Cold Beer Lager 4x440ml,4.15,2.36,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,7914647,Desperados 12 x 250ml Original Lager Beer Bottles,16.0,5.33,ltr,True,13.0,4.33,True,Buy 1 for 13,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8039990,Oakham Citra Session IPA 500ml,2.8,5.6,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,7178166,Heineken Premium Lager Beer Bottles 12x330ml,13.0,3.28,ltr,True,10.0,2.52,True,Buy 1 for 10,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8085841,Carlsberg Export Lager Beer 4x568ml,5.95,2.62,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8266989,Erdinger 500ml Brauhaus Helles Lagerbier Bottle,3.15,6.3,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,7998185,Stella Artois Gluten Free Premium Lager Beer Bottles 4x330ml,6.25,4.73,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,7707310,St Austell Brewery Tribute Ale 4x500ml,6.4,3.2,ltr,True,5.5,2.75,True,Buy 1 for 5.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,4187059,Marston's Old Empire Ale India Pale Ale (IPA) 500ml,2.0,4.0,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,3581629,Hoegaarden Belgian Wheat Beer Bottle 750ml,4.2,5.6,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8083298,Corona Lager Beer Bottle 620ml,2.95,4.76,ltr,True,,,True,Buy any 3 for £6.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8231538,Birrificio Angelo Poretti 4 x 568ml Lager Beer Cans,6.0,2.64,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8112748,Northern Monk Heathen Hazy IPA 440ml,3.8,8.64,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8266000,Sapporo 660ml Premium Beer Bottle,3.0,4.55,ltr,True,,,True,Buy any 3 for £6.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8264510,Damm Lemon 10 x 44cl Clara Lemon Flavoured Lager Beer Cans,13.0,2.95,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8232141,Murphy's 10 x 440ml Draught Irish Stout 4% ABV Multipack Beer Cans,12.25,2.78,ltr,True,10.0,2.27,True,Buy 1 for 10,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8185486,Fosters Proper Lager Shandy Beer Can 4x440ml,4.0,2.27,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,7642387,Hogs Back Traditional English Ale 500ml,2.5,5.0,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8168642,Beavertown Lunar Haze Hazy IPA x4 330ml,7.5,5.68,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,7689549,Desperados Tequila Lager Beer Bottle 650ml,3.4,5.23,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8150882,Badger Master Stoat Coffee Stout 500ml,2.45,4.9,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8159047,Coors Lager Beer Can 4 x 568ml,5.75,2.53,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8192565,Mahou 12 x 330ml Lager Beer Bottles,16.5,4.17,ltr,True,12.0,3.03,True,Buy 1 for 12,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8264991,Cruzcampo 4 x 440ml Sevilla Orange Flavoured Lager Beer Cans,5.5,3.12,ltr,True,4.5,2.55,True,Buy 1 for 4.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8258755,BrewDog 4 x 330ml Tropical Hazy Jane New England IPA Cans,6.5,4.92,ltr,True,5.0,3.78,True,Buy 1 for 5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8076771,Walker's 200g Oat Shortbread,2.7,13.5,kg,True,2.0,10.0,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8265998,Sapporo 4 x 440ml Premium Multipack Beer Cans,6.75,3.84,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,2012667,McEwan's Export Scottish Ale Cans 4x500ml,5.7,2.85,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8232414,Paulaner Weissbier Munich Wheat Beer 500ml,2.85,5.7,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8244135,Polly's Lupo Capisco Pale Ale 440ml,3.8,8.64,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8086602,Tyskie Polish Beer Lager Cans 4x500ml,6.0,3.0,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8033873,Tiny Rebel Clwb Tropica IPA Beer 4x330ml,6.85,5.19,ltr,True,5.0,3.79,True,Buy 1 for 5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8185425,Korev 4x440ml,6.5,3.69,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,4184232,Gold Label Very Strong Special Beer 4x330ml,6.85,5.19,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,7852541,BrewDog Elvis Juice Grapefruit Beer 4x330ml,6.5,4.92,ltr,True,5.0,3.78,True,Buy 1 for 5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,7914359,Heineken Premium Lager Beer Cans 4 x 440ml,5.75,3.27,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8192563,Mahou Lager Beer Can 4x440ml,7.0,3.98,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8158956,Mahou Cerveza Premium 660ml,3.2,4.85,ltr,True,,,True,Buy any 3 for £6.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8112744,Northern Monk Faith Hazy Pale Ale 4x330ml,6.75,5.11,ltr,True,5.5,4.16,True,Buy 1 for 5.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8185231,Cruzcampo Sevilla Lager Beer Bottle 660ml,2.95,4.47,ltr,True,2.2,3.33,True,Save 25% with Nectar | Buy any 3 for £6.50 with Nectar,SIMPLE_FIXED_PRICE | MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8229583,Madri 15 x 440ml Excepcional Premium Lager Beer Cans,20.5,3.11,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8227627,Theakston Nowt Old Peculier 500ml,2.25,4.5,ltr,True,1.9,3.8,True,Buy 1 for 1.9,SIMPLE_FIXED_PRICE,2026-11-25T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8264870,Birra Moretti Sale di Mare 10 x 330ml Unfiltered Premium Lager Beer Cans,15.0,4.55,ltr,True,10.0,3.03,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,2435930,Budweiser 4 x 300ml Lager Beer Bottles,5.75,4.79,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,7965797,Sol Original de Mexico 12 x 330ml Premium Lager Bottles,12.0,3.03,ltr,True,8.0,2.02,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8151509,Old Speckled Hen Gluten Free Pale Ale Beer 500ml,2.65,5.3,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8212629,Cruzcampo Sevilla 4 x 568ml Lager Beer 4.4% ABV Pint Cans,6.75,2.97,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,7704551,King Goblin Ruby Ale Beer Bottle 500ml,2.45,4.9,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8221845,San Miguel 620ml,2.75,4.44,ltr,True,,,True,Buy any 3 for £6.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8064879,Titanic Brewery Plum Porter 500ml,2.75,5.5,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8172956,BrewDog Wingman Session IPA 4x330ml,6.5,4.92,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8032236,San Miguel Premium Lager Beer Cans 4x568ml,7.5,3.3,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8085845,Wainwright Golden Ale Beer Cans 4 x 500ml,6.0,3.0,ltr,True,5.15,2.57,True,Buy 1 for 5.15,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8113206,BrewDog 0.5% Low Alcohol Hazy Jane New England IPA 4 x 330ml,5.0,3.79,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8204337,Lucky Saint 0.5% Low Alcohol Unfiltered Lager 500ml,2.4,4.8,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,6358230,Robinsons Old Tom Ale 330ml,3.0,9.09,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,2368184,Boddingtons Draught Bitter 4x440ml,4.75,2.7,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,2016061,Stella Artois Premium Lager Beer Cans 4x440ml,5.75,3.27,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8225994,Budweiser Budvar Original Czech Lager 4 x 440ml,6.5,3.69,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,2030654,Red Stripe 4 x 440ml Jamaica Lager Beer Cans,6.0,3.41,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8013820,Sierra Nevada Pale Ale Can 355ml,2.35,6.62,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,3147009,Fuller's Organic Honey Dew 5.0% Ale Beer Bottle 500ml,2.85,5.7,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8267322,Asahi 4 x 440ml Super Dry Lager Beer Cans,7.75,4.4,ltr,True,6.25,3.55,True,Buy 1 for 6.25,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8254620,Stiegl 500ml Goldbrau Lager Beer Can,3.05,6.1,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8152896,Corona Extra Cans 4x440ml,6.5,3.69,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8269805,Lucky Saint 4 x 330ml 0.5% Alcohol Free Lime & Sea Salt Lager Beer Cans,6.25,4.73,ltr,True,5.5,4.16,True,Buy 1 for 5.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8160522,Spaten Premium Helles Craft Lager Beer Bottle 500ml,2.8,5.6,ltr,True,,,True,Buy any 3 for £6.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8279442,Bass 500ml Pale Ale Beer,1.5,3.0,ltr,True,1.0,2.0,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8108455,Wye Valley Brewery HPA Hereford Pale Ale 500ml,2.55,5.1,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8266879,Modelo 620ml Especial Premium Lager Beer Bottle,3.2,5.16,ltr,True,,,True,Buy any 3 for £6.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8168339,Northern Monk Lucy Ketchin IPA 440ml,3.7,8.41,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8197108,BrewDog Lost Lager 15x440ml,15.5,2.35,ltr,True,13.0,1.97,True,Buy 1 for 13,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8200186,"Sainsbury's 500ml Chocolate Orange Stout, Taste the Difference",2.2,4.4,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8238678,Lucky Saint German Weissbier 0.5% Low Alcohol Beer 500ml,2.4,4.8,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8182058,Beavertown Lupuloid IPA 440ml,4.1,9.32,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8265495,Daura Damm 4 x 330ml Gluten Free Beer Cans,7.0,5.3,ltr,True,5.75,4.35,True,Buy 1 for 5.75,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8159654,Hobgoblin Gold Ale Beer Pint Can 4x568ml,6.25,2.75,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8230213,Estrella Damm Alcohol Free Beer Barcelona 440ml,5.15,2.93,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,3618745,Theakston Old Peculier Ale 500ml,2.75,5.5,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,3944790,Greene King Abbot Ale Beer Cans 4x500ml,6.1,3.05,ltr,True,5.4,2.7,True,Buy 1 for 5.4,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8234524,San Miguel Premium Lager Beer 15 x 440ml,18.5,2.8,ltr,True,14.0,2.12,True,Buy 1 for 14,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8258786,BrewDog 10 x 330ml Hazy Jane Cans,14.0,4.24,ltr,True,10.0,3.03,True,Buy 1 for 10,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,2349275,Guinness Original Stout 500ml,2.75,5.5,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8159374,Corona Cero 0.0% Alcohol Free Beer 12 x 330ml,13.0,3.28,ltr,True,9.0,2.27,True,Buy 1 for 9,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8114311,Corona Cero 0.0% Alcohol Free 4 x 330ml,5.25,3.98,ltr,True,4.0,3.03,True,Buy 1 for 4,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,7754544,Peroni Nastro Azzurro Beer Lager Bottle 620ml,3.2,5.16,ltr,True,2.2,3.55,True,Buy 1 for 2.2 | Buy any 3 for £6.50 with Nectar,SIMPLE_FIXED_PRICE | MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,7982242,Budweiser 15 x 440ml Lager Beer Cans,17.5,2.65,ltr,True,,,True,Buy any 2 for £23.00 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,3765449,Beck's Blue 0.0% Alcohol Free Beer Bottles x6 275ml,4.75,2.88,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8265761,Modern Classics 6 x 500ml Collection Ales Bottles,13.0,4.33,ltr,True,10.0,3.33,True,Buy 1 for 10,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8113222,Beavertown Neck Oil Session IPA 10x330ml,16.75,5.08,ltr,True,12.0,3.64,True,Buy 1 for 12,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,6691085,Sharp's Doom Bar Amber Ale Beer Bottle 500ml,2.85,5.7,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8086578,Doom Bar Amber Ale 10x440ml,13.75,3.12,ltr,True,,,True,Buy any 2 for £20.00 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-12-16T00:00:00Z,2026-12-21T00:00:00Z
+2026-12-15,beer-all,listing,7795365,John Smith's Extra Smooth Ale Cans 18 x 440ml,18.0,2.27,ltr,True,13.0,1.64,True,Buy 1 for 13,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,6546431,Birra Moretti Lager Beer Bottle 660ml,3.15,4.77,ltr,True,,,True,Buy any 3 for £6.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8113230,BrewDog 0.5% Low Alcohol Mixed Pack 8 x 330ml,10.0,3.79,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,2258348,Newcastle Brown Ale Bottle 550ml,2.7,4.91,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8012843,Stella Artois Premium Lager Beer Bottles 12x330ml,13.5,3.41,ltr,True,10.5,2.65,True,Buy 1 for 10.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8221797,Mahou Beer 4 x 330ml,6.5,4.92,ltr,True,,,True,Meal Deal for £15.00 with Nectar,MEAL_MULTI_DEAL_FOR_X,2026-10-15T23:00:00Z,2027-02-09T00:00:00Z
+2026-12-15,beer-all,listing,7356578,"Sainsbury's India Pale Ale (IPA), Taste the Difference 500ml",2.4,4.8,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,6830756,Old Crafty Hen 6.5% Ale Beer 500ml,2.95,5.9,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,7962162,Peroni Nastro Azzurro 0% Alcohol Free Beer 4 x 330ml,5.75,4.36,ltr,True,4.5,3.41,True,Buy 1 for 4.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-05T00:00:00Z
+2026-12-15,beer-all,listing,8231709,Peroni Nastro Azzurro Italian Beer Fridge Pack 10 x 330ml,14.0,4.24,ltr,True,11.0,3.33,True,Buy 1 for 11,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,6024912,Stella Artois Premium Lager Pint Cans 4x568ml,6.75,2.97,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,7940113,Asahi Super Dry Beer Lager Bottle 620ml,3.1,5.0,ltr,True,,,True,Buy any 3 for £6.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8231405,Birrificio 10 x 440ml Angelo Poretti Premium Lager Beer Cans,13.0,2.95,ltr,True,,,True,Buy any 2 for £20.00 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-12-16T00:00:00Z,2026-12-21T00:00:00Z
+2026-12-15,beer-all,listing,7855970,Ghost Ship Pale Ale 4x440ml,6.3,3.58,ltr,True,5.0,2.84,True,Buy 1 for 5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8271355,Hawkstone 33cl Lager Gift Set,10.0,30.3,ltr,True,8.0,24.24,True,Buy 1 for 8,SIMPLE_FIXED_PRICE,2026-12-12T00:00:00Z,2026-12-25T00:00:00Z
+2026-12-15,beer-all,listing,7455480,Erdinger Alkoholfrei 0.5% Low Alcohol Wheat Beer 500ml,2.1,4.2,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8045242,Leffe Blonde 0.0% Alcohol Free Beer Bottles 6 x 250ml,5.25,3.5,ltr,True,4.0,2.67,True,Buy 1 for 4,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2026-12-31T00:00:00Z
+2026-12-15,beer-all,listing,8062385,BrewDog Lost Planet First Lager 10x440ml,13.5,3.07,ltr,True,9.0,2.05,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,7707305,St Austell Brewery Proper Job Cornish IPA 500ml,2.55,5.1,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8227358,Hawkstone 4 x 330ml Premium Lager Beer Bottles,8.5,6.44,ltr,True,7.95,6.02,True,Buy 1 for 7.95,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8159379,Peroni Nastro Azzurro 0.0% Alcohol Free Beer 12 x 330ml,13.25,3.35,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8159222,Asahi Super Dry Lager Beer Bottles 12x330ml,20.0,5.05,ltr,True,14.0,3.54,True,Buy 1 for 14,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,6546263,Peroni Nastro Azzurro Beer Lager Bottles 12x330ml,19.5,4.92,ltr,True,13.0,3.28,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-09T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8044320,Guinness 0.0% Alcohol Free Stout Beer Cans 4 x 440ml,5.45,3.1,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,7982258,Budweiser 20 x 300ml Lager Beer Bottles,18.0,3.0,ltr,True,12.0,2.0,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,6639802,Corona 12 x 330ml Extra Premium Lager Beer Bottles,16.5,4.17,ltr,True,10.0,2.53,True,Buy 1 for 10,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8112768,Birra Moretti Premium Lager Cans 10x330ml,12.75,3.86,ltr,True,,,True,Buy any 2 for £20.00 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-12-16T00:00:00Z,2026-12-21T00:00:00Z
+2026-12-15,beer-all,listing,8185449,Cruzcampo Sevilla Lager Beer Can 10x440ml,13.0,2.95,ltr,True,10.0,2.27,True,Buy 1 for 10,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8273884,Graze Oat Boosts 3 x 40g Cherry Bakewell Flapjacks,2.75,22.92,kg,False,,,,,,,
+2026-12-15,beer-all,listing,7746983,Corona 18 x 330ml Extra Premium Lager Beer Bottles,21.0,3.54,ltr,True,15.0,2.53,True,Buy 1 for 15,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,7910070,Foster's 18 x 440ml Lager Beer Cans,13.0,1.64,ltr,True,10.0,1.26,True,Buy 1 for 10,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8156445,Guinness Draught Stout Beer Can 8x440ml,11.75,3.34,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,7643851,Peroni Nastro Azzurro Beer Lager Bottles 18x330ml,26.75,4.5,ltr,True,19.0,3.2,True,Buy 1 for 19,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8160472,Guinness Draught 0.0% Alcohol Free Beer 10 x 440ml,13.25,3.01,ltr,True,10.0,2.27,True,Buy 1 for 10,SIMPLE_FIXED_PRICE,2026-11-25T00:00:00Z,2027-01-26T00:00:00Z
+2026-12-15,beer-all,listing,7855717,Carling Original Lager Beer Cans x18 440ml,13.0,1.64,ltr,True,10.0,1.26,True,Buy 1 for 10,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8232253,Adnams Southwold Ghost Ship 0.5% Low Alcohol Pale Ale x4 440ml,5.0,2.84,ltr,True,4.5,2.56,True,Buy 1 for 4.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-05T00:00:00Z
+2026-12-15,beer-all,listing,7855530,Heineken 0.0% Alcohol Free Lager Beer Can 6 x 330ml,5.0,2.53,ltr,True,4.5,2.28,True,Buy 1 for 4.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,7961376,Kronenbourg 1664 Lager Beer Cans 15 x 440ml,15.75,2.39,ltr,True,11.0,1.67,True,Buy 1 for 11,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,7659081,Coors Lager 18 x 440ml,13.5,1.7,ltr,True,9.5,1.2,True,Buy 1 for 9.5 | Buy any 2 for £20.00 with Nectar,SIMPLE_FIXED_PRICE | MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-12-11T00:00:00Z,2026-12-21T00:00:00Z
+2026-12-15,beer-all,listing,7985395,Heineken 0.0% Alcohol Free Premium Lager Beer Bottle 12 x 330ml,11.5,2.9,ltr,True,9.0,2.27,True,Buy 1 for 9,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8112786,Madri Excepcional Premium Lager Beer Can10 x 440ml,15.25,3.47,ltr,True,11.0,2.5,True,Buy 1 for 11 | Buy any 2 for £20.00 with Nectar,SIMPLE_FIXED_PRICE | MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-12-16T00:00:00Z,2026-12-21T00:00:00Z
+2026-12-15,beer-all,listing,8133312,Lucky Saint 0.5% Low Alcohol Lager 4 x 330ml,6.25,4.73,ltr,True,5.0,3.78,True,Buy 1 for 5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,7966544,Beavertown Neck Oil Session IPA 4x330ml,7.5,5.68,ltr,True,5.5,4.17,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,7911803,San Miguel 10 x 440ml Premium Lager Beer Cans,14.0,3.18,ltr,True,11.0,2.5,True,Buy 1 for 11 | Buy any 2 for £20.00 with Nectar,SIMPLE_FIXED_PRICE | MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-12-16T00:00:00Z,2026-12-21T00:00:00Z
+2026-12-15,beer-all,listing,7613831,San Miguel Premium Lager Beer Bottles 12x330ml,14.5,3.66,ltr,True,10.0,2.52,True,Buy 1 for 10,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8156443,Guinness Draught In Can Stout Beer 12x440ml,17.5,3.31,ltr,True,13.0,2.46,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,7855845,Estrella Damm Lager Beer Bottles 12x330ml,18.5,4.67,ltr,True,12.5,3.16,True,Buy 1 for 12.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,3168936,Timothy Taylor's Landlord Ale 500ml,2.55,5.1,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8258789,BrewDog 10 x 330ml Punk IPA Cans,14.0,4.24,ltr,True,10.0,3.03,True,Buy 1 for 10,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,2250786,Guinness Draught Stout Beer Cans 4x440ml,5.75,3.27,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,7914356,Heineken 15 x 440ml Premium Lager Beer Cans,16.0,2.42,ltr,True,12.0,1.82,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8032238,Carlsberg Danish Pilsner Lager Beer Can 18x440ml,13.0,1.64,ltr,True,9.5,1.2,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-12-11T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8151500,Old Speckled Hen Pale Ale Beer Cans 4x500ml,6.0,3.0,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,2135007,Holsten Pils Lager Beer Cans 4x440ml,5.0,2.84,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8151448,Bishops Finger Shepherd Neame Kentish Strong Ale 500ml,2.3,4.6,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8153048,Old Speckled Hen Pale Ale Beer Cans 10x440ml,13.25,3.01,ltr,True,11.0,2.5,True,Buy 1 for 11,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,7966521,Beavertown Gamma Ray American Pale Ale 4x330ml,7.35,5.57,ltr,True,5.5,4.17,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,7803280,Whitstable Bay Pale Ale 500ml,2.5,5.0,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,6406398,Leffe Blonde Abbey Beer Bottles 4x330ml,6.75,5.11,ltr,True,5.5,4.16,True,Buy 1 for 5.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,2519180,John Smith's Extra Smooth Ale Cans 4x440ml,5.55,3.15,ltr,True,5.0,2.84,True,Buy 1 for 5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8265157,Hobgoblin 15 x 440ml Session IPA Ale Beer Cans,13.0,1.97,ltr,True,11.0,1.67,True,Buy 1 for 11,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8009349,BrewDog Hazy Jane New England IPA 4x330ml,6.5,4.92,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,6500558,Erdinger Weissbier Wheat Beer Bottle 500ml,2.65,5.3,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8185453,Stella Artois 18 x 330ml Premium Lager Beer Bottles,18.0,3.03,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8116032,St Austell Brewery Tribute Pale Ale 10x440ml,13.25,3.01,ltr,True,,,True,Buy any 2 for £23.00 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8230162,Murphy's Draught Irish Stout 4% ABV Multipack Beer Cans 4 x 440ml,5.3,3.01,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8223607,Northern Monk A Little Faith Juicy Tropical Hazy Session IPA 8 x 330ml,12.0,4.55,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8271702,Estrella Damm 10 x 440ml Barcelona Alcohol Free Beer Cans,11.0,2.5,ltr,True,9.25,2.1,True,Buy 1 for 9.25,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8233014,Heineken Original Premium Lager Beer 5% ABV Can 10 x 440ml,12.5,2.84,ltr,True,,,True,Buy any 2 for £20.00 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-12-16T00:00:00Z,2026-12-21T00:00:00Z
+2026-12-15,beer-all,listing,6515515,Badger Fursty Ferret Ale 500ml,2.45,4.9,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,2798509,Hobgoblin Ruby Ale Beer Bottle 500ml,2.0,4.0,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8001997,BrewDog Punk 0.5% Low Alcohol IPA 4 x 330ml,5.0,3.79,ltr,True,4.0,3.03,True,Buy 1 for 4,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,6551924,Birra Moretti Lager Beer Bottles 4 x 330ml,7.0,5.3,ltr,True,5.5,4.16,True,Buy 1 for 5.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8200190,"Sainsbury's London Porter Dark Beer, Taste the Difference 500ml",2.2,4.4,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,3294550,Badger Golden Champion 500ml,2.45,4.9,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8114908,"Vocation Brewery Hop, Skip & Juice Hazy Pale Ale 4 x 330ml",7.6,5.76,ltr,True,5.5,4.17,True,Buy 1 for 5.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8037785,Budweiser Lager Beer Bottles 12x300ml,13.0,3.28,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8177992,Lucky Saint 4 x 330ml Hazy IPA 0.5% Low Alcohol Cans,6.25,4.73,ltr,True,5.0,3.78,True,Buy 1 for 5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8258936,BrewDog 10 x 330ml Mix Pack Cans,14.0,4.24,ltr,True,10.5,3.18,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8044316,Adnams Southwold Ghost Ship 0.5% Low Alcohol Beyond the Pale Ale 500ml,1.65,3.3,ltr,True,1.35,2.7,True,Buy 1 for 1.35,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-05T00:00:00Z
+2026-12-15,beer-all,listing,8123210,Birra Moretti 330ml Glass Gift Set,9.0,9.0,ea,True,7.0,7.0,True,Buy 1 for 7,SIMPLE_FIXED_PRICE,2026-12-12T00:00:00Z,2026-12-25T00:00:00Z
+2026-12-15,beer-all,listing,7855600,Peroni Nastro Azzurro Gluten Free Beer Lager Bottles 4x330ml,7.75,5.87,ltr,True,7.0,5.3,True,Buy 1 for 7,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8265696,Hawkstone 4 x 440ml Black Coffee Chocolate Suave Smooth British Stout Cans,8.5,4.83,ltr,True,7.95,4.52,True,Buy 1 for 7.95,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8185214,Guinness Nitrosurge Stout Beer Cans For Use with Nitrosurge Device 4.1% Vol 4x558ml,8.85,3.97,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8061668,1698 Bottled Conditioned Strong Ale 500ml,2.85,5.7,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8194787,Staropramen 4 x 440ml Premium Czech Style Pilsner Lager Beer Cans,6.5,3.69,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,2501925,Fuller's ESB 5.9% Ale Beer Bottle 500ml,2.95,5.9,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8219620,Greene King IPA India Pale Ale 10 x 440ml,8.0,1.82,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8061370,Tanqueray 0.0% Alcohol Free Spirit 70cl,17.5,25.0,ltr,True,11.0,15.71,True,Buy 1 for 11,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,6324875,Sainsbury's Medium Dry Low Alcohol Apple Cider 500ml,1.75,3.5,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8229414,Brooklyn Special Effects Alcohol Free Lager Beer Cans 4 x 330ml,4.75,3.6,ltr,True,4.0,3.03,True,Buy 1 for 4,SIMPLE_FIXED_PRICE,2026-12-15T00:00:00Z,2026-12-30T00:00:00Z
+2026-12-15,beer-all,listing,3096260,Peroni Nastro Azzurro Beer Lager Bottles 4x330ml,7.5,5.68,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8159652,Hobgoblin Ruby Ale Beer Pint Can 4x568ml,5.95,2.62,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8234333,"Sainsbury's English Special Ale 7.0%, Taste the Difference 500ml",2.85,5.7,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,2502144,Fuller's London Pride 4.7% Amber Ale Beer Cans 4x500ml,7.0,3.5,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,7855843,Cobra Premium World Lager Beer Bottle 620ml,3.0,4.84,ltr,True,2.2,3.55,True,Save 25% with Nectar | Buy any 3 for £6.50 with Nectar,SIMPLE_FIXED_PRICE | MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,7638757,Kopparberg 0.0% Alcohol Free Mixed Fruit Cider 500ml,1.75,3.5,ltr,True,1.55,3.1,True,Buy 1 for 1.55,SIMPLE_FIXED_PRICE,2026-11-25T00:00:00Z,2027-01-26T00:00:00Z
+2026-12-15,beer-all,listing,3969908,Fuller's London Pride 4.7% Amber Ale Beer Bottles 4x500ml,7.0,3.5,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8242661,Augustiner Lagerbier Hell 500ml,3.5,7.0,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8151498,Old Speckled Hen Pale Ale Beer 500ml,2.35,4.7,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8266887,Modelo 12 x 355ml Especial Lager Beer Bottles,18.25,4.28,ltr,True,14.0,3.28,True,Buy 1 for 14,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,7910000,Sharp's Doom Bar Amber Ale Beer Can 4 x 500ml,6.9,3.45,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,7811132,Adnams Southwold Ghost Ship 500ml,2.35,4.7,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,7093148,Crabbies Original Alcoholic Ginger Beer 500ml,2.0,4.0,ltr,True,1.75,3.5,True,Buy 1 for 1.75,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,6025312,Corona Extra Premium Lager Beer bottles 4x330ml,6.25,4.73,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,7819700,Birra Moretti Lager Beer Cans 6 x 330ml,7.5,3.79,ltr,True,6.5,3.28,True,Buy 1 for 6.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,3618677,McEwan's Champion Ale 500ml,2.5,5.0,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8112782,Madri Excepcional Premium Lager Beer Bottle 12 x 330ml,17.75,4.48,ltr,True,,,True,Buy any 2 for £23.00 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8258940,BrewDog Wingman 10 x 330ml Session IPA Cans,14.0,4.24,ltr,True,10.0,3.03,True,Buy 1 for 10,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,7662228,Staropramen Premium Czech Lager 660ml,3.0,4.55,ltr,True,2.2,3.34,True,Save 25% with Nectar | Buy any 3 for £6.50 with Nectar,SIMPLE_FIXED_PRICE | MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8194049,Camden Town Brewery 4 x 440ml Hells Lager Beer Cans,7.25,4.12,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8159052,Coors Lager Beer Bottle 12 x 330ml,11.25,2.84,ltr,True,8.0,2.02,True,Buy 1 for 8,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8229817,Estrella Damm Barcelona 10 x 440ml,17.0,3.86,ltr,True,,,True,Buy any 2 for £23.00 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8230778,Staropramen 10 x 440ml,14.5,3.3,ltr,True,,,True,Buy any 2 for £20.00 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-12-16T00:00:00Z,2026-12-21T00:00:00Z
+2026-12-15,beer-all,listing,6546295,Foster's Lager Beer Cans 4 x 440ml,4.0,2.27,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,6007779,St Austell Brewery Tribute Ale 500ml,2.55,5.1,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8159382,Asahi Super Dry 0.0% Alcohol Free Cans 4 x 330ml,5.25,3.98,ltr,True,4.0,3.03,True,Buy 1 for 4,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-05T00:00:00Z
+2026-12-15,beer-all,listing,8012749,Camden Pale Ale Cans 4x330ml,6.75,5.11,ltr,True,5.0,3.79,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8031099,St Austell Brewery Proper Job Cornish IPA 4x440ml,6.7,3.81,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,7057184,Wainwright Golden Ale Beer Bottle 500ml,2.55,5.1,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8267425,Guinness 10 x 558ml 4.1% Vol Nitrosurge Stout Beer Cans (For Use with Nitrosurge Device),21.25,3.81,ltr,True,17.0,3.05,True,Buy 1 for 17,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8215658,Proper Job 0.5% Low Alcohol IPA,1.95,3.9,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8229811,Damm Lemon Flavoured Beer 4 x 330ml,4.6,3.48,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8151477,Spitfire Amber Ale 500ml,2.3,4.6,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8223274,Old Session Hen Easy Drinking Session Beer 500ml,1.6,3.2,ltr,True,1.0,2.0,True,Buy 1 for 1,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8264312,Carling 10 x 440ml Black Label Premium Lager Beer Cans,12.0,2.73,ltr,True,9.0,2.05,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8188375,Kronenbourg 1664 Blanc Premium Lager Beer Bottle 4 x 330ml,7.5,5.68,ltr,True,5.25,3.98,True,Buy 1 for 5.25,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8121833,Sainsbury's All Butter Chocolate Chip Shortbread 175g,1.65,9.43,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8233246,Celebrations 385g Milk Chocolate Tin,7.0,18.18,kg,True,5.0,12.99,True,Buy 1 for 5,SIMPLE_FIXED_PRICE,2026-08-25T23:00:00Z,2026-12-24T00:00:00Z
+2026-12-15,biscuits-all,listing,8254385,Fox's Rocky 5 x 25g Stack'd Vanilla Cream Flavour Multipack Biscuit Bar,1.55,12.4,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7887563,Fox's 180g Chocolatey Biscuits Triple Chocolate Cookies,2.5,13.89,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,2035857,McVitie's Jaffa Cakes Original Biscuits x10,1.5,13.64,kg,True,1.0,9.09,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8173315,Fox's Rocky 7 Caramel Multipack Biscuit Bars 136.5g,1.55,11.36,kg,True,1.25,9.16,True,Buy 1 for 1.25,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8144281,McVitie's Club Salted Caramel Flavour Biscuit Bars Multipack 7 x 22g,2.0,12.42,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8022370,Lotus Biscoff 150g Sandwich Cream Biscuits,1.5,10.0,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7783517,Sainsbury's Free From Chocolate Chip Cookies 150g,1.7,11.33,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8205104,Sainsbury's Shortcake Biscuits 200g,0.5,2.5,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,2036403,McVitie's Rich Tea Biscuits 300g,1.7,5.67,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8130136,McVitie's Hobnobs The Oaty One 255g,1.6,6.27,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8268415,McVitie's Hobnobs Oaty Milky 100g Chocolate Flavour Cream Biscuits,1.0,10.0,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7870060,Belvita Soft Bakes 5 x 50g Strawberry Filled Cereal Multipack Snack Bars,2.75,11.0,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8130126,Lotus Biscoff Biscuit 16x248g,1.7,6.85,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,2312569,McVitie's Jaffa Cakes Original Triple Pack Biscuits x33,3.75,9.33,kg,True,2.75,6.84,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,7907907,McVitie's Jaffa Cakes Original Biscuits Snack Pack 6x3 198g,2.5,12.63,kg,True,1.85,9.35,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8161680,McVitie's Iced Gems Multipack Biscuits 5x23g,1.5,13.04,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8175005,Cadbury Timeout 5 x 30g Roundie Milk Chocolate Multipack Wafer Biscuit Bars,2.0,13.33,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8101827,Fox's 350g Favourites Biscuit Selection Assortment,3.5,10.0,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7220367,McVitie's Fruit Shortcake Biscuits 200g,1.6,8.0,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7643503,Barny 5 x 25g Chocolate Multipack Soft Baked Bears,1.25,10.0,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,2242057,Wagon Wheels 6 Original Biscuits,1.5,6.94,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,6327553,Border Dark Chocolate & Ginger Biscuits 150g,2.25,15.0,kg,True,1.5,10.0,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,3682487,Tunnock's Dark Chocolate Caramel Wafers 8x30g,2.75,11.46,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8108356,Maryland 200g Cookies Chocolate Chip,1.7,8.5,kg,True,1.0,5.0,True,Buy 1 for 1,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8170596,Fox's Chocolatey 365g Cookies Assortment,5.5,15.07,kg,True,3.5,9.59,True,Buy 1 for 3.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2026-12-25T00:00:00Z
+2026-12-15,biscuits-all,listing,7311077,Nairn's Dark Chocolate Chip Oat Biscuit 200g,1.75,8.75,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8233696,Sainsbury's Jaffa Cakes Orange 150g,1.0,6.67,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,6435360,"Sainsbury's Dark Chocolate & Ginger Cookies, Taste the Difference 200g",2.95,14.75,kg,True,2.25,11.25,True,Buy 1 for 2.25,SIMPLE_FIXED_PRICE,2026-12-03T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,3965665,Lotus Biscoff Biscuit 250g,1.7,6.8,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8144736,McVitie's Gold Caramel Flavour Biscuit Bars Multipack 7x18.3g,2.0,15.58,kg,True,1.5,11.69,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8205115,Sainsbury's Biscuit Variety Pack 700g,2.15,3.07,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,6544333,Sainsbury's White Chocolate Cookies x5,1.5,0.3,ea,False,,,,,,,
+2026-12-15,biscuits-all,listing,8101819,Fox's 200g Biscuits Golden Crunch Creams,1.5,7.5,kg,True,1.0,5.0,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8173339,Toffee Crisp Biscuit Bar Multipack x7 130.9g,1.35,10.31,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,346733,"Sainsbury's Rich Tea Fingers, Fingers 250g",0.8,3.2,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8254383,Fox's Rocky 5 x 25g Stack'd Chocolate Cream Flavour Multipack Biscuit Bar,1.55,12.4,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,2453606,Tunnock's Milk Chocolate Teacakes Biscuits x10,2.75,17.19,kg,False,,,,,,,
+2026-12-15,beer-all,listing,8193279,Jubel Beer Cut with Peach 440ml,3.1,7.05,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,biscuits-all,listing,7144357,Sainsbury's 500g All Butter Scottish Shortbread Selection Tin,6.0,12.0,kg,True,5.0,10.0,True,Buy 1 for 4.5 | Buy 1 for 5,SIMPLE_FIXED_PRICE | SIMPLE_FIXED_PRICE,2026-11-11T00:00:00Z,2026-12-24T00:00:00Z
+2026-12-15,biscuits-all,listing,8076767,Walker's Shortbread Fingers x10 160g,1.85,11.56,kg,True,1.4,8.75,True,Buy 1 for 1.4,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,7100916,Oreo Original Cocoa Sandwich Cookies Pack 154g,1.5,9.74,kg,True,0.9,5.84,True,Buy 1 for .9,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,7329153,"Sainsbury's Shortbread Assortment All Butter Recipe, Taste the Difference 400g",5.8,14.5,kg,True,3.75,9.38,True,Save 1/3 with Nectar | Save 1/3 with Nectar,SIMPLE_FIXED_PRICE | SIMPLE_FIXED_PRICE,2026-12-10T00:00:00Z,2026-12-24T00:00:00Z
+2026-12-15,biscuits-all,listing,6544347,Sainsbury's Oatmeal & Raisin Cookies x5,1.5,0.3,ea,False,,,,,,,
+2026-12-15,biscuits-all,listing,7658910,Belvita 5 x 45g Chocolate Chip Multipack Cereal Biscuit Snack Bars,1.25,5.56,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,6008914,McVitie's Hobnobs Milk Chocolate Biscuits 262g,2.25,8.59,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8076533,Sainsbury's 250g Lebkuchen Stars,1.75,7.0,kg,True,0.95,3.8,True,Buy 1 for 1 | Buy 1 for .95,SIMPLE_FIXED_PRICE | SIMPLE_FIXED_PRICE,2026-12-10T00:00:00Z,2026-12-24T00:00:00Z
+2026-12-15,biscuits-all,listing,8240152,Fox's Chocolatey 355g Biscuit Selection Box,5.5,15.49,kg,True,5.0,14.08,True,Buy 1 for 5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2026-12-25T00:00:00Z
+2026-12-15,biscuits-all,listing,8100959,Maryland 400g Cookies Twin Pack Chocolate Chip,2.5,6.25,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8076537,Sainsbury's 250g Milk Chocolate Lebkuchen Hearts,1.75,7.0,kg,True,1.0,4.0,True,Buy 1 for 1 | Buy 1 for 1,SIMPLE_FIXED_PRICE | SIMPLE_FIXED_PRICE,2026-12-10T00:00:00Z,2026-12-24T00:00:00Z
+2026-12-15,biscuits-all,listing,8173317,Fox's Rocky 7 Original Multipack Biscuit Bars 133g,1.55,11.36,kg,True,1.25,9.16,True,Buy 1 for 1.25,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,7499532,Fox's180g Chocolatey Biscuits Milk Chocolate Cookies,2.5,14.29,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8045298,Maryland 6 Cookies Minis Multipacks Double Chocolate,1.55,13.14,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,2030104,Fox's 125g Biscuits Party Rings Tray,1.0,8.0,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,6326636,Fox's 500g Biscuits Classic Biscuit Selection,5.5,10.0,kg,True,4.5,8.18,True,Buy 1 for 4.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2026-12-25T00:00:00Z
+2026-12-15,biscuits-all,listing,8170978,Bahlsen Choco Leibniz Dark 111g,2.25,20.27,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,6544339,Sainsbury's Double Chocolate Cookies x5,1.5,0.3,ea,False,,,,,,,
+2026-12-15,biscuits-all,listing,8142831,McVitie's Penguin Original Biscuit Bars 14 x 24.6g,2.5,7.26,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7610884,McVitie's Mini Gingerbread Men Multipack Biscuits 6x19g,1.5,12.93,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8170982,Bahlsen Choco Leibniz Milk 111g,2.25,20.27,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,6321644,McVitie's Rich Tea The Classic One Twin Pack 2x300g,3.2,5.33,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,2199993,McVitie's Dark Chocolate Digestive Biscuits 266g,2.25,8.46,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,6435322,"Sainsbury's Stem Ginger Cookies, Taste the Difference 200g",2.95,14.75,kg,True,2.25,11.25,True,Buy 1 for 2.25,SIMPLE_FIXED_PRICE,2026-12-03T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8221649,Sainsbury's Biscuits for Cheese Selection 500g,3.95,7.9,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8205100,Sainsbury's Chocolate Malted Milks 250g,1.7,6.8,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8230836,KitKat 2 Finger Milk Chocolate Biscuit Bar Multipack 18 x 20.7g,3.95,10.6,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8247858,Blue Riband 6 Vanilla White Wafer Biscuit Bar Multipack 90g,1.0,11.11,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8207941,"Sainsbury's Scottish Shortbread Fingers, Taste the Difference 160g",2.6,16.25,kg,True,2.15,13.44,True,Buy 1 for 2.15,SIMPLE_FIXED_PRICE,2026-12-03T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,1364729,Sainsbury's Garibaldi Biscuits 200g,1.6,8.0,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8076769,Walker's Shortbread Highlanders x8 160g,2.6,16.25,kg,True,2.0,12.5,True,Buy 1 for 2,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8074890,Fox's Viennese 350g Biscuit Selection Box,5.5,15.71,kg,True,4.75,13.57,True,Buy 1 for 4.75,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,7499865,Belvita 5 x 50.6g Yogurt Crunch Multipack Cereal Biscuit Snack Bars,2.75,10.87,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8269337,Fox's Chocolatey 157g Milk Chocolate Half Coated Cookies,2.5,15.92,kg,True,1.75,11.14,True,Buy 1 for 1.75,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8208195,"Oreo 154g Gingerbread Sandwich Biscuit, Limited Edition",1.5,9.74,kg,True,0.9,5.84,True,Buy 1 for .9,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8268538,McVitie's Hobnobs 100g Oaty Milky Biscuits,1.0,10.0,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,6327531,Border Biscuits Butterscotch 150g,2.25,16.67,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8230683,"Sainsbury's 160g Spiced Scottish Shortbread Fingers, Taste the Difference",2.6,16.25,kg,True,2.0,12.5,True,Buy 1 for 1.95 | Buy 1 for 2,SIMPLE_FIXED_PRICE | SIMPLE_FIXED_PRICE,2026-12-10T00:00:00Z,2026-12-24T00:00:00Z
+2026-12-15,biscuits-all,listing,7005321,Mikado Milk Chocolate Biscuits 75g,1.4,18.67,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8264103,"Sainsbury's 360g Scottish Shortbread Petticoat Tails, Taste the Difference",3.75,10.42,kg,True,3.0,8.34,True,Buy 1 for 3,SIMPLE_FIXED_PRICE,2026-12-03T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8083360,Sainsbury's Shorties 300g,1.25,4.17,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8074581,Kinder Cards Chocolate & Milk Wafer Biscuit Multipack 8x12.8g,2.15,21.0,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,6017876,"Nairn's Wheat Free, Ginger Biscuits 200g",1.75,8.75,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8265072,Sainsbury's Free From 75g Mini Chocolate Chip Star Biscuit,1.5,20.0,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8205095,Sainsbury's Malted Milk Twists 150g,0.7,4.67,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7745155,Nairn's Gluten Free Biscuit Breaks Oats & Stem Ginger 160g,2.25,14.06,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7246811,Sainsbury's Coconut Rings 200g,1.0,5.0,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8234041,Sainsbury's Free From 250g Shortbread Rounds,3.5,14.0,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7747518,Kinder Happy Hippo Milk Hazelnut & Chocolate Biscuits Multipack 5x20.7g,1.85,17.96,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8269433,Belvita Minis 95g Honey & Chocolate Chips Multipack Biscuit,2.0,21.05,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8230730,KitKat 2 Finger White Biscuit Bar Multipack 8 x 20.7g,2.2,13.29,kg,True,1.6,9.67,True,Buy 1 for 1.6,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8079306,Border Fiery Ginger Crunch 135g,2.25,16.67,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8212080,Arnott's Tim Tam 9 x Original Chocolatey Biscuit Bars 163g,2.5,15.34,kg,True,1.5,9.2,True,Buy 1 for 1.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8101079,LU Le Petit Beurre Biscuits With Butter & a Hint of Salt 167g,2.25,13.47,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,6435326,"Sainsbury's Quadruple Chocolate Cookies, Taste the Difference 200g",2.95,14.75,kg,True,2.25,11.25,True,Buy 1 for 2.25,SIMPLE_FIXED_PRICE,2026-12-03T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8232267,Sainsbury's Free From 166g Digestive Chocolate,2.0,12.05,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8033236,McVitie's Milk Chocolate Digestive Biscuits the Caramel One 250g,2.25,9.0,kg,True,1.85,7.4,True,Buy 1 for 1.85,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8209792,McVitie's Signature Caramel Chocolate Rounds Biscuits 109g,2.0,18.35,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8263953,Sainsbury's 150g Mini Spekulatius Biscuits with Chocolate,1.75,11.67,kg,True,1.0,6.67,True,Buy 1 for 1 | Buy 1 for 1,SIMPLE_FIXED_PRICE | SIMPLE_FIXED_PRICE,2026-12-10T00:00:00Z,2026-12-24T00:00:00Z
+2026-12-15,biscuits-all,listing,7495500,Sainsbury's chocolate wafers 9x19.2g,1.6,9.26,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7723697,Fox's 180g Chocolatey Biscuits White Chocolate Cookies,2.5,13.89,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8207230,Sainsbury's All Butter Toffee Shortbread 175g,1.65,9.43,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8204957,Maryland 6 Cookies Minis White Multipacks Chocolate Chip,1.55,13.05,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8204969,"McVitie's Digestives 266g Milk Chocolate Gingerbread Biscuit, Festive Edition",2.25,8.46,kg,True,1.5,5.64,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2026-12-25T00:00:00Z
+2026-12-15,biscuits-all,listing,7764322,Border Biscuits Sharing Pack 400g,4.5,11.25,kg,True,4.0,10.0,True,Buy 1 for 4,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8189905,Blue Riband Hazelnut Wafer Biscuit Bar Multipack x6 108g,1.0,9.26,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7920028,Oreo 6 x 22g Lunchbox Vanilla Chocolate Sandwich Biscuits Snack,1.25,9.47,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8004049,Border Dark Chocolate Ginger Chocolate Bars x 6 144g,2.0,13.89,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8175025,Jammie Dodgers 16 Raspberry Flavour Biscuits Jumbo 280g,1.5,5.36,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7496878,Sainsbury's Milk Choc Double Take 8x21.5g,1.6,9.3,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8205111,Sainsbury's 400g Chocolate Chip Digestives,1.3,3.25,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,3601679,Caxton Pink & White Wafers 85g,0.75,8.82,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7783494,Sainsbury's Free From Ginger Crunch Cookies 150g,1.7,11.33,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8102101,"Sainsbury's Salted Caramel & Belgian Milk Chocolate Cookies, Taste the Difference x4",2.25,0.56,ea,True,1.75,0.44,True,Buy 1 for 1.75,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,2036571,McVitie's Digestives The Original Biscuits 225g,1.6,7.11,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7955636,McVitie's Digestives Milk Chocolate Biscuits 433g,3.5,8.08,kg,True,2.25,5.19,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8102107,"Sainsbury's Triple Belgian Chocolate Cookies, Taste the Difference x4",2.25,0.56,ea,True,1.75,0.44,True,Buy 1 for 1.75,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,7955692,McVitie's Digestives Dark Chocolate Biscuits 433g,3.5,8.08,kg,True,2.25,5.19,True,Save 1/3 with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,7878077,Nutella B-ready Chocolate Hazelnut Biscuit Snack Bars Multipack 6x22g,2.45,18.56,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7671002,Nairn's Chocolate Biscuit Breaks 160g,2.25,14.06,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8182648,Cadbury Animals 5 x 19.9g Multipack Mini Chocolate Biscuits,1.5,15.08,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8230848,KitKat 2 Finger Orange Chocolate Biscuit Bar Multipack 8 x 20.7g,2.2,13.29,kg,True,1.6,9.67,True,Buy 1 for 1.6,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8143660,Pink Panther Wafers 154g,0.95,6.17,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8119508,"Sainsbury's 180g Belgian Chocolate Shortbread Stars, Taste the Difference",4.5,25.0,kg,True,3.75,20.83,True,Buy 1 for 3.75,SIMPLE_FIXED_PRICE,2026-11-11T00:00:00Z,2026-12-24T00:00:00Z
+2026-12-15,biscuits-all,listing,7466431,OREO Double Creme Cocoa Sandwich Cookies with Vanilla Flavour Biscuits Pack 157 g,1.5,9.55,kg,True,0.9,5.73,True,Buy 1 for .9,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8177260,McVitie's Chocolate Digestive Mini's Multipack Biscuits 5x19g-,1.5,15.79,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7923585,Oreo 246g White Enrobed Chocolate Covered Sandwich Biscuits,2.0,8.13,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,6682711,Fox's 150g Biscuits Jam 'n' Cream Raspberry & Vanilla Biscuits,1.1,7.33,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8102097,"Sainsbury's Belgian Milk Chocolate Cookies, Taste the Difference x4",2.25,0.56,ea,True,1.75,0.44,True,Buy 1 for 1.75,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8168028,Organix 5 x 20g 12+ Months Mini Gingerbread Men Biscuits Toddler Multipack Snacks,2.65,26.5,kg,True,2.3,23.0,True,Buy 1 for 2.3,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8231751,Lu Le Petit Chocolat Chocolate Topped Biscuits 100g,2.25,22.5,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,2590011,Fox's 120g Biscuits Milk Chocolate Viennese,2.5,20.83,kg,True,1.5,12.5,True,Buy 1 for 1.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,6356247,"Sainsbury's Chocolate Chunk Scottish Shortbread, Taste the Difference 175g",2.95,16.86,kg,True,2.25,12.86,True,Buy 1 for 2.25,SIMPLE_FIXED_PRICE,2026-12-03T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,2116716,McVitie's Fig Rolls Biscuits 200g,1.5,7.5,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8269331,Fox's Chocolatey Rounds 117g Milk Chocolate Biscuits,2.5,21.37,kg,True,1.75,14.96,True,Buy 1 for 1.75,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,3682500,"Tunnock's Teacakes, Dark Chocolate x6",1.3,6.77,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8101640,Fox's Festive 350g The Snowman Biscuit Selection Tin,8.5,24.29,kg,True,6.5,18.57,True,Buy 1 for 6.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2026-12-25T00:00:00Z
+2026-12-15,biscuits-all,listing,8207248,Walker's Wee Shorties Mini Shortbread Fingers 6x25g,2.15,14.33,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8268417,McVitie's Digestives 315g Original Biscuits,1.9,6.03,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8257798,McVitie's Hobnobs The Oaty One 2 x 262g Milk Chocolate Twin Pack Biscuits,3.5,6.68,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8144741,McVitie's Penguin Original Biscuit Bar Multipack 7 x 24.6g,2.0,11.61,kg,True,1.25,7.26,True,Buy 1 for 1.25,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8151244,Tiny Rebel Clwb Tropical IPA 440ml,3.1,7.05,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8266837,Beavertown 4 x 330ml Cosmic Drop Lager with Tropical Fruit,7.1,5.38,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8062372,BrewDog Punk IPA Post Modern Classic 440ml,3.0,6.82,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8062378,BrewDog Elvis Juice Grapefruit Infused IPA 440ml,3.25,7.39,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8064663,Woodforde's Wherry Amber Ale 500ml,2.5,5.0,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8193553,Jubel Beer Cut with Grapefruit 440ml,3.1,7.05,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8099046,Guinness Foreign Extra Stout 4x325ml,8.15,6.27,ltr,True,7.5,5.77,True,Buy 1 for 7.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8232487,Shandy Shack Elderflower Lager 440ml,2.5,5.68,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8279495,BrewDog 440ml Cloud Engine DDH Neipa Can,4.0,9.09,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8285887,Mythos 660ml Premium Lager Beer Bottle,3.0,4.55,ltr,True,,,True,Buy any 3 for £6.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8223330,Jiddler's Tipple 440ml Big Day Pale Ale Craft Beer Can,3.5,7.95,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8267531,Hofbräu München 500ml Original Beer Bottle,3.45,6.9,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8271672,Ozzy Osbourne 44cl Diary of a Madman Asylum Amber Ale Gift Set,12.0,27.27,ltr,True,10.0,22.72,True,Buy 1 for 10,SIMPLE_FIXED_PRICE,2026-12-12T00:00:00Z,2026-12-25T00:00:00Z
+2026-12-15,beer-all,listing,8279493,Brewdog 440ml Triple Ripple Raspberry Ripple New England IPA Can,4.0,9.09,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8232489,Shandy Shack Raspberry Lager 440ml,2.5,5.68,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8062389,BrewDog Triple Hazy New England IPA 440ml,4.85,11.02,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8264329,Carling 660ml Black Label Premium Lager Beer Bottle,2.75,4.17,ltr,True,,,True,Buy any 3 for £6.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8266907,Korev 660ml Lager Beer Bottle,3.0,4.55,ltr,True,,,True,Buy any 3 for £6.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,biscuits-all,listing,80538,Sainsbury's Fig Rolls 200g,0.65,3.25,kg,False,,,,,,,
+2026-12-15,beer-all,listing,8274708,Daura 4 x 330ml Alcohol Free Beer Cans,5.0,3.79,ltr,True,4.0,3.03,True,Buy 1 for 4,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8068299,Stiegl Radler Grapefruit 0.5L,2.5,5.0,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8271386,Guinness Tankard & Fudge,10.0,11.01,kg,True,9.0,9.91,True,Buy 1 for 9,SIMPLE_FIXED_PRICE,2026-11-28T00:00:00Z,2026-12-24T00:00:00Z
+2026-12-15,beer-all,listing,8279300,Oakham 500ml Krush Single Hop Ale Beer,2.6,5.2,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8066949,St Peter's Plum Porter 500ml,2.25,4.5,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8266960,"Sainsbury's 1.5L Celebration Ale Beer, Limited Edition, Taste the Difference",11.0,7.33,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8232992,Fierce Iron Brew Beer Cooler 440ml,2.5,5.68,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8265694,BrewDog 440ml Emerald Daze Terpene Infused Hazy IPA Beer Can,4.1,9.32,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,7772448,Guinness West Indies Porter 500ml,2.55,5.1,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8031119,BrewDog Double Hazy 440ml,4.0,9.09,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8194065,Greene 10 x 440ml King Abbot Rich & Malty Premium Ale Cans,13.0,2.95,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8200494,Adnams Southwold Bitter 440ml,5.1,2.9,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8229748,Korev 10 x 440ml Lager Beer Cans,15.0,3.41,ltr,True,12.5,2.84,True,Buy 1 for 12.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8256555,Arbor 440ml Nashoba Can,3.5,7.95,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8224730,Lucky Saint Alcohol Free Superior Lemon Lager 4 x 330ml,6.25,4.73,ltr,True,5.0,3.78,True,Buy 1 for 5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8279498,BrewDog 440ml Liquid Visions Pacific Parallax DDH New Zealand Pale Can,4.0,9.09,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8062374,BrewDog Hazy Jane New England IPA 440ml,3.0,6.82,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,7855979,Adnams Ease Up IPA 500ml,2.45,4.9,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8220300,Beavertown Neck Oil Session IPA 440ml,3.35,7.61,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8227413,Full Circle Brew Co. Looper IPA 440ml,3.8,8.64,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8269818,Lucky Saint 10 x 330ml Alcohol Free Superior Unfiltered Lager Beer Cans,13.5,4.09,ltr,True,11.5,3.48,True,Buy 1 for 11.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,3443088,Tiger 640ml Asian Lager Beer Bottle,2.9,4.53,ltr,True,,,True,Buy any 3 for £6.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8062382,BrewDog Lost Lager Planet First 4x440ml,6.0,3.41,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8080469,Grolsch Premium Pilsner Beer Lager Cans 4x440ml,4.0,2.27,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8256903,Black Sheep 500ml Modern Blonde Ale,2.25,4.5,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8160245,Pilsner Urquell 500ml Beer,2.5,5.0,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8258732,Liquid Visions 440ml Dive Bar Sunshine IPA Can,4.25,9.66,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8266479,Estrella Galicia 4 x 44cl Cerveza Lager Beer Cans,6.75,3.84,ltr,True,5.5,3.13,True,Buy 1 for 5.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8267389,Tiny Rebel 440ml End Credits DIPA Beer Can,4.0,9.09,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8134147,Stella Artois Unfiltered Premium Lager Beer Bottle 620ml,2.85,4.6,ltr,True,,,True,Buy any 3 for £6.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,6347680,Singha Premium Thai Lager 630ml,3.25,5.16,ltr,True,,,True,Buy any 3 for £6.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,6730528,Bacchus Framboise Raspberry Beer 375ml,3.85,10.27,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8280332,Bitburger 500ml Premium Pils Beer,3.0,6.0,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8279491,BrewDog 440ml Chocolate Hazelnut Stout Can,4.0,9.09,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8266839,Northern Monk Beyond Bold 4 x 330ml New World IPA Beer Cans,7.0,5.3,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8085847,Birrificio Angelo Poretti 660ml Premium Lager Beer Bottle,2.6,3.94,ltr,True,2.2,3.33,True,Buy 1 for 2.2 | Buy any 3 for £6.50 with Nectar,SIMPLE_FIXED_PRICE | MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8277276,Goodrays 330ml Non Alcoholic Golden Lager,2.5,7.58,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8159396,BrewDog Shore Leave Amber Ale 4x440ml,6.35,3.61,ltr,True,4.5,2.56,True,Buy 1 for 4.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8193551,Jubel Beer Cut with Mango 440ml,3.1,7.05,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8264508,Kirin Ichiban 440ml Premium Lager Beer Can,7.25,4.12,ltr,True,6.0,3.41,True,Buy 1 for 6,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8265984,Birrificio Angelo Poretti 15 x 440ml World Lager,17.0,2.58,ltr,True,13.5,2.05,True,Buy 1 for 13.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8267528,Früh 500ml Kolsch Bottle,3.25,6.5,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8166126,Victoria Malaga Lager Spanish Beer 66oml,3.2,4.85,ltr,True,,,True,Buy any 3 for £6.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8234327,Chimay 330ml,4.3,13.03,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8258753,BrewDog 4 x 330ml Palm Break Cans,5.4,4.09,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8266825,Beavertown 440ml Lunar Haze IPA Beer Can,3.0,6.82,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,6415915,Adnams Southwold Bitter 500ml,2.35,4.7,ltr,True,,,True,Buy any 4 for £7.50 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8098466,Guinness Foreign Extra Stout 600ml,4.25,7.08,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8255455,Jubel 4 x 330ml Cut Beer with Mango,6.75,5.11,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8088871,Beavertown Heavy Gravity Hazy IPA 440ml,4.0,9.09,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8256569,Northern Monk 440ml Opulent Imperial Oath Stout Can,4.25,9.66,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8250067,Jiddler's Tipple 440ml Alcohol Free All Day Pale Ale Beer,2.1,4.77,ltr,True,1.35,3.07,True,Save 1/3 with Nectar | Buy 4 get cheapest 1 free with Nectar,SIMPLE_FIXED_PRICE | MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8166011,Brewgooder Mixed Pack x4 330ml,6.75,5.11,ltr,True,5.5,4.16,True,Buy 1 for 5.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,7580485,BrewDog Punk IPA Post Modern Classic 660ml,4.5,6.82,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,biscuits-all,listing,2443478,Wagon Wheels 6 Jammie Biscuits,1.5,6.55,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,4133056,Mr Kipling Viennese Whirl Cakes x6,2.75,0.46,ea,False,,,,,,,
+2026-12-15,biscuits-all,listing,7373441,Fox's 6 Biscuits Party Rings Minis Snack Bags,1.5,11.9,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,2469966,Jacob's 450g Festive Selection,4.5,10.0,kg,True,3.5,7.78,True,Buy 1 for 3.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2026-12-25T00:00:00Z
+2026-12-15,biscuits-all,listing,8182650,Cadbury Mini Fingers 5 x 19.3g Multipack Chocolate Biscuits,1.5,15.54,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,2030029,Jammie Dodgers 140g Raspberry Flavour Biscuits,1.0,7.14,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,88107,Sainsbury's Jam Sandwich Creams 150g,0.8,5.33,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8257809,McVitie's Digestives 2 x 266g Milk Chocolate Twin Pack Biscuits,3.5,6.58,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8231733,KitKat 2 Finger Milk Chocolate Biscuit Bar Multipack 12 x 20.7g,2.9,11.67,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8205107,Sainsbury's Malted Milk Biscuits 200g,0.55,2.75,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8268419,McVitie's Digestives 2 x 315g Original Twin Pack Biscuits,2.95,4.68,kg,False,,,,,,,
+2026-12-15,beer-all,listing,8232756,Rodenbach Fruitage Belgian Fruit Beer 50cl,2.5,5.0,ltr,True,1.5,3.0,True,Buy 1 for 1.5 | Buy 4 get cheapest 1 free with Nectar,SIMPLE_FIXED_PRICE | MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8084627,"Sainsbury's Biscuits for Cheese, Taste the Difference 250g",4.2,16.8,kg,True,3.5,14.0,True,Buy 1 for 3.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8143692,McVitie's Club Orange Biscuit Bars Multipack 7 x 22g,2.0,12.42,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,2342115,Tunnock's Caramel Wafers x8,2.75,11.46,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,86547,Sainsbury's Rich Tea Biscuits 200g,0.5,2.5,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,2171869,McVitie's Milk Chocolate Digestives Biscuits 266g,2.25,8.46,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8240392,Cadbury 5 x 20g Snack Chocolate Covered Shortcake Multipack Biscuits,1.55,15.5,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8205093,Sainsbury's Oaty Rounds 300g,0.75,2.5,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7788902,Cadbury Dairy Milk Fingers Milk Chocolate Covered Biscuits 114g,2.25,19.74,kg,True,1.25,10.97,True,Buy 1 for 1.25,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,7659331,Bahlsen Pick Up! Milk Chocolate Biscuit Bars 5x28g,2.0,14.29,kg,True,1.25,8.93,True,Buy 1 for 1.25,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,6009453,Jacob's Mini Cheddars 260g Caddy,2.5,9.62,kg,True,2.0,7.7,True,Buy 1 for 2,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-05T00:00:00Z
+2026-12-15,biscuits-all,listing,8255499,Cadbury Timeout 5 x 18g Milk Chocolate Wafer Multipack Biscuit Bars,1.65,18.33,kg,True,1.0,11.11,True,Buy 1 for 1,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8142865,McVitie's Club Mint Biscuit Bars Multipack 7 x 22g,2.0,12.42,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,6544324,Sainsbury's Milk Chocolate Cookies x5,1.5,0.3,ea,False,,,,,,,
+2026-12-15,biscuits-all,listing,8205102,Sainsbury's Nice Biscuits 200g,0.5,2.5,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,7584712,Belvita 5 x 50g Duo Crunch Multipack Strawberry & Yogurt Cereal Snack Bars,2.75,10.87,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8257804,McVitie's Digestives 2 x 266g Dark Chocolate Twin Pack Biscuits,3.5,6.58,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8027548,McVitie's Victoria 490g Classic Biscuit Selection Box,6.0,12.24,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,6321781,Jammie Dodgers 6 Snack Packs Minis Raspberry Flavour Biscuits,1.5,12.5,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8160313,"Sainsbury's 400g Milk, Dark & White Chocolate Biscuit Selection",5.75,14.38,kg,True,4.0,10.0,True,Buy 1 for 4 | Buy 1 for 4,SIMPLE_FIXED_PRICE | SIMPLE_FIXED_PRICE,2026-12-10T00:00:00Z,2026-12-24T00:00:00Z
+2026-12-15,biscuits-all,listing,8230850,KitKat 2 Finger Dark Chocolate Biscuit Bar Multipack 8 x 20.7g,2.2,13.29,kg,True,1.6,9.67,True,Buy 1 for 1.6,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,7488261,McVitie's Ginger Nut Biscuits 250g,1.6,6.4,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8189909,Blue Riband Original Wafer Biscuit Bar Multipack x6 108g,1.0,9.26,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,6004080,Maryland 6 Cookies Minis Multipacks Chocolate Chip,1.55,13.05,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,2190037,Jacob's Treeslets 280g Caddy,2.5,8.93,kg,True,2.0,7.14,True,Buy 1 for 2,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-05T00:00:00Z
+2026-12-15,beer-cgf,listing,7962659,Infinite Session 0.5% Low Alcohol IPA 4 x 330ml,4.5,3.41,ltr,True,3.25,2.46,True,Buy 1 for 3.25,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-cgf,listing,8205605,BrewDog Cold Beer Lager 4x440ml,4.15,2.36,ltr,False,,,,,,,
+2026-12-15,beer-cgf,listing,7855600,Peroni Nastro Azzurro Gluten Free Beer Lager Bottles 4x330ml,7.75,5.87,ltr,True,7.0,5.3,True,Buy 1 for 7,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-cgf,listing,8271702,Estrella Damm 10 x 440ml Barcelona Alcohol Free Beer Cans,11.0,2.5,ltr,True,9.25,2.1,True,Buy 1 for 9.25,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8285881,Mythos 4 x 440ml Premium Lager Beer Cans,6.0,3.41,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8231344,Schofferhofer Juicy Pineapple 500ml,2.3,4.6,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8277272,Goodrays 330ml Non Alcoholic Lemon Lager,2.5,7.58,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8244203,Adnams Mosaic Pale Ale 440ml,2.8,6.36,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8270361,Peroni Nastro Azzurro 4 x 330ml Arancia Rossa 0.0% Alcohol Free Beer Cans,5.5,4.17,ltr,True,4.25,3.22,True,Buy 1 for 4.25,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-05T00:00:00Z
+2026-12-15,beer-all,listing,8286031,Modelo Especial 4 x 440ml Premium Lager Beer Cans,7.5,4.26,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8172998,BrewDog Wingman Session IPA 440ml,3.0,6.82,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8243179,Vocation Brewery Smash & Grab Double IPA 440ml,4.25,9.66,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,beer-all,listing,8265405,Kronenbourg 1664 4 x 330ml Rose Berry Flavoured Beer Bottles,7.5,5.68,ltr,False,,,,,,,
+2026-12-15,beer-all,listing,8244986,Supermalt Foreign Extra Stout 4 x 330ml,7.75,5.87,ltr,True,5.5,4.17,True,Buy 1 for 5.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,listing,8266833,Beavertown 440ml Rumble West Coast DIPA Beer Can,4.5,10.23,ltr,True,,,True,Buy 4 get cheapest 1 free with Nectar,MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-03-30T23:00:00Z
+2026-12-15,biscuits-all,listing,7878013,McVitie's Jaffa Cakes Original Twin Pack Biscuits x20,2.5,10.5,kg,False,,,,,,,
+2026-12-15,beer-cgf,listing,7998185,Stella Artois Gluten Free Premium Lager Beer Bottles 4x330ml,6.25,4.73,ltr,False,,,,,,,
+2026-12-15,beer-cgf,listing,8111277,BrewDog Gluten Free Punk IPA 4x330ml,6.6,5.0,ltr,False,,,,,,,
+2026-12-15,pasta-cgf,listing,8254240,Vitto 400g Freefrom Oat Mezzi Rigatoni Pasta,2.5,6.25,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8083415,Sainsbury's Ginger Snaps 300g,0.65,2.17,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8271483,McVitie's Family Circle 400g Biscuit,4.0,10.0,kg,True,1.75,4.38,True,Better than Half Price with Nectar,SIMPLE_FIXED_PRICE,2026-12-12T00:00:00Z,2026-12-25T00:00:00Z
+2026-12-15,biscuits-all,listing,8202499,Sainsbury's Digestives 400g,0.65,1.63,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8083345,Sainsbury's Milk Chocolate Digestives 300g,1.3,4.33,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,19101,Sainsbury's Highland All Butter Shortbread Finger Biscuits 200g,1.3,6.5,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8230856,KitKat 2 Finger Milk Chocolate Biscuit Bar Multipack 8 x 20.7g,2.2,13.29,kg,True,1.6,9.67,True,Buy 1 for 1.6,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-cgf,listing,8274708,Daura 4 x 330ml Alcohol Free Beer Cans,5.0,3.79,ltr,True,4.0,3.03,True,Buy 1 for 4,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,listing,8205133,Sainsbury's Bourbon 200g,0.45,2.25,kg,False,,,,,,,
+2026-12-15,biscuits-all,listing,8205126,Sainsbury's Custard Creams 200g,0.35,1.75,kg,False,,,,,,,
+2026-12-15,beer-cgf,listing,8250067,Jiddler's Tipple 440ml Alcohol Free All Day Pale Ale Beer,2.1,4.77,ltr,True,1.35,3.07,True,Save 1/3 with Nectar | Buy 4 get cheapest 1 free with Nectar,SIMPLE_FIXED_PRICE | MULTIBUY_BUY_X_GET_Y_CHEAPEST_FREE,2026-11-25T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,bread-all,other,7957313,Allinson's Batch Baked Scandalous Seeds Wholemeal Bread 650g,2.0,3.08,kg,False,,,,,,,
+2026-12-15,flour-all,other,8237663,McDougalls 500g Pre-Sifted Self Raising Flour,1.35,2.7,kg,True,1.0,2.0,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,other,8142984,McVitie's Digestives Biscuits The Light One 250g,1.9,7.6,kg,False,,,,,,,
+2026-12-15,biscuits-all,other,6321640,Mcvitie's Light Rich Tea Biscuits 300g,1.9,6.33,kg,False,,,,,,,
+2026-12-15,beer-all,other,7796813,Birra Moretti Lager Beer Bottles 12x330ml,12.0,3.03,ltr,True,,,True,Buy any 2 for £20.00 with Nectar,MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-12-16T00:00:00Z,2026-12-21T00:00:00Z
+2026-12-15,beer-all,other,8068848,Birra Moretti Lager Beer Bottle 18x330ml,24.0,4.04,ltr,True,18.0,3.03,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,beer-all,other,8255444,Jubel 10 x 330ml Beer Cut with Peach,15.5,4.7,ltr,False,,,,,,,
+2026-12-15,beer-all,other,8185439,Cruzcampo Sevilla Lager Beer 4.4% ABV Bottle 12 x 330ml,13.25,3.35,ltr,True,9.5,2.4,True,Buy 1 for 9.5 | Buy any 2 for £20.00 with Nectar,SIMPLE_FIXED_PRICE | MULTIBUY_BUY_X_OF_VARIABLE_PRICE_FOR_Y,2026-12-11T00:00:00Z,2026-12-21T00:00:00Z
+2026-12-15,beer-all,other,8066947,Birra Moretti Zero 0.0% Alcohol Free Beer Bottle 4 x 330ml,5.25,3.98,ltr,True,4.25,3.22,True,Buy 1 for 4.25,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,flour-all,other,4002451,McDougalls 1kg Speciality '00' Extra Fine Pasta Pizza Plain Flour,2.5,2.5,kg,False,,,,,,,
+2026-12-15,flour-all,other,2045580,McDougalls 1kg Speciality Supreme Sponge Self Raising Flour,2.5,2.5,kg,False,,,,,,,
+2026-12-15,flour-all,other,2045528,McDougalls 500g Pre-Sifted Plain Flour,1.35,2.7,kg,True,1.0,2.0,True,Save 25% with Nectar,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2027-01-01T00:00:00Z
+2026-12-15,biscuits-all,other,8082029,Carr's 400g Seasonal Selection,4.5,11.25,kg,True,3.5,8.75,True,Buy 1 for 3.5,SIMPLE_FIXED_PRICE,2026-12-16T00:00:00Z,2026-12-25T00:00:00Z
