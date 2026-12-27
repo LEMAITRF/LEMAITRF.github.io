@@ -1,0 +1,6 @@
+category_id,name,comparison_unit
+bread,Bread,kg
+pasta,"Pasta (incl. gnocchi, tagged in subtype)",kg
+flour,Flour,kg
+biscuits,Sweet biscuits,kg
+beer,Beer,litre

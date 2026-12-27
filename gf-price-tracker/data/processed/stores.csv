@@ -1,0 +1,4 @@
+store_id,name,gf_definition,method
+sainsburys,Sainsbury's,"Sainsbury's 'certified gluten free' filter, or a gluten-free claim on the product; corrected by hand checks","Category pages' data requests (Next.js), no cookies"
+waitrose,Waitrose,"Waitrose's 'No Gluten' filter (Suitable for those avoiding gluten), or a gluten-free claim on the product; corrected by hand checks","Waitrose product API (productcontent/browse), no cookies"
+asda,Asda,"'Gluten free' lifestyle tag or 'Gluten Free' sticker, or a gluten-free claim on the product; corrected by hand checks","Algolia search index used by asda.com, public search key, no cookies"

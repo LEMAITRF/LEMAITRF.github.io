@@ -1,0 +1,608 @@
+store_id,category_id,gf_product_key,gf_name,rank,std_product_key,std_name,score
+asda,beer,asda:7419183,Nastro Azzurro Gluten Free Beer Bottles 4x330ml,1,asda:7419189,Nastro Azzurro Beer Lager Bottles 10x330ml,1.041
+asda,beer,asda:7419183,Nastro Azzurro Gluten Free Beer Bottles 4x330ml,2,asda:9047346,Nastro Azzurro Italian Beer 4 x 440ml Cans,0.908
+asda,beer,asda:7419183,Nastro Azzurro Gluten Free Beer Bottles 4x330ml,3,asda:7419193,Nastro Azzurro Italian Beer 620ml Bottle,0.895
+asda,beer,asda:7720359,Gluten Free 500ml,1,asda:9004917,English Pale Ale 500ml,0.783
+asda,beer,asda:7720359,Gluten Free 500ml,2,asda:7703357,Lime 500ml,0.706
+asda,beer,asda:7720359,Gluten Free 500ml,3,asda:9354191,8 x 500ml,0.7
+asda,beer,asda:7365449,Gluten Free Punk IPA 4 x 330ml,1,asda:6801648,Punk IPA 4 x 330ml,1.247
+asda,beer,asda:7365449,Gluten Free Punk IPA 4 x 330ml,2,asda:7167966,Punk IPA 10 x 330ml,1.052
+asda,beer,asda:7365449,Gluten Free Punk IPA 4 x 330ml,3,asda:6184857,Elvis Juice Citrus IPA 4 x 330ml,0.954
+asda,beer,asda:9398341,Gluten-free Beer 4 x 330ml,1,asda:9342396,Palm Break 4 x 330ml,0.722
+asda,beer,asda:9398341,Gluten-free Beer 4 x 330ml,2,asda:9232515,Lemon Flavoured Beer 4 x 330ml,0.696
+asda,beer,asda:9398341,Gluten-free Beer 4 x 330ml,3,asda:6801648,Punk IPA 4 x 330ml,0.647
+asda,biscuits,asda:9246534,Digestive Biscuits 188g,1,asda:9091893,Digestive Biscuits 400g,0.964
+asda,biscuits,asda:9246534,Digestive Biscuits 188g,2,asda:9037333,Nice Biscuits 200g,0.822
+asda,biscuits,asda:9246534,Digestive Biscuits 188g,3,asda:9373642,Duo Biscuits 160g,0.82
+asda,biscuits,asda:9236890,8 Shortbread Rounds Dipped in Chocolate 150g,1,asda:9401853,Mini Shortbread Stars 125g,0.681
+asda,biscuits,asda:9236890,8 Shortbread Rounds Dipped in Chocolate 150g,2,asda:7749146,Chunky White Chocolate Cookies 180g,0.673
+asda,biscuits,asda:9236890,8 Shortbread Rounds Dipped in Chocolate 150g,3,asda:9144845,Chunky Duo Chocolate Cookies 180g,0.66
+asda,biscuits,asda:9212972,Maxi Sorrisi 250g,1,asda:3601387,Ginger Nuts Biscuits 250g,0.524
+asda,biscuits,asda:9212972,Maxi Sorrisi 250g,2,asda:4318925,Malted Milk Biscuits 200g,0.484
+asda,biscuits,asda:9212972,Maxi Sorrisi 250g,3,asda:3103176,Fruit Shortcake Biscuits 200g,0.482
+asda,biscuits,asda:5226548,Gluten-Free Chocolate Fingers Milk Chocolate 150g,1,asda:9383981,Chocolatey Rounds Milk Chocolate 117g,0.745
+asda,biscuits,asda:5226548,Gluten-Free Chocolate Fingers Milk Chocolate 150g,2,asda:6820728,Chocolatey Half-Coated Cookies Milk Chocolate 157g,0.733
+asda,biscuits,asda:5226548,Gluten-Free Chocolate Fingers Milk Chocolate 150g,3,asda:6820730,Chocolatey Biscuits Milk Chocolate Cookies 180g,0.688
+asda,biscuits,asda:6743194,Free From by  8 Jammy Wheels 142g,1,asda:9372678,Jammy Teacakes 138g,0.74
+asda,biscuits,asda:6743194,Free From by  8 Jammy Wheels 142g,2,asda:7682207,Jaffa Cakes 150g,0.58
+asda,biscuits,asda:6743194,Free From by  8 Jammy Wheels 142g,3,asda:5168984,Jam & Creams 150g,0.57
+asda,biscuits,asda:3528369,Free From by ASDA 8 Stem Ginger Cookies 150g,1,asda:7749154,All-Butter 8 Stem Ginger Cookies 200g,0.862
+asda,biscuits,asda:3528369,Free From by ASDA 8 Stem Ginger Cookies 150g,2,asda:7749156,All-Butter 8 Salted Caramel Cookies 200g,0.676
+asda,biscuits,asda:3528369,Free From by ASDA 8 Stem Ginger Cookies 150g,3,asda:7749146,Chunky White Chocolate Cookies 180g,0.674
+asda,biscuits,asda:7745130,Notes 2 Gluten-Free Wafer Biscuits 27g,1,asda:1385192,Original Biscuits 6 pack,0.462
+asda,biscuits,asda:7745130,Notes 2 Gluten-Free Wafer Biscuits 27g,2,asda:53348,Caramel Wafer Biscuits 8 x 30g,0.443
+asda,biscuits,asda:7745130,Notes 2 Gluten-Free Wafer Biscuits 27g,3,asda:1385413,Jammie Biscuits 6 pack,0.44
+asda,biscuits,asda:9100989,Hazelnut Chocolate Praline Soft-Baked Filled Cookie 50g,1,asda:9354351,S'wich Terry's Chocolate Orange Flavoured Cookie 150g,0.459
+asda,biscuits,asda:9100989,Hazelnut Chocolate Praline Soft-Baked Filled Cookie 50g,2,asda:9390797,Hazelnut Chocolate Trees 160g,0.434
+asda,biscuits,asda:9100989,Hazelnut Chocolate Praline Soft-Baked Filled Cookie 50g,3,asda:5862329,Crunchy Melts Chocolate Chip Cookies 156 g,0.4
+asda,biscuits,asda:6454669,6 Gluten Free Jam Coconut Rings,1,asda:9037330,Coconut Rings 200g,0.633
+asda,biscuits,asda:6454669,6 Gluten Free Jam Coconut Rings,2,asda:9369912,12 Butter Cookies Jam & Coconut 250g,0.553
+asda,biscuits,asda:6454669,6 Gluten Free Jam Coconut Rings,3,asda:9373576,Milk Chocolate Rich Tea 248g,0.443
+asda,biscuits,asda:5226562,Gluten-Free Rich Tea Biscuits 3 x 42g (125g),1,asda:7693772,"Iced Gems Multipack Biscuits 5 x 23g, 115g",0.616
+asda,biscuits,asda:5226562,Gluten-Free Rich Tea Biscuits 3 x 42g (125g),2,asda:5896688,Rich Tea Biscuits 300g,0.598
+asda,biscuits,asda:5226562,Gluten-Free Rich Tea Biscuits 3 x 42g (125g),3,asda:9373379,Gems Chocolate Flavour Multipack Biscuits 5 x 23g 115g,0.552
+asda,biscuits,asda:7676935,Soft Cookies Double Chocolate 6 x 35g (210g),1,asda:7294912,Cookies Double Chocolate 200g,0.758
+asda,biscuits,asda:7676935,Soft Cookies Double Chocolate 6 x 35g (210g),2,asda:7294910,Cookies Chocolate Chip 200g,0.61
+asda,biscuits,asda:7676935,Soft Cookies Double Chocolate 6 x 35g (210g),3,asda:6452051,Cookies Minis Double Chocolate 6 Multipacks,0.534
+asda,biscuits,asda:5706023,Free From by  8 Oaty Cookies 150g,1,asda:9144845,Chunky Duo Chocolate Cookies 180g,0.787
+asda,biscuits,asda:5706023,Free From by  8 Oaty Cookies 150g,2,asda:7749144,Chunky Milk Chocolate Cookies 180g,0.777
+asda,biscuits,asda:5706023,Free From by  8 Oaty Cookies 150g,3,asda:7749146,Chunky White Chocolate Cookies 180g,0.767
+asda,biscuits,asda:6768289,Gluten-Free Digestive 3 x 50g (150g),1,asda:7735122,Zero Milk Choc Digestives Slimms 150g,0.54
+asda,biscuits,asda:6768289,Gluten-Free Digestive 3 x 50g (150g),2,asda:9370686,White Choc Digestives 250g,0.497
+asda,biscuits,asda:6768289,Gluten-Free Digestive 3 x 50g (150g),3,asda:3414775,Jacob's  Digestive Biscuits 250g,0.472
+asda,biscuits,asda:3553335,Free From by ASDA 8 Choc Chunk Cookies 150g,1,asda:9144845,Chunky Duo Chocolate Cookies 180g,0.755
+asda,biscuits,asda:3553335,Free From by ASDA 8 Choc Chunk Cookies 150g,2,asda:9374409,Chocolate Chip Cookies 250g,0.733
+asda,biscuits,asda:3553335,Free From by ASDA 8 Choc Chunk Cookies 150g,3,asda:7749144,Chunky Milk Chocolate Cookies 180g,0.717
+asda,biscuits,asda:9247661,Free From by  14 Gingerbread People 154g,1,asda:9394611,All-Butter Honey & Cinnamon Shortbread Trees 150g,0.664
+asda,biscuits,asda:9247661,Free From by  14 Gingerbread People 154g,2,asda:9016489,All-Butter Shortbread Fingers 165g,0.611
+asda,biscuits,asda:9247661,Free From by  14 Gingerbread People 154g,3,asda:9401853,Mini Shortbread Stars 125g,0.611
+asda,biscuits,asda:6123495,Gluten-Free Wafer Pocket 50g,1,asda:7682207,Jaffa Cakes 150g,0.455
+asda,biscuits,asda:6123495,Gluten-Free Wafer Pocket 50g,2,asda:5878100,Pink Wafers 185g,0.383
+asda,biscuits,asda:6123495,Gluten-Free Wafer Pocket 50g,3,asda:9064192,Wafer Biscuit 6 Pack Multipack 108g,0.383
+asda,biscuits,asda:7344343,Gluten-Free Choco Chip Cookies 100g,1,asda:6738344,Zero Choc Chip Cookies 150g,0.779
+asda,biscuits,asda:7344343,Gluten-Free Choco Chip Cookies 100g,2,asda:9374409,Chocolate Chip Cookies 250g,0.688
+asda,biscuits,asda:7344343,Gluten-Free Choco Chip Cookies 100g,3,asda:5862329,Crunchy Melts Chocolate Chip Cookies 156 g,0.615
+asda,biscuits,asda:9247846,Caramelised Biscuit 170g,1,asda:9305122,Caramelised Biscuits 250g,0.834
+asda,biscuits,asda:9247846,Caramelised Biscuit 170g,2,asda:431573,Garibaldi Biscuits 200g,0.651
+asda,biscuits,asda:9247846,Caramelised Biscuit 170g,3,asda:53348,Caramel Wafer Biscuits 8 x 30g,0.645
+asda,biscuits,asda:5226556,Gluten-Free Custard Creams 5 x 25g (125g),1,asda:4682327,Custard Creams 400g,0.502
+asda,biscuits,asda:5226556,Gluten-Free Custard Creams 5 x 25g (125g),2,asda:9373207,Milk Chocolate Coated Custard Creams 162g,0.482
+asda,biscuits,asda:5226556,Gluten-Free Custard Creams 5 x 25g (125g),3,asda:56921,Biscuits Party Rings Tray 125g,0.459
+asda,biscuits,asda:6327917,Free From by  Custard Creams 125g,1,asda:9373207,Milk Chocolate Coated Custard Creams 162g,0.791
+asda,biscuits,asda:6327917,Free From by  Custard Creams 125g,2,asda:4682327,Custard Creams 400g,0.79
+asda,biscuits,asda:6327917,Free From by  Custard Creams 125g,3,asda:5168984,Jam & Creams 150g,0.738
+asda,biscuits,asda:6438348,Gluten-Free Jaffa Cakes 150g,1,asda:7682207,Jaffa Cakes 150g,0.941
+asda,biscuits,asda:6438348,Gluten-Free Jaffa Cakes 150g,2,asda:9372971,Jaffa Cookies 165g,0.744
+asda,biscuits,asda:6438348,Gluten-Free Jaffa Cakes 150g,3,asda:5168984,Jam & Creams 150g,0.629
+asda,biscuits,asda:4256437,Free From by  5 Chocolate Rocky Roads Squares 150g,1,asda:9374529,Milk Chocolate Coated Bourbons 162g,0.757
+asda,biscuits,asda:4256437,Free From by  5 Chocolate Rocky Roads Squares 150g,2,asda:9373207,Milk Chocolate Coated Custard Creams 162g,0.739
+asda,biscuits,asda:4256437,Free From by  5 Chocolate Rocky Roads Squares 150g,3,asda:9144845,Chunky Duo Chocolate Cookies 180g,0.727
+asda,biscuits,asda:9259790,Free From 8 Triple Chocolate Oat Cookies 150g,1,asda:7749162,All-Butter 8 Triple Chocolate Cookies 200g,0.909
+asda,biscuits,asda:9259790,Free From 8 Triple Chocolate Oat Cookies 150g,2,asda:7749144,Chunky Milk Chocolate Cookies 180g,0.871
+asda,biscuits,asda:9259790,Free From 8 Triple Chocolate Oat Cookies 150g,3,asda:7749146,Chunky White Chocolate Cookies 180g,0.861
+asda,biscuits,asda:9240016,Chocolate Digestive Biscuits 166g,1,asda:9373573,Chocolate & Milk Butter Biscuits 150g,0.866
+asda,biscuits,asda:9240016,Chocolate Digestive Biscuits 166g,2,asda:5929420,Dark Chocolate Digestive Biscuits 266g,0.826
+asda,biscuits,asda:9240016,Chocolate Digestive Biscuits 166g,3,asda:5929422,Milk Chocolate Digestive Biscuits 266g,0.826
+asda,bread,asda:4585076,Fruit Loaf 400g,1,asda:5796203,Ciabatta Loaf 400g,0.727
+asda,bread,asda:4585076,Fruit Loaf 400g,2,asda:7417594,Brioche Loaf 500g,0.647
+asda,bread,asda:4585076,Fruit Loaf 400g,3,asda:9137643,All-Butter Brioche Loaf 400g,0.558
+asda,bread,asda:6025340,Free From by  White Sliced Loaf 535g,1,asda:9137628,White Sourdough Loaf 500g,0.791
+asda,bread,asda:6025340,Free From by  White Sliced Loaf 535g,2,asda:9393860,Cheese & Chive Sourdough Sliced Loaf 500g,0.767
+asda,bread,asda:6025340,Free From by  White Sliced Loaf 535g,3,asda:6971756,The Bakery Sliced Brioche Loaf 500g,0.758
+asda,bread,asda:6025316,Gluten Free Tiger Bloomer Original 400g,1,asda:6460480,Tiger Bloomer 600g,0.957
+asda,bread,asda:6025316,Gluten Free Tiger Bloomer Original 400g,2,asda:9392379,Tiger Bloomer with Sourdough 600g,0.911
+asda,bread,asda:6025316,Gluten Free Tiger Bloomer Original 400g,3,asda:139910,Original Toastie 400g,0.82
+asda,bread,asda:6025330,Gluten Free Soft Seeded 300g,1,asda:534539,Original Seeded Batch 400g,0.795
+asda,bread,asda:6025330,Gluten Free Soft Seeded 300g,2,asda:9260467,Soft White 'Our Dough 400g,0.75
+asda,bread,asda:6025330,Gluten Free Soft Seeded 300g,3,asda:9374114,Seeded Farmhouse 800g,0.688
+asda,bread,asda:9273582,Multigrain Loaf 480g,1,asda:9137877,Multigrain Loaf 800g,0.87
+asda,bread,asda:9273582,Multigrain Loaf 480g,2,asda:9395393,Wholemeal Loaf 470g,0.56
+asda,bread,asda:9273582,Multigrain Loaf 480g,3,asda:9372227,Tiger Bloomer 400g,0.546
+asda,bread,asda:9273576,Chia & Quinoa Loaf 480g,1,asda:5796203,Ciabatta Loaf 400g,0.601
+asda,bread,asda:9273576,Chia & Quinoa Loaf 480g,2,asda:9137628,White Sourdough Loaf 500g,0.534
+asda,bread,asda:9273576,Chia & Quinoa Loaf 480g,3,asda:9137877,Multigrain Loaf 800g,0.525
+asda,bread,asda:9271200,Soft White Loaf 480g,1,asda:9260467,Soft White 'Our Dough 400g,0.662
+asda,bread,asda:9271200,Soft White Loaf 480g,2,asda:792877,Soft White Thick 800g,0.652
+asda,bread,asda:9271200,Soft White Loaf 480g,3,asda:883344,Soft White Medium 800g,0.634
+asda,bread,asda:5495469,Wholesome Seeded Loaf 300g,1,asda:9395393,Wholemeal Loaf 470g,0.594
+asda,bread,asda:5495469,Wholesome Seeded Loaf 300g,2,asda:9221180,Wholemeal Superseeded Sliced Loaf 800g,0.594
+asda,bread,asda:5495469,Wholesome Seeded Loaf 300g,3,asda:9137631,Wholemeal & Rye Sourdough Sliced Loaf 500g,0.538
+asda,bread,asda:9255684,Gluten Free Tiger Bloomer Seeded 400g,1,asda:6460480,Tiger Bloomer 600g,0.989
+asda,bread,asda:9255684,Gluten Free Tiger Bloomer Seeded 400g,2,asda:9392379,Tiger Bloomer with Sourdough 600g,0.9
+asda,bread,asda:9255684,Gluten Free Tiger Bloomer Seeded 400g,3,asda:534539,Original Seeded Batch 400g,0.866
+asda,bread,asda:6025342,Free From by  Seeded White Sliced Loaf 535g,1,asda:9137874,Superseeded Sliced Loaf 800g,0.769
+asda,bread,asda:6025342,Free From by  Seeded White Sliced Loaf 535g,2,asda:7343985,The Bakery Seeded Thick Sliced 800g,0.762
+asda,bread,asda:6025342,Free From by  Seeded White Sliced Loaf 535g,3,asda:9137631,Wholemeal & Rye Sourdough Sliced Loaf 500g,0.758
+asda,bread,asda:5495467,Wholesome White Loaf 300g,1,asda:9395393,Wholemeal Loaf 470g,0.609
+asda,bread,asda:5495467,Wholesome White Loaf 300g,2,asda:9104145,Stone Baked White Cob 380g,0.546
+asda,bread,asda:5495467,Wholesome White Loaf 300g,3,asda:9137871,Wholemeal & Rye Farmhouse Loaf 800g,0.508
+asda,bread,asda:6124214,Free From by  Multiseed Sandwich Slices 280g,1,asda:6978616,The Bakery Seeded Medium Sliced 400g,0.696
+asda,bread,asda:6124214,Free From by  Multiseed Sandwich Slices 280g,2,asda:9137610,Multiseed Stonebaked Baguettes 2 x 125g (250g),0.666
+asda,bread,asda:6124214,Free From by  Multiseed Sandwich Slices 280g,3,asda:7343985,The Bakery Seeded Thick Sliced 800g,0.662
+asda,bread,asda:6025318,Gluten Free White Bloomer with Sourdough 400g,1,asda:9392379,Tiger Bloomer with Sourdough 600g,1.086
+asda,bread,asda:6025318,Gluten Free White Bloomer with Sourdough 400g,2,asda:9260467,Soft White 'Our Dough 400g,0.956
+asda,bread,asda:6025318,Gluten Free White Bloomer with Sourdough 400g,3,asda:9257550,Wholegrain & Rye 'Our Dough 400g,0.837
+asda,bread,asda:6025332,Gluten Free Soft White 300g,1,asda:9260467,Soft White 'Our Dough 400g,0.901
+asda,bread,asda:6025332,Gluten Free Soft White 300g,2,asda:139863,Danish Lighter White Bread 400g,0.75
+asda,bread,asda:6025332,Gluten Free Soft White 300g,3,asda:139909,Medium Toastie 400g,0.75
+asda,bread,asda:6025338,Free From by  Brown Sliced Loaf 535g,1,asda:9137631,Wholemeal & Rye Sourdough Sliced Loaf 500g,0.787
+asda,bread,asda:6025338,Free From by  Brown Sliced Loaf 535g,2,asda:9393860,Cheese & Chive Sourdough Sliced Loaf 500g,0.767
+asda,bread,asda:6025338,Free From by  Brown Sliced Loaf 535g,3,asda:6971756,The Bakery Sliced Brioche Loaf 500g,0.758
+asda,bread,asda:9392030,Mini Baguette Multigrain 150g,1,asda:7427625,The Bakery Multigrain 800g,0.492
+asda,bread,asda:9392030,Mini Baguette Multigrain 150g,2,asda:9008458,White Baguette 230g,0.472
+asda,bread,asda:9392030,Mini Baguette Multigrain 150g,3,asda:9137613,Stonebaked Baguette 250g,0.448
+asda,bread,asda:9353328,WGF Farmhouse Seeded Seeded 360g,1,asda:6978616,The Bakery Seeded Medium Sliced 400g,0.509
+asda,bread,asda:9353328,WGF Farmhouse Seeded Seeded 360g,2,asda:1544878,Original Farmhouse 400g,0.489
+asda,bread,asda:9353328,WGF Farmhouse Seeded Seeded 360g,3,asda:9091507,The Bakery White Farmhouse Loaf Sliced 400g,0.46
+asda,bread,asda:9352240,Handcrafted Sourdough Rustic White 400g,1,asda:9223613,Panmarino Sourdough Loaf 400g,0.559
+asda,bread,asda:9352240,Handcrafted Sourdough Rustic White 400g,2,asda:7628863,Cheese Sourdough Bloomer 400g,0.559
+asda,bread,asda:9352240,Handcrafted Sourdough Rustic White 400g,3,asda:9255732,Sourdough White 580g,0.548
+asda,bread,asda:9352150,Wholesome Brown Loaf 480g,1,asda:9395393,Wholemeal Loaf 470g,0.723
+asda,bread,asda:9352150,Wholesome Brown Loaf 480g,2,asda:9137628,White Sourdough Loaf 500g,0.592
+asda,bread,asda:9352150,Wholesome Brown Loaf 480g,3,asda:9222591,White Sourdough Loaf 600g,0.56
+asda,bread,asda:9351033,WGF Farmhouse Tiger Tiger 360g,1,asda:1544878,Original Farmhouse 400g,0.508
+asda,bread,asda:9351033,WGF Farmhouse Tiger Tiger 360g,2,asda:7427613,The Bakery Farmhouse White 440g,0.488
+asda,bread,asda:9351033,WGF Farmhouse Tiger Tiger 360g,3,asda:7144594,Bake at Home Tiger Bloomer 800g,0.447
+asda,bread,asda:9350176,Gluten Free Original Farmhouse 360g,1,asda:1544878,Original Farmhouse 400g,0.855
+asda,bread,asda:9350176,Gluten Free Original Farmhouse 360g,2,asda:487742,Original Farmhouse 800g,0.765
+asda,bread,asda:9350176,Gluten Free Original Farmhouse 360g,3,asda:139910,Original Toastie 400g,0.632
+asda,flour,asda:3535322,Free From by  Self Raising Flour 1kg,1,asda:11118,Bake Self Raising Flour 1.5kg,0.975
+asda,flour,asda:3535322,Free From by  Self Raising Flour 1kg,2,asda:6911919,Self Raising Flour 1kg,0.88
+asda,flour,asda:3535322,Free From by  Self Raising Flour 1kg,3,asda:22645,Just Essentials Self Raising Flour 1.5kg,0.839
+asda,flour,asda:3535320,Free From by  Plain Flour 1kg,1,asda:11120,Bake by Plain Flour 1.5kg,0.959
+asda,flour,asda:3535320,Free From by  Plain Flour 1kg,2,asda:6911917,Plain Flour 1kg,0.833
+asda,flour,asda:3535320,Free From by  Plain Flour 1kg,3,asda:9356211,00 Grade Pasta & Pizza Flour 1kg,0.766
+asda,pasta,asda:9334762,Penne Rigate with Brown Rice and Corn 400g,1,asda:9248495,Penne Rigate 500g,0.802
+asda,pasta,asda:9334762,Penne Rigate with Brown Rice and Corn 400g,2,asda:9377619,Trafilate Al Bronzo No 132 Pappardelle a Nido 500g,0.738
+asda,pasta,asda:9334762,Penne Rigate with Brown Rice and Corn 400g,3,asda:7709053,Mezzi Rigatoni 500g,0.621
+asda,pasta,asda:2513574,Free From by  Penne 500g,1,asda:2567932,Penne 500g,0.969
+asda,pasta,asda:2513574,Free From by  Penne 500g,2,asda:7587739,Organic Penne 500g,0.847
+asda,pasta,asda:2513574,Free From by  Penne 500g,3,asda:5506460,Wholewheat Penne 500g,0.795
+asda,pasta,asda:9331988,Spaghetti with Brown Rice and Corn 400g,1,asda:9250249,Spaghetti 500g,0.751
+asda,pasta,asda:9331988,Spaghetti with Brown Rice and Corn 400g,2,asda:9377619,Trafilate Al Bronzo No 132 Pappardelle a Nido 500g,0.687
+asda,pasta,asda:9331988,Spaghetti with Brown Rice and Corn 400g,3,asda:9248495,Penne Rigate 500g,0.653
+asda,pasta,asda:2513576,Fusilli 500g,1,asda:21759,Fusilli 500g,1.2
+asda,pasta,asda:2513576,Fusilli 500g,2,asda:6788774,Fusilli 500g,1.0
+asda,pasta,asda:2513576,Fusilli 500g,3,asda:6120016,Spirali 500g,0.95
+asda,pasta,asda:2513572,Free From Spaghetti 500g,1,asda:12943,Spaghetti 500g,1.133
+asda,pasta,asda:2513572,Free From Spaghetti 500g,2,asda:9242472,Italian Spaghettoni 500g,0.95
+asda,pasta,asda:2513572,Free From Spaghetti 500g,3,asda:6788784,Spaghetti 500g,0.933
+asda,pasta,asda:9334795,Fusilli with Brown Rice and Corn 400g,1,asda:9377619,Trafilate Al Bronzo No 132 Pappardelle a Nido 500g,0.72
+asda,pasta,asda:9334795,Fusilli with Brown Rice and Corn 400g,2,asda:7662332,Casarecce No.27 500g,0.611
+asda,pasta,asda:9334795,Fusilli with Brown Rice and Corn 400g,3,asda:9248495,Penne Rigate 500g,0.593
+asda,pasta,asda:9398369,Italian Free From Orzo 500g,1,asda:9368248,Italian Mafalda Corta 500g,1.211
+asda,pasta,asda:9398369,Italian Free From Orzo 500g,2,asda:9369576,Italian Rigatoni 500g,1.2
+asda,pasta,asda:9398369,Italian Free From Orzo 500g,3,asda:9366538,Italian Orecchiette 500g,1.198
+asda,pasta,asda:6124166,Gluten Free Potato Gnocchi 250g,1,asda:6124172,Gnocchi 500g,0.567
+asda,pasta,asda:4813477,Free From by  Lasagne Sheets 250g,1,asda:1057651,Egg Lasagne Sheets 375g,0.883
+asda,pasta,asda:4813477,Free From by  Lasagne Sheets 250g,2,asda:9228778,Italian Inspired Lasagne Sheets 375g,0.756
+asda,pasta,asda:4813477,Free From by  Lasagne Sheets 250g,3,asda:12943,Spaghetti 500g,0.613
+asda,pasta,asda:9399255,Italian Free from Rigatoni 500g,1,asda:9369576,Italian Rigatoni 500g,1.455
+asda,pasta,asda:9399255,Italian Free from Rigatoni 500g,2,asda:9248515,Italian Pennoni Rigati 500g,1.3
+asda,pasta,asda:9399255,Italian Free from Rigatoni 500g,3,asda:9242472,Italian Spaghettoni 500g,1.266
+asda,pasta,asda:9397488,Italian Free from Linguine 500g,1,asda:9358813,Italian Linguine 500g,1.455
+asda,pasta,asda:9397488,Italian Free from Linguine 500g,2,asda:9369576,Italian Rigatoni 500g,1.227
+asda,pasta,asda:9397488,Italian Free from Linguine 500g,3,asda:9370119,Italian Fusilli 500g,1.198
+sainsburys,beer,sainsburys:7855600,Peroni Nastro Azzurro Gluten Free Beer Lager Bottles 4x330ml,1,sainsburys:3096260,Peroni Nastro Azzurro Beer Lager Bottles 4x330ml,0.98
+sainsburys,beer,sainsburys:7855600,Peroni Nastro Azzurro Gluten Free Beer Lager Bottles 4x330ml,2,sainsburys:6546263,Peroni Nastro Azzurro Beer Lager Bottles 12x330ml,0.816
+sainsburys,beer,sainsburys:7855600,Peroni Nastro Azzurro Gluten Free Beer Lager Bottles 4x330ml,3,sainsburys:7754544,Peroni Nastro Azzurro Beer Lager Bottle 620ml,0.799
+sainsburys,beer,sainsburys:8265495,Daura Damm 4 x 330ml Gluten Free Beer Cans,1,sainsburys:8258753,BrewDog 4 x 330ml Palm Break Cans,0.615
+sainsburys,beer,sainsburys:8265495,Daura Damm 4 x 330ml Gluten Free Beer Cans,2,sainsburys:8255455,Jubel 4 x 330ml Cut Beer with Mango,0.597
+sainsburys,beer,sainsburys:8265495,Daura Damm 4 x 330ml Gluten Free Beer Cans,3,sainsburys:8267322,Asahi 4 x 440ml Super Dry Lager Beer Cans,0.553
+sainsburys,beer,sainsburys:8111277,BrewDog Gluten Free Punk IPA 4x330ml,1,sainsburys:8172956,BrewDog Wingman Session IPA 4x330ml,0.721
+sainsburys,beer,sainsburys:8111277,BrewDog Gluten Free Punk IPA 4x330ml,2,sainsburys:7777551,BrewDog Punk India Pale Ale (IPA) 4x330ml,0.716
+sainsburys,beer,sainsburys:8111277,BrewDog Gluten Free Punk IPA 4x330ml,3,sainsburys:8009349,BrewDog Hazy Jane New England IPA 4x330ml,0.687
+sainsburys,beer,sainsburys:8151509,Old Speckled Hen Gluten Free Pale Ale Beer 500ml,1,sainsburys:8151498,Old Speckled Hen Pale Ale Beer 500ml,0.973
+sainsburys,beer,sainsburys:8151509,Old Speckled Hen Gluten Free Pale Ale Beer 500ml,2,sainsburys:8151500,Old Speckled Hen Pale Ale Beer Cans 4x500ml,0.739
+sainsburys,beer,sainsburys:8151509,Old Speckled Hen Gluten Free Pale Ale Beer 500ml,3,sainsburys:6830756,Old Crafty Hen 6.5% Ale Beer 500ml,0.694
+sainsburys,beer,sainsburys:7998185,Stella Artois Gluten Free Premium Lager Beer Bottles 4x330ml,1,sainsburys:8266877,Stella Artois Premium Lager Beer Bottles 4x330ml,0.98
+sainsburys,beer,sainsburys:7998185,Stella Artois Gluten Free Premium Lager Beer Bottles 4x330ml,2,sainsburys:8012843,Stella Artois Premium Lager Beer Bottles 12x330ml,0.816
+sainsburys,beer,sainsburys:7998185,Stella Artois Gluten Free Premium Lager Beer Bottles 4x330ml,3,sainsburys:3373125,Stella Artois Premium Lager Beer Bottle 660ml,0.805
+sainsburys,biscuits,sainsburys:7783517,Sainsbury's Free From Chocolate Chip Cookies 150g,1,sainsburys:6544324,Sainsbury's Milk Chocolate Cookies x5,1.021
+sainsburys,biscuits,sainsburys:7783517,Sainsbury's Free From Chocolate Chip Cookies 150g,2,sainsburys:7735291,Sainsbury's Chocolate Chunk Cookies 200g,1.014
+sainsburys,biscuits,sainsburys:7783517,Sainsbury's Free From Chocolate Chip Cookies 150g,3,sainsburys:6544333,Sainsbury's White Chocolate Cookies x5,1.01
+sainsburys,biscuits,sainsburys:7783494,Sainsbury's Free From Ginger Crunch Cookies 150g,1,sainsburys:6544333,Sainsbury's White Chocolate Cookies x5,0.892
+sainsburys,biscuits,sainsburys:7783494,Sainsbury's Free From Ginger Crunch Cookies 150g,2,sainsburys:6544324,Sainsbury's Milk Chocolate Cookies x5,0.875
+sainsburys,biscuits,sainsburys:7783494,Sainsbury's Free From Ginger Crunch Cookies 150g,3,sainsburys:6544347,Sainsbury's Oatmeal & Raisin Cookies x5,0.858
+sainsburys,biscuits,sainsburys:8265072,Sainsbury's Free From 75g Mini Chocolate Chip Star Biscuit,1,sainsburys:8253942,Sainsbury's 300g Chocolate Chip Oaty Biscuits,0.85
+sainsburys,biscuits,sainsburys:8265072,Sainsbury's Free From 75g Mini Chocolate Chip Star Biscuit,2,sainsburys:6544324,Sainsbury's Milk Chocolate Cookies x5,0.844
+sainsburys,biscuits,sainsburys:8265072,Sainsbury's Free From 75g Mini Chocolate Chip Star Biscuit,3,sainsburys:6544333,Sainsbury's White Chocolate Cookies x5,0.814
+sainsburys,biscuits,sainsburys:7745155,Nairn's Gluten Free Biscuit Breaks Oats & Stem Ginger 160g,1,sainsburys:7647256,Nairn's Biscuit Break Oat & Fruit 160g,0.791
+sainsburys,biscuits,sainsburys:7745155,Nairn's Gluten Free Biscuit Breaks Oats & Stem Ginger 160g,2,sainsburys:7671002,Nairn's Chocolate Biscuit Breaks 160g,0.659
+sainsburys,biscuits,sainsburys:7745155,Nairn's Gluten Free Biscuit Breaks Oats & Stem Ginger 160g,3,sainsburys:8076767,Walker's Shortbread Fingers x10 160g,0.524
+sainsburys,biscuits,sainsburys:8232267,Sainsbury's Free From 166g Digestive Chocolate,1,sainsburys:6544333,Sainsbury's White Chocolate Cookies x5,0.858
+sainsburys,biscuits,sainsburys:8232267,Sainsbury's Free From 166g Digestive Chocolate,2,sainsburys:6544339,Sainsbury's Double Chocolate Cookies x5,0.823
+sainsburys,biscuits,sainsburys:8232267,Sainsbury's Free From 166g Digestive Chocolate,3,sainsburys:6544324,Sainsbury's Milk Chocolate Cookies x5,0.813
+sainsburys,biscuits,sainsburys:8234041,Sainsbury's Free From 250g Shortbread Rounds,1,sainsburys:8205093,Sainsbury's Oaty Rounds 300g,0.823
+sainsburys,biscuits,sainsburys:8234041,Sainsbury's Free From 250g Shortbread Rounds,2,sainsburys:8083360,Sainsbury's Shorties 300g,0.79
+sainsburys,biscuits,sainsburys:8234041,Sainsbury's Free From 250g Shortbread Rounds,3,sainsburys:8076533,Sainsbury's 250g Lebkuchen Stars,0.788
+sainsburys,biscuits,sainsburys:8232269,Sainsbury's Free From Digestive Biscuits 188g,1,sainsburys:8205102,Sainsbury's Nice Biscuits 200g,0.934
+sainsburys,biscuits,sainsburys:8232269,Sainsbury's Free From Digestive Biscuits 188g,2,sainsburys:8205104,Sainsbury's Shortcake Biscuits 200g,0.91
+sainsburys,biscuits,sainsburys:8232269,Sainsbury's Free From Digestive Biscuits 188g,3,sainsburys:86547,Sainsbury's Rich Tea Biscuits 200g,0.892
+sainsburys,biscuits,sainsburys:8187995,Sainsbury's Free From Bourbon Creams 150g,1,sainsburys:88107,Sainsbury's Jam Sandwich Creams 150g,0.954
+sainsburys,biscuits,sainsburys:8187995,Sainsbury's Free From Bourbon Creams 150g,2,sainsburys:8205133,Sainsbury's Bourbon 200g,0.922
+sainsburys,biscuits,sainsburys:8187995,Sainsbury's Free From Bourbon Creams 150g,3,sainsburys:8205126,Sainsbury's Custard Creams 200g,0.9
+sainsburys,biscuits,sainsburys:8189119,Sainsbury's Free From Custard Creams 125g,1,sainsburys:8205126,Sainsbury's Custard Creams 200g,1.031
+sainsburys,biscuits,sainsburys:8189119,Sainsbury's Free From Custard Creams 125g,2,sainsburys:88107,Sainsbury's Jam Sandwich Creams 150g,0.891
+sainsburys,biscuits,sainsburys:8189119,Sainsbury's Free From Custard Creams 125g,3,sainsburys:6544324,Sainsbury's Milk Chocolate Cookies x5,0.8
+sainsburys,biscuits,sainsburys:7783467,"Sainsbury's Free From Triple Chocolate Cookies, Taste the Difference 150g",1,sainsburys:8102107,"Sainsbury's Triple Belgian Chocolate Cookies, Taste the Difference x4",1.081
+sainsburys,biscuits,sainsburys:7783467,"Sainsbury's Free From Triple Chocolate Cookies, Taste the Difference 150g",2,sainsburys:6435326,"Sainsbury's Quadruple Chocolate Cookies, Taste the Difference 200g",1.051
+sainsburys,biscuits,sainsburys:7783467,"Sainsbury's Free From Triple Chocolate Cookies, Taste the Difference 150g",3,sainsburys:8102097,"Sainsbury's Belgian Milk Chocolate Cookies, Taste the Difference x4",1.048
+sainsburys,biscuits,sainsburys:7791920,Sainsbury's Free From 32g Gingerbread Snowman Biscuit,1,sainsburys:8254942,Sainsbury's 200g Cheese Selection Biscuits,0.699
+sainsburys,biscuits,sainsburys:7791920,Sainsbury's Free From 32g Gingerbread Snowman Biscuit,2,sainsburys:1364729,Sainsbury's Garibaldi Biscuits 200g,0.657
+sainsburys,biscuits,sainsburys:7791920,Sainsbury's Free From 32g Gingerbread Snowman Biscuit,3,sainsburys:8083415,Sainsbury's Ginger Snaps 300g,0.643
+sainsburys,biscuits,sainsburys:8265372,Nairn's 170g Gluten Free Decadent Dark Chocolate & Cherry Chunky Oat Biscuit Breaks,1,sainsburys:7311077,Nairn's Dark Chocolate Chip Oat Biscuit 200g,0.62
+sainsburys,biscuits,sainsburys:8265372,Nairn's 170g Gluten Free Decadent Dark Chocolate & Cherry Chunky Oat Biscuit Breaks,2,sainsburys:7671002,Nairn's Chocolate Biscuit Breaks 160g,0.57
+sainsburys,biscuits,sainsburys:8265372,Nairn's 170g Gluten Free Decadent Dark Chocolate & Cherry Chunky Oat Biscuit Breaks,3,sainsburys:8070582,Nairn's Chocolate Orange Oat Biscuits 200g,0.527
+sainsburys,biscuits,sainsburys:7854977,McVitie's Gluten Free Hobnobs Original Biscuits 150g,1,sainsburys:2035857,McVitie's Jaffa Cakes Original Biscuits x10,0.776
+sainsburys,biscuits,sainsburys:7854977,McVitie's Gluten Free Hobnobs Original Biscuits 150g,2,sainsburys:2036571,McVitie's Digestives The Original Biscuits 225g,0.675
+sainsburys,biscuits,sainsburys:7854977,McVitie's Gluten Free Hobnobs Original Biscuits 150g,3,sainsburys:7878013,McVitie's Jaffa Cakes Original Twin Pack Biscuits x20,0.674
+sainsburys,biscuits,sainsburys:8249385,Arnott's Tim Tam 7 x Gluten Free Original Chocolatey Biscuits 150g,1,sainsburys:8233230,Arnott's Tim Tam Extra Chocolaty Biscuits 200g,0.774
+sainsburys,biscuits,sainsburys:8249385,Arnott's Tim Tam 7 x Gluten Free Original Chocolatey Biscuits 150g,2,sainsburys:8233228,Arnott's Tim Tam White Biscuits 165g,0.699
+sainsburys,biscuits,sainsburys:8249385,Arnott's Tim Tam 7 x Gluten Free Original Chocolatey Biscuits 150g,3,sainsburys:7671002,Nairn's Chocolate Biscuit Breaks 160g,0.59
+sainsburys,biscuits,sainsburys:7507401,Lazy Day Foods Millionaire's Shortbread 150g,1,sainsburys:8169120,Plant Pioneers Shortbread Rounds 175g,0.539
+sainsburys,biscuits,sainsburys:7507401,Lazy Day Foods Millionaire's Shortbread 150g,2,sainsburys:8207230,Sainsbury's All Butter Toffee Shortbread 175g,0.488
+sainsburys,biscuits,sainsburys:7507401,Lazy Day Foods Millionaire's Shortbread 150g,3,sainsburys:8238129,Walker's Wee Shorties Mini Oat Shortbread Triangles 6 x 25g,0.485
+sainsburys,biscuits,sainsburys:7854984,McVitie's Gluten Free Chocolate Hobnobs 150g,1,sainsburys:8240358,McVitie's Hobnobs Milk Chocolate Flavour Chips Oaty Cookies 155g,0.606
+sainsburys,biscuits,sainsburys:7854984,McVitie's Gluten Free Chocolate Hobnobs 150g,2,sainsburys:6419600,Border Milk Chocolate Vienese 150g,0.588
+sainsburys,biscuits,sainsburys:7854984,McVitie's Gluten Free Chocolate Hobnobs 150g,3,sainsburys:7671002,Nairn's Chocolate Biscuit Breaks 160g,0.579
+sainsburys,biscuits,sainsburys:8061353,Walker's Gluten Free Shortbread Rounds x9 140g,1,sainsburys:8076767,Walker's Shortbread Fingers x10 160g,0.753
+sainsburys,biscuits,sainsburys:8061353,Walker's Gluten Free Shortbread Rounds x9 140g,2,sainsburys:8076769,Walker's Shortbread Highlanders x8 160g,0.748
+sainsburys,biscuits,sainsburys:8061353,Walker's Gluten Free Shortbread Rounds x9 140g,3,sainsburys:8169120,Plant Pioneers Shortbread Rounds 175g,0.645
+sainsburys,biscuits,sainsburys:8197167,Sainsbury's Free From Shortbread 160g,1,sainsburys:8207230,Sainsbury's All Butter Toffee Shortbread 175g,0.913
+sainsburys,biscuits,sainsburys:8197167,Sainsbury's Free From Shortbread 160g,2,sainsburys:8083360,Sainsbury's Shorties 300g,0.884
+sainsburys,biscuits,sainsburys:8197167,Sainsbury's Free From Shortbread 160g,3,sainsburys:88107,Sainsbury's Jam Sandwich Creams 150g,0.864
+sainsburys,biscuits,sainsburys:8160765,"Sainsbury's Free From 150g Ginger & Chocolate Tiffin Traybake, Taste the Difference",1,sainsburys:8119508,"Sainsbury's 180g Belgian Chocolate Shortbread Stars, Taste the Difference",0.923
+sainsburys,biscuits,sainsburys:8160765,"Sainsbury's Free From 150g Ginger & Chocolate Tiffin Traybake, Taste the Difference",2,sainsburys:8102097,"Sainsbury's Belgian Milk Chocolate Cookies, Taste the Difference x4",0.918
+sainsburys,biscuits,sainsburys:8160765,"Sainsbury's Free From 150g Ginger & Chocolate Tiffin Traybake, Taste the Difference",3,sainsburys:8102107,"Sainsbury's Triple Belgian Chocolate Cookies, Taste the Difference x4",0.908
+sainsburys,biscuits,sainsburys:8152420,Rhythm 108 Vegan Hazelnut Chocolate Praline Biscuit Share Bag 135g,1,sainsburys:6327553,Border Dark Chocolate & Ginger Biscuits 150g,0.525
+sainsburys,biscuits,sainsburys:8152420,Rhythm 108 Vegan Hazelnut Chocolate Praline Biscuit Share Bag 135g,2,sainsburys:7659334,Bahlsen Ohne Gleichen Milk Chocolate Praline Wafers 125g,0.51
+sainsburys,biscuits,sainsburys:8152420,Rhythm 108 Vegan Hazelnut Chocolate Praline Biscuit Share Bag 135g,3,sainsburys:7671002,Nairn's Chocolate Biscuit Breaks 160g,0.493
+sainsburys,biscuits,sainsburys:8185351,Sainsbury's Free From Cookies & Cream Biscuits 160g,1,sainsburys:8205102,Sainsbury's Nice Biscuits 200g,0.872
+sainsburys,biscuits,sainsburys:8185351,Sainsbury's Free From Cookies & Cream Biscuits 160g,2,sainsburys:86547,Sainsbury's Rich Tea Biscuits 200g,0.861
+sainsburys,biscuits,sainsburys:8185351,Sainsbury's Free From Cookies & Cream Biscuits 160g,3,sainsburys:8205104,Sainsbury's Shortcake Biscuits 200g,0.852
+sainsburys,biscuits,sainsburys:7510732,Schar Gluten Free Chocolate Fingers 150g,1,sainsburys:7741778,Border Milk Chocolate Ginger 150g,0.73
+sainsburys,biscuits,sainsburys:7510732,Schar Gluten Free Chocolate Fingers 150g,2,sainsburys:6419600,Border Milk Chocolate Vienese 150g,0.688
+sainsburys,biscuits,sainsburys:7510732,Schar Gluten Free Chocolate Fingers 150g,3,sainsburys:6327553,Border Dark Chocolate & Ginger Biscuits 150g,0.649
+sainsburys,biscuits,sainsburys:8267140,Schär 200g Gluten Free Savoiardi,1,sainsburys:8076771,Walker's 200g Oat Shortbread,0.44
+sainsburys,biscuits,sainsburys:8267140,Schär 200g Gluten Free Savoiardi,2,sainsburys:8254942,Sainsbury's 200g Cheese Selection Biscuits,0.406
+sainsburys,biscuits,sainsburys:8267140,Schär 200g Gluten Free Savoiardi,3,sainsburys:8262017,Sainsbury's 200g Mini Star Vanilla Flavoured Biscuits Snowman Tin,0.368
+sainsburys,biscuits,sainsburys:7783471,"Sainsbury's Free From Oat & Sultana Cookies, Taste the Difference 150g",1,sainsburys:6435360,"Sainsbury's Dark Chocolate & Ginger Cookies, Taste the Difference 200g",0.953
+sainsburys,biscuits,sainsburys:7783471,"Sainsbury's Free From Oat & Sultana Cookies, Taste the Difference 150g",2,sainsburys:8102097,"Sainsbury's Belgian Milk Chocolate Cookies, Taste the Difference x4",0.944
+sainsburys,biscuits,sainsburys:7783471,"Sainsbury's Free From Oat & Sultana Cookies, Taste the Difference 150g",3,sainsburys:6435402,"Sainsbury's Belgian Chocolate & Hazelnut Cookies, Taste the Difference 200g",0.938
+sainsburys,biscuits,sainsburys:8152263,Schär Gluten Free Wafer Pocket 50g,1,sainsburys:2342115,Tunnock's Caramel Wafers x8,0.392
+sainsburys,biscuits,sainsburys:8152263,Schär Gluten Free Wafer Pocket 50g,2,sainsburys:7802070,Loacker Napolitaner Wafer 90g,0.364
+sainsburys,biscuits,sainsburys:8152263,Schär Gluten Free Wafer Pocket 50g,3,sainsburys:8236453,McVitie's Club Layers Orange 39g,0.349
+sainsburys,biscuits,sainsburys:8265076,Sainsbury's Free From 150g White Chocolate & Gingerbread Cookies,1,sainsburys:6544333,Sainsbury's White Chocolate Cookies x5,0.945
+sainsburys,biscuits,sainsburys:8265076,Sainsbury's Free From 150g White Chocolate & Gingerbread Cookies,2,sainsburys:6544324,Sainsbury's Milk Chocolate Cookies x5,0.867
+sainsburys,biscuits,sainsburys:8265076,Sainsbury's Free From 150g White Chocolate & Gingerbread Cookies,3,sainsburys:6544339,Sainsbury's Double Chocolate Cookies x5,0.853
+sainsburys,biscuits,sainsburys:8028408,Schär 100g Spekulatius Gluten Free Biscuits,1,sainsburys:8257441,McVitie's 100g Milk Chocolate Digestive Biscuits,0.543
+sainsburys,biscuits,sainsburys:8028408,Schär 100g Spekulatius Gluten Free Biscuits,2,sainsburys:8268538,McVitie's Hobnobs 100g Oaty Milky Biscuits,0.533
+sainsburys,biscuits,sainsburys:8028408,Schär 100g Spekulatius Gluten Free Biscuits,3,sainsburys:8263953,Sainsbury's 150g Mini Spekulatius Biscuits with Chocolate,0.533
+sainsburys,biscuits,sainsburys:8263292,Nairn's 170g Gluten Free Sweet Biscuit Selection,1,sainsburys:8254942,Sainsbury's 200g Cheese Selection Biscuits,0.52
+sainsburys,biscuits,sainsburys:8263292,Nairn's 170g Gluten Free Sweet Biscuit Selection,2,sainsburys:8160313,"Sainsbury's 400g Milk, Dark & White Chocolate Biscuit Selection",0.519
+sainsburys,biscuits,sainsburys:8263292,Nairn's 170g Gluten Free Sweet Biscuit Selection,3,sainsburys:8268393,McVitie's Victoria 245g Our Classic Biscuit Selection,0.51
+sainsburys,biscuits,sainsburys:8251310,Sainsbury's Free From 141g Caramelised Biscuits,1,sainsburys:1364729,Sainsbury's Garibaldi Biscuits 200g,0.871
+sainsburys,biscuits,sainsburys:8251310,Sainsbury's Free From 141g Caramelised Biscuits,2,sainsburys:8205102,Sainsbury's Nice Biscuits 200g,0.808
+sainsburys,biscuits,sainsburys:8251310,Sainsbury's Free From 141g Caramelised Biscuits,3,sainsburys:8254942,Sainsbury's 200g Cheese Selection Biscuits,0.808
+sainsburys,biscuits,sainsburys:8212387,Crave Pink Cheetahs 100g,1,sainsburys:3601679,Caxton Pink & White Wafers 85g,0.489
+sainsburys,biscuits,sainsburys:8212387,Crave Pink Cheetahs 100g,2,sainsburys:6419600,Border Milk Chocolate Vienese 150g,0.451
+sainsburys,biscuits,sainsburys:8212387,Crave Pink Cheetahs 100g,3,sainsburys:7450266,Sainsbury's Multigrain Melba Toast 100g,0.444
+sainsburys,biscuits,sainsburys:8263264,Nairn's 45g Mini Choc Chip Bakes Biscuits,1,sainsburys:2453606,Tunnock's Milk Chocolate Teacakes Biscuits x10,0.621
+sainsburys,biscuits,sainsburys:8263264,Nairn's 45g Mini Choc Chip Bakes Biscuits,2,sainsburys:8031503,Mikado Milk Chocolate Biscuits 39g,0.507
+sainsburys,biscuits,sainsburys:8263264,Nairn's 45g Mini Choc Chip Bakes Biscuits,3,sainsburys:7311077,Nairn's Dark Chocolate Chip Oat Biscuit 200g,0.504
+sainsburys,biscuits,sainsburys:8220547,Nairn's Caramelised Biscuit 170g,1,sainsburys:7671002,Nairn's Chocolate Biscuit Breaks 160g,0.655
+sainsburys,biscuits,sainsburys:8220547,Nairn's Caramelised Biscuit 170g,2,sainsburys:6017876,"Nairn's Wheat Free, Ginger Biscuits 200g",0.637
+sainsburys,biscuits,sainsburys:8220547,Nairn's Caramelised Biscuit 170g,3,sainsburys:1364729,Sainsbury's Garibaldi Biscuits 200g,0.627
+sainsburys,biscuits,sainsburys:8231786,Schär 6 x 35g Gluten Free Cinnamon Soft Cookies,1,sainsburys:8269158,McVitie's 165g Jaffa Cookies,0.449
+sainsburys,biscuits,sainsburys:8231786,Schär 6 x 35g Gluten Free Cinnamon Soft Cookies,2,sainsburys:8091858,Britannia Good Day Butter Cookies 216g,0.421
+sainsburys,biscuits,sainsburys:8231786,Schär 6 x 35g Gluten Free Cinnamon Soft Cookies,3,sainsburys:8268279,Mr Kipling 4 x Custard Cream Whirls Cakes,0.41
+sainsburys,biscuits,sainsburys:8245544,Rhythm 108 Pistachio Biscuits 135g,1,sainsburys:8233228,Arnott's Tim Tam White Biscuits 165g,0.564
+sainsburys,biscuits,sainsburys:8245544,Rhythm 108 Pistachio Biscuits 135g,2,sainsburys:3965665,Lotus Biscoff Biscuit 250g,0.475
+sainsburys,biscuits,sainsburys:8245544,Rhythm 108 Pistachio Biscuits 135g,3,sainsburys:8269623,Lyons Toffypops 120g Chocolate Biscuits,0.471
+sainsburys,biscuits,sainsburys:8045452,Rhythm108 Swiss Chocolate Peanut Butter Soft Baked Filled Cookie 50g,1,sainsburys:8267793,Reese's 3 x 21g Milk Chocolate & Peanut Butter Trio Cups,0.459
+sainsburys,biscuits,sainsburys:8045452,Rhythm108 Swiss Chocolate Peanut Butter Soft Baked Filled Cookie 50g,2,sainsburys:6544324,Sainsbury's Milk Chocolate Cookies x5,0.438
+sainsburys,biscuits,sainsburys:8045452,Rhythm108 Swiss Chocolate Peanut Butter Soft Baked Filled Cookie 50g,3,sainsburys:8267791,Reese's 59g White Peanut Butter Trio Cups,0.428
+sainsburys,biscuits,sainsburys:8154182,Sainsbury's Free From Chocolate Chips 100g,1,sainsburys:6544324,Sainsbury's Milk Chocolate Cookies x5,0.961
+sainsburys,biscuits,sainsburys:8154182,Sainsbury's Free From Chocolate Chips 100g,2,sainsburys:6544333,Sainsbury's White Chocolate Cookies x5,0.95
+sainsburys,biscuits,sainsburys:8154182,Sainsbury's Free From Chocolate Chips 100g,3,sainsburys:6544339,Sainsbury's Double Chocolate Cookies x5,0.94
+sainsburys,biscuits,sainsburys:8267708,Sainsbury's Free From 250g Mini Chocolate Chip Shortbreads,1,sainsburys:8230669,"Sainsbury's 250g Mini Chocolate Chip Shortbread, Taste the Difference",1.007
+sainsburys,biscuits,sainsburys:8267708,Sainsbury's Free From 250g Mini Chocolate Chip Shortbreads,2,sainsburys:8076537,Sainsbury's 250g Milk Chocolate Lebkuchen Hearts,0.955
+sainsburys,biscuits,sainsburys:8267708,Sainsbury's Free From 250g Mini Chocolate Chip Shortbreads,3,sainsburys:8121833,Sainsbury's All Butter Chocolate Chip Shortbread 175g,0.897
+sainsburys,biscuits,sainsburys:8265074,"Sainsbury's Free From 150g Festive Shortbread, Taste the Difference",1,sainsburys:8230683,"Sainsbury's 160g Spiced Scottish Shortbread Fingers, Taste the Difference",0.991
+sainsburys,biscuits,sainsburys:8265074,"Sainsbury's Free From 150g Festive Shortbread, Taste the Difference",2,sainsburys:8207941,"Sainsbury's Scottish Shortbread Fingers, Taste the Difference 160g",0.956
+sainsburys,biscuits,sainsburys:8265074,"Sainsbury's Free From 150g Festive Shortbread, Taste the Difference",3,sainsburys:8119508,"Sainsbury's 180g Belgian Chocolate Shortbread Stars, Taste the Difference",0.955
+sainsburys,biscuits,sainsburys:8188334,Rhythm108 Chocolate & Salted Caramel Biscuits 135g,1,sainsburys:8269748,Fox's Chocolatey Rounds 117g Salted Caramel Biscuits,0.66
+sainsburys,biscuits,sainsburys:8188334,Rhythm108 Chocolate & Salted Caramel Biscuits 135g,2,sainsburys:2453606,Tunnock's Milk Chocolate Teacakes Biscuits x10,0.604
+sainsburys,biscuits,sainsburys:8188334,Rhythm108 Chocolate & Salted Caramel Biscuits 135g,3,sainsburys:6327553,Border Dark Chocolate & Ginger Biscuits 150g,0.597
+sainsburys,biscuits,sainsburys:8185651,Schär Maxi Sorrisi 250g,1,sainsburys:3965665,Lotus Biscoff Biscuit 250g,0.449
+sainsburys,biscuits,sainsburys:8185651,Schär Maxi Sorrisi 250g,2,sainsburys:8205109,Sainsbury's Lighter Ginger Snaps 250g,0.433
+sainsburys,biscuits,sainsburys:8185651,Schär Maxi Sorrisi 250g,3,sainsburys:8205107,Sainsbury's Malted Milk Biscuits 200g,0.427
+sainsburys,biscuits,sainsburys:8251034,Sainsbury's Free From 5 x Confetti Cookies 135g,1,sainsburys:6544324,Sainsbury's Milk Chocolate Cookies x5,0.884
+sainsburys,biscuits,sainsburys:8251034,Sainsbury's Free From 5 x Confetti Cookies 135g,2,sainsburys:6544333,Sainsbury's White Chocolate Cookies x5,0.875
+sainsburys,biscuits,sainsburys:8251034,Sainsbury's Free From 5 x Confetti Cookies 135g,3,sainsburys:6544339,Sainsbury's Double Chocolate Cookies x5,0.867
+sainsburys,biscuits,sainsburys:8221266,White Rabbit Gluten Free Italian Almond Biscotti 150g,1,sainsburys:8100969,LU Le Petit Citron Lemon Flavoured Soft Bakes Biscuits 140g,0.457
+sainsburys,biscuits,sainsburys:8221266,White Rabbit Gluten Free Italian Almond Biscotti 150g,2,sainsburys:7878013,McVitie's Jaffa Cakes Original Twin Pack Biscuits x20,0.438
+sainsburys,biscuits,sainsburys:8221266,White Rabbit Gluten Free Italian Almond Biscotti 150g,3,sainsburys:2035857,McVitie's Jaffa Cakes Original Biscuits x10,0.419
+sainsburys,biscuits,sainsburys:8235418,Schär Maxi Break Milk Chocolate 38g,1,sainsburys:8031503,Mikado Milk Chocolate Biscuits 39g,0.575
+sainsburys,biscuits,sainsburys:8235418,Schär Maxi Break Milk Chocolate 38g,2,sainsburys:8173418,Thomas Fudge's 6 Milk Chocolate Florentines,0.538
+sainsburys,biscuits,sainsburys:8235418,Schär Maxi Break Milk Chocolate 38g,3,sainsburys:6544324,Sainsbury's Milk Chocolate Cookies x5,0.5
+sainsburys,bread,sainsburys:8032550,Promise Gluten Free Multigrain Loaf 480g,1,sainsburys:7957320,Warburtons Soft Tiger Bloomer Bread 600g,0.417
+sainsburys,bread,sainsburys:8032550,Promise Gluten Free Multigrain Loaf 480g,2,sainsburys:2753355,Hovis Granary Thick Sliced Bread 400g,0.414
+sainsburys,bread,sainsburys:8032550,Promise Gluten Free Multigrain Loaf 480g,3,sainsburys:7559900,"Sainsbury's Wholemeal Tin Loaf, SO Organic 400g",0.408
+sainsburys,bread,sainsburys:8214273,"Sainsbury's Free From Gluten Tiger Loaf, Taste the Difference 400g",1,sainsburys:7758559,"Sainsbury's Multiseed Bread, Taste the Difference 400g",1.004
+sainsburys,bread,sainsburys:8214273,"Sainsbury's Free From Gluten Tiger Loaf, Taste the Difference 400g",2,sainsburys:8190875,"Sainsbury's Tiger Loaf Bread, Taste the Difference 800g",0.95
+sainsburys,bread,sainsburys:8214273,"Sainsbury's Free From Gluten Tiger Loaf, Taste the Difference 400g",3,sainsburys:7972372,"Sainsbury's Seeded Sourdough Loaf Bread, Taste the Difference 400g",0.942
+sainsburys,bread,sainsburys:8225759,Sainsbury's Free From Brown Sliced Bread 535g,1,sainsburys:7897125,Sainsbury's Toastie Sliced White Bread 400g,0.85
+sainsburys,bread,sainsburys:8225759,Sainsbury's Free From Brown Sliced Bread 535g,2,sainsburys:14137,Sainsbury's Soft Medium Sliced White Bread 800g,0.8
+sainsburys,bread,sainsburys:8225759,Sainsbury's Free From Brown Sliced Bread 535g,3,sainsburys:8144090,Sainsbury's Medium Both in One Bread 800g,0.8
+sainsburys,bread,sainsburys:7857744,"Warburtons Tiger Artisan Bloomer, Gluten Free 400g",1,sainsburys:7957320,Warburtons Soft Tiger Bloomer Bread 600g,0.658
+sainsburys,bread,sainsburys:7857744,"Warburtons Tiger Artisan Bloomer, Gluten Free 400g",2,sainsburys:8088958,Warburtons Danish Lighter Wholemeal Bread 400g,0.581
+sainsburys,bread,sainsburys:7857744,"Warburtons Tiger Artisan Bloomer, Gluten Free 400g",3,sainsburys:8171235,Sainsbury's Bakery White Bloomer Bread 400g,0.578
+sainsburys,bread,sainsburys:7873267,Schar Gluten Free Wholesome Seeded Loaf 300g,1,sainsburys:7758532,Sainsbury's Wholemeal Loaf Bread 400g,0.513
+sainsburys,bread,sainsburys:7873267,Schar Gluten Free Wholesome Seeded Loaf 300g,2,sainsburys:7897123,Sainsbury's Wholemeal Bread Medium 400g,0.471
+sainsburys,bread,sainsburys:7873267,Schar Gluten Free Wholesome Seeded Loaf 300g,3,sainsburys:7559900,"Sainsbury's Wholemeal Tin Loaf, SO Organic 400g",0.469
+sainsburys,bread,sainsburys:8225780,Sainsbury's Free From White Sliced Bread 535g,1,sainsburys:7758528,Sainsbury's White Loaf Bread 400g,0.921
+sainsburys,bread,sainsburys:8225780,Sainsbury's Free From White Sliced Bread 535g,2,sainsburys:8171255,Sainsbury's White Bloomer Bread 800g,0.901
+sainsburys,bread,sainsburys:8225780,Sainsbury's Free From White Sliced Bread 535g,3,sainsburys:7897125,Sainsbury's Toastie Sliced White Bread 400g,0.875
+sainsburys,bread,sainsburys:7791746,Schar White Wholesome Loaf 300g,1,sainsburys:7758532,Sainsbury's Wholemeal Loaf Bread 400g,0.538
+sainsburys,bread,sainsburys:7791746,Schar White Wholesome Loaf 300g,2,sainsburys:7758528,Sainsbury's White Loaf Bread 400g,0.512
+sainsburys,bread,sainsburys:7791746,Schar White Wholesome Loaf 300g,3,sainsburys:7758542,Sainsbury's White Farmhouse Loaf Bread 800g,0.497
+sainsburys,bread,sainsburys:8013508,Warburtons Gluten Free Multiseed Loaf 300g,1,sainsburys:3375532,Warburtons Soft Farmhouse Medium Sliced Bread 400g,0.56
+sainsburys,bread,sainsburys:8013508,Warburtons Gluten Free Multiseed Loaf 300g,2,sainsburys:2682037,Warburtons Medium Sliced White Bread 400g,0.553
+sainsburys,bread,sainsburys:8013508,Warburtons Gluten Free Multiseed Loaf 300g,3,sainsburys:2048178,Warburtons Medium Sliced Wholemeal Bread 400g,0.547
+sainsburys,bread,sainsburys:8000800,Schär Wholesome Vitality Loaf 350g,1,sainsburys:7758532,Sainsbury's Wholemeal Loaf Bread 400g,0.538
+sainsburys,bread,sainsburys:8000800,Schär Wholesome Vitality Loaf 350g,2,sainsburys:7559900,"Sainsbury's Wholemeal Tin Loaf, SO Organic 400g",0.494
+sainsburys,bread,sainsburys:8000800,Schär Wholesome Vitality Loaf 350g,3,sainsburys:8088958,Warburtons Danish Lighter Wholemeal Bread 400g,0.425
+sainsburys,bread,sainsburys:7965142,Promise Gluten Free Soft White Loaf 480g,1,sainsburys:7758528,Sainsbury's White Loaf Bread 400g,0.506
+sainsburys,bread,sainsburys:7965142,Promise Gluten Free Soft White Loaf 480g,2,sainsburys:6528105,Kingsmill Soft White Bread Thick 800g,0.487
+sainsburys,bread,sainsburys:7965142,Promise Gluten Free Soft White Loaf 480g,3,sainsburys:3067161,Hovis Soft Medium Sliced White Bread 800g,0.483
+sainsburys,bread,sainsburys:7746118,Warburtons Gluten Free White Bread Sourdough 400g,1,sainsburys:2682037,Warburtons Medium Sliced White Bread 400g,0.725
+sainsburys,bread,sainsburys:7746118,Warburtons Gluten Free White Bread Sourdough 400g,2,sainsburys:7714537,Warburtons Premium Old English White Bread 400g,0.674
+sainsburys,bread,sainsburys:7746118,Warburtons Gluten Free White Bread Sourdough 400g,3,sainsburys:3304624,Warburtons Seeded Thick Sliced White Bread 400g,0.674
+sainsburys,bread,sainsburys:8032552,Promise Gluten Free Chia and Quinoa Loaf 480g,1,sainsburys:2753355,Hovis Granary Thick Sliced Bread 400g,0.383
+sainsburys,bread,sainsburys:8032552,Promise Gluten Free Chia and Quinoa Loaf 480g,2,sainsburys:7758532,Sainsbury's Wholemeal Loaf Bread 400g,0.383
+sainsburys,bread,sainsburys:8032552,Promise Gluten Free Chia and Quinoa Loaf 480g,3,sainsburys:2315386,Hovis Thick Sliced Wholemeal Bread 800g,0.379
+sainsburys,bread,sainsburys:8225776,Sainsbury's Free From Seeded Sliced Bread 535g,1,sainsburys:7897125,Sainsbury's Toastie Sliced White Bread 400g,0.866
+sainsburys,bread,sainsburys:8225776,Sainsbury's Free From Seeded Sliced Bread 535g,2,sainsburys:14137,Sainsbury's Soft Medium Sliced White Bread 800g,0.84
+sainsburys,bread,sainsburys:8225776,Sainsbury's Free From Seeded Sliced Bread 535g,3,sainsburys:8144404,Sainsbury's Thick Lightly Seeded Bread 800g,0.825
+sainsburys,bread,sainsburys:8235474,Schär Free From Farmhouse Seeded 500g,1,sainsburys:8232733,Kingsmill 50/50 Farmhouse Bread 800g,0.51
+sainsburys,bread,sainsburys:8235474,Schär Free From Farmhouse Seeded 500g,2,sainsburys:8232084,Baker Street Seeded Rye Bread 500g,0.508
+sainsburys,bread,sainsburys:8235474,Schär Free From Farmhouse Seeded 500g,3,sainsburys:3375532,Warburtons Soft Farmhouse Medium Sliced Bread 400g,0.492
+sainsburys,bread,sainsburys:8032547,Promise Gluten Free Handcrafted Sourdough Rustic White 400g,1,sainsburys:8127552,Jason's Sourdough The Great White Bread 450g,0.515
+sainsburys,bread,sainsburys:8032547,Promise Gluten Free Handcrafted Sourdough Rustic White 400g,2,sainsburys:8265658,Hovis 450g White Sourdough Bread,0.496
+sainsburys,bread,sainsburys:8032547,Promise Gluten Free Handcrafted Sourdough Rustic White 400g,3,sainsburys:7972372,"Sainsbury's Seeded Sourdough Loaf Bread, Taste the Difference 400g",0.487
+sainsburys,bread,sainsburys:8220959,Warburtons Gluten Free Seeded Tiger Bloomer 400g,1,sainsburys:7957320,Warburtons Soft Tiger Bloomer Bread 600g,0.703
+sainsburys,bread,sainsburys:8220959,Warburtons Gluten Free Seeded Tiger Bloomer 400g,2,sainsburys:3304624,Warburtons Seeded Thick Sliced White Bread 400g,0.682
+sainsburys,bread,sainsburys:8220959,Warburtons Gluten Free Seeded Tiger Bloomer 400g,3,sainsburys:2682037,Warburtons Medium Sliced White Bread 400g,0.658
+sainsburys,bread,sainsburys:8254066,Schär 500g Farmhouse White Made with Sourdough Bread,1,sainsburys:8265658,Hovis 450g White Sourdough Bread,0.623
+sainsburys,bread,sainsburys:8254066,Schär 500g Farmhouse White Made with Sourdough Bread,2,sainsburys:8265652,Hovis 450g Seeded Sourdough Bread,0.615
+sainsburys,bread,sainsburys:8254066,Schär 500g Farmhouse White Made with Sourdough Bread,3,sainsburys:8278545,Warburtons 600g Tiger Bloomer with Sourdough Bread,0.555
+sainsburys,bread,sainsburys:8248005,Promise Gluten Free 400g Olive Bread,1,sainsburys:8267174,Baker Street 500g Light Rye Bread,0.536
+sainsburys,bread,sainsburys:8248005,Promise Gluten Free 400g Olive Bread,2,sainsburys:8265658,Hovis 450g White Sourdough Bread,0.495
+sainsburys,bread,sainsburys:8248005,Promise Gluten Free 400g Olive Bread,3,sainsburys:8265652,Hovis 450g Seeded Sourdough Bread,0.486
+sainsburys,bread,sainsburys:8238214,Genius 400g Gluten Free Nothing Artificial Tiger Bloomer Bread,1,sainsburys:7758530,Sainsbury's Giraffe Bloomer Bread 400g,0.511
+sainsburys,bread,sainsburys:8238214,Genius 400g Gluten Free Nothing Artificial Tiger Bloomer Bread,2,sainsburys:8171235,Sainsbury's Bakery White Bloomer Bread 400g,0.484
+sainsburys,bread,sainsburys:8238214,Genius 400g Gluten Free Nothing Artificial Tiger Bloomer Bread,3,sainsburys:7957320,Warburtons Soft Tiger Bloomer Bread 600g,0.477
+sainsburys,flour,sainsburys:8252709,Sainsbury's Free From 1kg Gluten Free Self Raising Flour,1,sainsburys:88879,Sainsbury's Self Raising Flour 1.5kg,0.944
+sainsburys,flour,sainsburys:8252709,Sainsbury's Free From 1kg Gluten Free Self Raising Flour,2,sainsburys:88886,Sainsbury's Self Raising Flour 500g,0.922
+sainsburys,flour,sainsburys:8252709,Sainsbury's Free From 1kg Gluten Free Self Raising Flour,3,sainsburys:3629,Sainsbury's Plain Flour 1.5kg,0.79
+sainsburys,flour,sainsburys:8252702,Sainsbury's Free From 1kg Gluten Free Plain Flour,1,sainsburys:3629,Sainsbury's Plain Flour 1.5kg,0.9
+sainsburys,flour,sainsburys:8252702,Sainsbury's Free From 1kg Gluten Free Plain Flour,2,sainsburys:88862,Sainsbury's Plain Flour 500g,0.88
+sainsburys,flour,sainsburys:8252702,Sainsbury's Free From 1kg Gluten Free Plain Flour,3,sainsburys:8181860,"Sainsbury's Plain White Flour, SO Organic 1kg",0.805
+sainsburys,flour,sainsburys:3272176,Freee Gluten Free Plain White Flour 1kg,1,sainsburys:2377988,Doves Farm Organic White Flour 1kg,0.667
+sainsburys,flour,sainsburys:3272176,Freee Gluten Free Plain White Flour 1kg,2,sainsburys:7763973,Doves Farm Organic White Rye Flour 1kg,0.627
+sainsburys,flour,sainsburys:3272176,Freee Gluten Free Plain White Flour 1kg,3,sainsburys:8181860,"Sainsbury's Plain White Flour, SO Organic 1kg",0.622
+sainsburys,flour,sainsburys:6812865,Freee Gluten Free Self Raising White Flour 1kg,1,sainsburys:7306915,Doves Farm Organic Self Raising Wholemeal Flour 1kg,0.69
+sainsburys,flour,sainsburys:6812865,Freee Gluten Free Self Raising White Flour 1kg,2,sainsburys:4002734,Allinson's Wholemeal Self Raising Flour 1kg,0.633
+sainsburys,flour,sainsburys:6812865,Freee Gluten Free Self Raising White Flour 1kg,3,sainsburys:2377988,Doves Farm Organic White Flour 1kg,0.629
+sainsburys,pasta,sainsburys:8196884,Rummo Mezzi Rigatoni No 51 400g,1,sainsburys:6306000,Napolina Rigatoni Pasta 500g,0.536
+sainsburys,pasta,sainsburys:8196884,Rummo Mezzi Rigatoni No 51 400g,2,sainsburys:7967298,"Sainsbury's Mezzi Rigatoni Pasta, Taste the Difference 500g",0.471
+sainsburys,pasta,sainsburys:8196884,Rummo Mezzi Rigatoni No 51 400g,3,sainsburys:6505834,De Cecco Penne Rigate Pasta 500g,0.436
+sainsburys,pasta,sainsburys:7782893,Sainsbury's Free from Spaghetti Pasta 500g,1,sainsburys:32056,Sainsbury's Spaghetti Pasta 500g,1.17
+sainsburys,pasta,sainsburys:7782893,Sainsbury's Free from Spaghetti Pasta 500g,2,sainsburys:1854,Sainsbury's Quick Cook Spaghetti Pasta 500g,1.083
+sainsburys,pasta,sainsburys:7782893,Sainsbury's Free from Spaghetti Pasta 500g,3,sainsburys:491112,Sainsbury's Spirali Pasta 500g,1.044
+sainsburys,pasta,sainsburys:8196757,Rummo Spaghetti No 3 400g,1,sainsburys:8143597,Barilla Spaghetti Pasta 500g,0.564
+sainsburys,pasta,sainsburys:8196757,Rummo Spaghetti No 3 400g,2,sainsburys:2564852,De Cecco Spaghetti Pasta 500g,0.553
+sainsburys,pasta,sainsburys:8196757,Rummo Spaghetti No 3 400g,3,sainsburys:4041009,Napolina Spaghetti Pasta 500g,0.553
+sainsburys,pasta,sainsburys:7967294,Sainsbury's Brown Rice Fusilli Pasta 250g,1,sainsburys:321518,Sainsbury's Fusilli Pasta 500g,0.917
+sainsburys,pasta,sainsburys:7967294,Sainsbury's Brown Rice Fusilli Pasta 250g,2,sainsburys:7778801,Sainsbury's Spelt Fusilli Pasta 500g,0.905
+sainsburys,pasta,sainsburys:7967294,Sainsbury's Brown Rice Fusilli Pasta 250g,3,sainsburys:369695,Sainsbury's Wholewheat Fusilli Pasta 500g,0.905
+sainsburys,pasta,sainsburys:7789953,Sainsbury's Free From Lasagne Sheets 250g,1,sainsburys:1066005,Sainsbury's Lasagne Sheets Pasta 500g,0.957
+sainsburys,pasta,sainsburys:7789953,Sainsbury's Free From Lasagne Sheets 250g,2,sainsburys:7650093,Sainsbury's Wholewheat Lasagne Sheets Pasta 500g,0.865
+sainsburys,pasta,sainsburys:7789953,Sainsbury's Free From Lasagne Sheets 250g,3,sainsburys:579124,Sainsbury's Linguine Pasta 500g,0.819
+sainsburys,pasta,sainsburys:8196722,Rummo Gluten Free Gnocchi 500g,1,sainsburys:8230173,Sainsbury's Potato Gnocchi 500g,0.588
+sainsburys,pasta,sainsburys:8196722,Rummo Gluten Free Gnocchi 500g,2,sainsburys:7974942,Napolina Potato Gnocchi Pasta 500g,0.556
+sainsburys,pasta,sainsburys:7874674,Sainsbury's Free from Tagliatelle Pasta 250g,1,sainsburys:482387,Sainsbury's Tagliatelle Pasta 500g,1.043
+sainsburys,pasta,sainsburys:7874674,Sainsbury's Free from Tagliatelle Pasta 250g,2,sainsburys:336321,Sainsbury's Farfalle Pasta 500g,0.906
+sainsburys,pasta,sainsburys:7874674,Sainsbury's Free from Tagliatelle Pasta 250g,3,sainsburys:8206888,Sainsbury's Pesto Pasta 200g,0.879
+sainsburys,pasta,sainsburys:8253514,Rummo 400g Gluten Free No 48 Fusilli Pasta,1,sainsburys:4041061,Napolina Fusilli Pasta 500g,0.502
+sainsburys,pasta,sainsburys:8253514,Rummo 400g Gluten Free No 48 Fusilli Pasta,2,sainsburys:8143604,Barilla Fusilli Pasta 500g,0.477
+sainsburys,pasta,sainsburys:8253514,Rummo 400g Gluten Free No 48 Fusilli Pasta,3,sainsburys:2564838,De Cecco Fusilli Pasta 500g,0.468
+sainsburys,pasta,sainsburys:8235839,Freee Gluten Free Pasta Brown Rice Fusilli 400g,1,sainsburys:2564838,De Cecco Fusilli Pasta 500g,0.46
+sainsburys,pasta,sainsburys:8235839,Freee Gluten Free Pasta Brown Rice Fusilli 400g,2,sainsburys:8235069,Barilla Pasta Tortiglioni 500g,0.438
+sainsburys,pasta,sainsburys:8235839,Freee Gluten Free Pasta Brown Rice Fusilli 400g,3,sainsburys:8143604,Barilla Fusilli Pasta 500g,0.436
+sainsburys,pasta,sainsburys:7976784,"Sainsbury's Free From Linguine, Taste the Difference 400g",1,sainsburys:8192555,"Sainsbury's Gigli, Taste the Difference 500g",1.02
+sainsburys,pasta,sainsburys:7976784,"Sainsbury's Free From Linguine, Taste the Difference 400g",2,sainsburys:7967273,"Sainsbury's Orzo Pasta, Taste the Difference 500g",0.956
+sainsburys,pasta,sainsburys:7976784,"Sainsbury's Free From Linguine, Taste the Difference 400g",3,sainsburys:7779640,"Sainsbury's Conchiglioni Pasta, Taste the Difference 500g",0.952
+sainsburys,pasta,sainsburys:8254240,Vitto 400g Freefrom Oat Mezzi Rigatoni Pasta,1,sainsburys:8275363,Northern Pasta Co. 360g British Spelt Rigatoni Pasta,0.501
+sainsburys,pasta,sainsburys:8254240,Vitto 400g Freefrom Oat Mezzi Rigatoni Pasta,2,sainsburys:8143599,Barilla 500g Penne Rigate Pasta,0.493
+sainsburys,pasta,sainsburys:8254240,Vitto 400g Freefrom Oat Mezzi Rigatoni Pasta,3,sainsburys:8275365,Northern Pasta Co. 360g British Spelt Radiatori Pasta,0.434
+waitrose,beer,waitrose:438237,Peroni Nastro Azzurro Gluten Free Beer Lager Bottles,1,waitrose:407691,Peroni Nastro Azzurro Beer Lager,1.115
+waitrose,beer,waitrose:438237,Peroni Nastro Azzurro Gluten Free Beer Lager Bottles,2,waitrose:777346,Peroni Nastro Azzurro Beer Lager Cans,1.094
+waitrose,beer,waitrose:438237,Peroni Nastro Azzurro Gluten Free Beer Lager Bottles,3,waitrose:078813,Peroni Nastro Azzurro Lager Single Bottle,1.013
+waitrose,beer,waitrose:918115,Daura Damm Gluten Free,1,waitrose:904008,Estrella Damm Cans,0.483
+waitrose,beer,waitrose:918115,Daura Damm Gluten Free,2,waitrose:927878,Damm Lemon Cans,0.444
+waitrose,beer,waitrose:918115,Daura Damm Gluten Free,3,waitrose:415796,Estrella Damm,0.427
+waitrose,beer,waitrose:872321,Brewdog Gluten Free Punk IPA,1,waitrose:576180,Brewdog Punk IPA,1.241
+waitrose,beer,waitrose:872321,Brewdog Gluten Free Punk IPA,2,waitrose:363637,Brewdog Punk IPA,1.121
+waitrose,beer,waitrose:872321,Brewdog Gluten Free Punk IPA,3,waitrose:478466,Brewdog Punk IPA,1.108
+waitrose,biscuits,waitrose:876674,Schär Gluten Free Chocolate Fingers,1,waitrose:690571,Border Dark Chocolate Gingers,0.704
+waitrose,biscuits,waitrose:876674,Schär Gluten Free Chocolate Fingers,2,waitrose:548080,Island Bakery Chocolate Gingers,0.656
+waitrose,biscuits,waitrose:876674,Schär Gluten Free Chocolate Fingers,3,waitrose:677418,Border Dark Chocolate Orange,0.604
+waitrose,biscuits,waitrose:430557,Trimlyn Free From Chocolate Wafers,1,waitrose:391163,Trimlyne Melba Toast,0.764
+waitrose,biscuits,waitrose:430557,Trimlyn Free From Chocolate Wafers,2,waitrose:690571,Border Dark Chocolate Gingers,0.525
+waitrose,biscuits,waitrose:430557,Trimlyn Free From Chocolate Wafers,3,waitrose:548080,Island Bakery Chocolate Gingers,0.523
+waitrose,biscuits,waitrose:949834,Rhythm108 Swiss Vegan Almond Biscotti,1,waitrose:201602,Elizabeth Shaw Milk Chocolate Coconut Biscuits,0.402
+waitrose,biscuits,waitrose:949834,Rhythm108 Swiss Vegan Almond Biscotti,2,waitrose:002291,McVitie's Jaffa Cakes Original Biscuits,0.395
+waitrose,biscuits,waitrose:949834,Rhythm108 Swiss Vegan Almond Biscotti,3,waitrose:269516,No.1 Belgian Biscuit Selection,0.374
+waitrose,biscuits,waitrose:849800,Prewett's Gluten Free Cookies Chocolate + Ginger,1,waitrose:690571,Border Dark Chocolate Gingers,0.627
+waitrose,biscuits,waitrose:849800,Prewett's Gluten Free Cookies Chocolate + Ginger,2,waitrose:664211,Maryland Cookies Chocolate Chip,0.559
+waitrose,biscuits,waitrose:849800,Prewett's Gluten Free Cookies Chocolate + Ginger,3,waitrose:677418,Border Dark Chocolate Orange,0.545
+waitrose,biscuits,waitrose:427754,Waitrose Free From Gluten Butter Shortbread,1,waitrose:403182,Waitrose Mini Shortbread,1.179
+waitrose,biscuits,waitrose:427754,Waitrose Free From Gluten Butter Shortbread,2,waitrose:694840,Waitrose All Butter Shortbread Tin,1.172
+waitrose,biscuits,waitrose:427754,Waitrose Free From Gluten Butter Shortbread,3,waitrose:973282,Waitrose All Butter Scottish Shortbread,1.117
+waitrose,biscuits,waitrose:392749,Waitrose Free From 8 Belgian Chocolate Viennese Fingers,1,waitrose:914197,No.1 Belgian Chocolate Viennese Biscuits,1.173
+waitrose,biscuits,waitrose:392749,Waitrose Free From 8 Belgian Chocolate Viennese Fingers,2,waitrose:977773,Waitrose Belgian Double Chocolate Cookies,1.102
+waitrose,biscuits,waitrose:392749,Waitrose Free From 8 Belgian Chocolate Viennese Fingers,3,waitrose:602922,Waitrose 8 Dark Chocolate Ginger Biscuits,1.092
+waitrose,biscuits,waitrose:093151,Schär Gluten Free Digestive,1,waitrose:201741,McVitie's Jaffa Digestive,0.491
+waitrose,biscuits,waitrose:093151,Schär Gluten Free Digestive,2,waitrose:002145,Hovis Digestive Biscuits,0.457
+waitrose,biscuits,waitrose:093151,Schär Gluten Free Digestive,3,waitrose:510982,Doves Farm Wholemeal Digestives,0.45
+waitrose,biscuits,waitrose:851574,No.1 Free From Gluten Triple Choc Cookies,1,waitrose:950181,Waitrose Belgian Triple Chocolate All Butter Cookies,1.015
+waitrose,biscuits,waitrose:851574,No.1 Free From Gluten Triple Choc Cookies,2,waitrose:840671,No.1 9 Italian Almond Ricciarelli Cookies,1.007
+waitrose,biscuits,waitrose:851574,No.1 Free From Gluten Triple Choc Cookies,3,waitrose:977773,Waitrose Belgian Double Chocolate Cookies,0.991
+waitrose,biscuits,waitrose:504053,Schär Gluten Free Rich Tea Biscuits,1,waitrose:002105,Waitrose Rich Tea Finger Biscuits,0.555
+waitrose,biscuits,waitrose:504053,Schär Gluten Free Rich Tea Biscuits,2,waitrose:816667,Island Bakery Shortbread Biscuits,0.517
+waitrose,biscuits,waitrose:504053,Schär Gluten Free Rich Tea Biscuits,3,waitrose:964438,Tim Tam Mint Biscuits,0.517
+waitrose,biscuits,waitrose:896513,Nairn's Gluten Free Chocolate Chip Biscuit Breaks,1,waitrose:845274,Nairn's Chocolate Orange Oat Biscuits 4x5,0.935
+waitrose,biscuits,waitrose:896513,Nairn's Gluten Free Chocolate Chip Biscuit Breaks,2,waitrose:731341,Walker's Chocolate Chip Shortbread,0.7
+waitrose,biscuits,waitrose:896513,Nairn's Gluten Free Chocolate Chip Biscuit Breaks,3,waitrose:602922,Waitrose 8 Dark Chocolate Ginger Biscuits,0.653
+waitrose,biscuits,waitrose:938239,Tim Tam Original Gluten Free,1,waitrose:964438,Tim Tam Mint Biscuits,0.846
+waitrose,biscuits,waitrose:938239,Tim Tam Original Gluten Free,2,waitrose:059799,Loacker Tortina Original,0.539
+waitrose,biscuits,waitrose:938239,Tim Tam Original Gluten Free,3,waitrose:002291,McVitie's Jaffa Cakes Original Biscuits,0.491
+waitrose,biscuits,waitrose:646580,Prewett's Gluten Free Milk Chocolate Digestives,1,waitrose:541664,McVitie's Milk Chocolate Digestive Biscuits,0.642
+waitrose,biscuits,waitrose:646580,Prewett's Gluten Free Milk Chocolate Digestives,2,waitrose:466953,Essential Milk Chocolate Digestive Biscuits,0.628
+waitrose,biscuits,waitrose:646580,Prewett's Gluten Free Milk Chocolate Digestives,3,waitrose:002558,Tunnock's Milk Chocolate Tea Cakes,0.577
+waitrose,biscuits,waitrose:080852,Schär Gluten Free Custard Creams,1,waitrose:807028,Essential Custard Creams,0.662
+waitrose,biscuits,waitrose:080852,Schär Gluten Free Custard Creams,2,waitrose:445040,Fox's Biscuits Golden Crunch Creams,0.381
+waitrose,biscuits,waitrose:080852,Schär Gluten Free Custard Creams,3,waitrose:900240,Walker's Chocolate & Caramel Wee Chunkies,0.381
+waitrose,biscuits,waitrose:978022,Waitrose Free From 8 Sicilian Lemon & White Chocolate All Butter Cookies,1,waitrose:932681,Waitrose Belgian White Chocolate All Butter Cookies,1.285
+waitrose,biscuits,waitrose:978022,Waitrose Free From 8 Sicilian Lemon & White Chocolate All Butter Cookies,2,waitrose:950181,Waitrose Belgian Triple Chocolate All Butter Cookies,1.226
+waitrose,biscuits,waitrose:978022,Waitrose Free From 8 Sicilian Lemon & White Chocolate All Butter Cookies,3,waitrose:604164,Waitrose Belgian Double Chocolate All Butter Cookies,1.226
+waitrose,biscuits,waitrose:839826,Waitrose Free From Gluten Stem Ginger Cookies,1,waitrose:620930,Waitrose 8 Stem Ginger All Butter Cookies,1.194
+waitrose,biscuits,waitrose:839826,Waitrose Free From Gluten Stem Ginger Cookies,2,waitrose:602922,Waitrose 8 Dark Chocolate Ginger Biscuits,1.108
+waitrose,biscuits,waitrose:839826,Waitrose Free From Gluten Stem Ginger Cookies,3,waitrose:939272,Waitrose Triple Nut All Butter Cookies,1.09
+waitrose,biscuits,waitrose:477015,Waitrose Free From Gluten Choc Chunk Cookies,1,waitrose:977773,Waitrose Belgian Double Chocolate Cookies,1.099
+waitrose,biscuits,waitrose:477015,Waitrose Free From Gluten Choc Chunk Cookies,2,waitrose:620930,Waitrose 8 Stem Ginger All Butter Cookies,1.073
+waitrose,biscuits,waitrose:477015,Waitrose Free From Gluten Choc Chunk Cookies,3,waitrose:932681,Waitrose Belgian White Chocolate All Butter Cookies,1.071
+waitrose,biscuits,waitrose:512942,Prewett's Gluten Free Chocoful Biscuits,1,waitrose:954764,LU Le Petit Chocolat Biscuits,0.69
+waitrose,biscuits,waitrose:512942,Prewett's Gluten Free Chocoful Biscuits,2,waitrose:201602,Elizabeth Shaw Milk Chocolate Coconut Biscuits,0.503
+waitrose,biscuits,waitrose:512942,Prewett's Gluten Free Chocoful Biscuits,3,waitrose:002291,McVitie's Jaffa Cakes Original Biscuits,0.5
+waitrose,biscuits,waitrose:979448,Waitrose Free From GF Caramel Crispies,1,waitrose:686060,Waitrose Caramel Crumb Waffles,1.111
+waitrose,biscuits,waitrose:979448,Waitrose Free From GF Caramel Crispies,2,waitrose:904258,Waitrose Garibaldi Biscuits,1.058
+waitrose,biscuits,waitrose:979448,Waitrose Free From GF Caramel Crispies,3,waitrose:828668,Waitrose 8 Milk Chocolate Shortcake Biscuits,1.003
+waitrose,biscuits,waitrose:829287,Nairn's Gluten Free Oat & Ginger Biscuit Breaks,1,waitrose:845274,Nairn's Chocolate Orange Oat Biscuits 4x5,0.824
+waitrose,biscuits,waitrose:829287,Nairn's Gluten Free Oat & Ginger Biscuit Breaks,2,waitrose:602922,Waitrose 8 Dark Chocolate Ginger Biscuits,0.644
+waitrose,biscuits,waitrose:829287,Nairn's Gluten Free Oat & Ginger Biscuit Breaks,3,waitrose:796145,Twix Finger Biscuits,0.539
+waitrose,biscuits,waitrose:212361,Waitrose Free From Strawberries & Cream Flavour Shortbread,1,waitrose:403182,Waitrose Mini Shortbread,1.034
+waitrose,biscuits,waitrose:212361,Waitrose Free From Strawberries & Cream Flavour Shortbread,2,waitrose:703603,Waitrose Christmas Cinnamon Knots,0.982
+waitrose,biscuits,waitrose:212361,Waitrose Free From Strawberries & Cream Flavour Shortbread,3,waitrose:632480,Duchy Organic Stem Ginger Shortbread,0.965
+waitrose,biscuits,waitrose:973896,Schar Gluten Free Vanilla Wafers,1,waitrose:010213,Bahlsen Ohne Gleichen Dark Praline Wafer,0.452
+waitrose,biscuits,waitrose:973896,Schar Gluten Free Vanilla Wafers,2,waitrose:010212,Bahlsen Ohne Gleichen Milk Praline Wafer,0.419
+waitrose,biscuits,waitrose:973896,Schar Gluten Free Vanilla Wafers,3,waitrose:905367,OREO Double Creme Vanilla Sandwich Cookies,0.397
+waitrose,biscuits,waitrose:932588,Nairn's Mini Choc Chip Bakes,1,waitrose:845274,Nairn's Chocolate Orange Oat Biscuits 4x5,0.609
+waitrose,biscuits,waitrose:932588,Nairn's Mini Choc Chip Bakes,2,waitrose:664084,Maryland Cookies Minis Chocolate Chips,0.452
+waitrose,biscuits,waitrose:932588,Nairn's Mini Choc Chip Bakes,3,waitrose:002558,Tunnock's Milk Chocolate Tea Cakes,0.443
+waitrose,bread,waitrose:491594,Schär Gluten Free Vitality Loaf,1,waitrose:900289,"Ancient Grain, Honey & Walnut loaf",0.436
+waitrose,bread,waitrose:491594,Schär Gluten Free Vitality Loaf,2,waitrose:925475,White Farmhouse Loaf,0.414
+waitrose,bread,waitrose:491594,Schär Gluten Free Vitality Loaf,3,waitrose:975442,Wholemeal Heyford® Loaf,0.384
+waitrose,bread,waitrose:940366,Promise Gluten Free Soft White Loaf,1,waitrose:911517,Waitrose Soft White Farmhouse Loaf,0.598
+waitrose,bread,waitrose:940366,Promise Gluten Free Soft White Loaf,2,waitrose:539150,Jacksons Soft White Bloomer,0.582
+waitrose,bread,waitrose:940366,Promise Gluten Free Soft White Loaf,3,waitrose:563526,Jacksons Soft White Bloomer,0.535
+waitrose,bread,waitrose:716878,Schär Gluten Free Wholesome Seeded Loaf,1,waitrose:975442,Wholemeal Heyford® Loaf,0.527
+waitrose,bread,waitrose:716878,Schär Gluten Free Wholesome Seeded Loaf,2,waitrose:870433,Duchy Organic Brown Seeded Bloomer,0.476
+waitrose,bread,waitrose:716878,Schär Gluten Free Wholesome Seeded Loaf,3,waitrose:755786,Hovis Wholemeal Medium Sliced Bread,0.419
+waitrose,bread,waitrose:632546,Waitrose Free From Sliced Seeded Cob,1,waitrose:991381,Waitrose Super Seeded Farmhouse Loaf,1.113
+waitrose,bread,waitrose:632546,Waitrose Free From Sliced Seeded Cob,2,waitrose:409792,Waitrose Multi Seed Malted Bread Mix,1.075
+waitrose,bread,waitrose:632546,Waitrose Free From Sliced Seeded Cob,3,waitrose:980192,Waitrose Soft White Farmhouse Sliced Bread,1.059
+waitrose,bread,waitrose:272899,Promise Gluten Free Multi Grain Loaf,1,waitrose:843884,Jacksons Multigrain Brown Bloomer,0.509
+waitrose,bread,waitrose:272899,Promise Gluten Free Multi Grain Loaf,2,waitrose:837159,Jacksons Multigrain Brown Bloomer,0.462
+waitrose,bread,waitrose:272899,Promise Gluten Free Multi Grain Loaf,3,waitrose:041103,Waitrose Multigrain Farmhouse Sliced Bread,0.449
+waitrose,bread,waitrose:992614,Promise Gluten Free Wholesome Brown Loaf,1,waitrose:412406,Waitrose Wholemeal Bread Mix,0.544
+waitrose,bread,waitrose:992614,Promise Gluten Free Wholesome Brown Loaf,2,waitrose:975442,Wholemeal Heyford® Loaf,0.495
+waitrose,bread,waitrose:992614,Promise Gluten Free Wholesome Brown Loaf,3,waitrose:895796,Waitrose Wholemeal Farmhouse,0.484
+waitrose,bread,waitrose:962027,Warburtons Gluten Free Seeded Loaf,1,waitrose:902919,Warburtons White Farmhouse,0.735
+waitrose,bread,waitrose:962027,Warburtons Gluten Free Seeded Loaf,2,waitrose:991381,Waitrose Super Seeded Farmhouse Loaf,0.517
+waitrose,bread,waitrose:962027,Warburtons Gluten Free Seeded Loaf,3,waitrose:925475,White Farmhouse Loaf,0.45
+waitrose,bread,waitrose:456573,Waitrose Free From Sliced Mixed Seed Loaf,1,waitrose:991381,Waitrose Super Seeded Farmhouse Loaf,1.109
+waitrose,bread,waitrose:456573,Waitrose Free From Sliced Mixed Seed Loaf,2,waitrose:868925,Waitrose Pizza Mix with Semolina,1.045
+waitrose,bread,waitrose:456573,Waitrose Free From Sliced Mixed Seed Loaf,3,waitrose:980192,Waitrose Soft White Farmhouse Sliced Bread,1.033
+waitrose,bread,waitrose:787860,Waitrose Free From Sliced Farmhouse Loaf,1,waitrose:991381,Waitrose Super Seeded Farmhouse Loaf,1.324
+waitrose,bread,waitrose:787860,Waitrose Free From Sliced Farmhouse Loaf,2,waitrose:925475,White Farmhouse Loaf,1.231
+waitrose,bread,waitrose:787860,Waitrose Free From Sliced Farmhouse Loaf,3,waitrose:911517,Waitrose Soft White Farmhouse Loaf,1.218
+waitrose,bread,waitrose:879177,Waitrose Free From Sliced Tiger Cob,1,waitrose:980192,Waitrose Soft White Farmhouse Sliced Bread,1.038
+waitrose,bread,waitrose:879177,Waitrose Free From Sliced Tiger Cob,2,waitrose:991381,Waitrose Super Seeded Farmhouse Loaf,1.027
+waitrose,bread,waitrose:879177,Waitrose Free From Sliced Tiger Cob,3,waitrose:817957,Waitrose White Bread Mix,0.999
+waitrose,bread,waitrose:587483,Waitrose Free From Gluten Sourdough,1,waitrose:973509,Brown San Francisco Sourdough,1.023
+waitrose,bread,waitrose:587483,Waitrose Free From Gluten Sourdough,2,waitrose:817957,Waitrose White Bread Mix,0.999
+waitrose,bread,waitrose:587483,Waitrose Free From Gluten Sourdough,3,waitrose:991381,Waitrose Super Seeded Farmhouse Loaf,0.995
+waitrose,bread,waitrose:886497,Schär Gluten Free Wholesome White Loaf,1,waitrose:975442,Wholemeal Heyford® Loaf,0.538
+waitrose,bread,waitrose:886497,Schär Gluten Free Wholesome White Loaf,2,waitrose:755786,Hovis Wholemeal Medium Sliced Bread,0.394
+waitrose,bread,waitrose:886497,Schär Gluten Free Wholesome White Loaf,3,waitrose:539150,Jacksons Soft White Bloomer,0.386
+waitrose,flour,waitrose:578805,Freee Gluten Free Self Raising Flour,1,waitrose:818709,Homepride Self Raising Flour,0.711
+waitrose,flour,waitrose:578805,Freee Gluten Free Self Raising Flour,2,waitrose:804936,McDougalls Pre-Sifted Self Raising Flour,0.648
+waitrose,flour,waitrose:578805,Freee Gluten Free Self Raising Flour,3,waitrose:041476,Leckford Estate Self-Raising White Flour,0.6
+waitrose,flour,waitrose:064481,Freee Gluten Free Plain White Flour,1,waitrose:006215,Essential Plain White Flour,0.703
+waitrose,flour,waitrose:064481,Freee Gluten Free Plain White Flour,2,waitrose:005369,Leckford Estate Plain White Flour,0.692
+waitrose,flour,waitrose:064481,Freee Gluten Free Plain White Flour,3,waitrose:006211,Essential Plain White Flour,0.669
+waitrose,pasta,waitrose:897543,Waitrose Free From Gluten Fusilli,1,waitrose:846620,Waitrose Fusilli,1.28
+waitrose,pasta,waitrose:897543,Waitrose Free From Gluten Fusilli,2,waitrose:537587,Waitrose Wholewheat Fusilli,1.231
+waitrose,pasta,waitrose:897543,Waitrose Free From Gluten Fusilli,3,waitrose:537053,Waitrose Pennoni Rigati,1.083
+waitrose,pasta,waitrose:605650,Waitrose Free From Gluten Spaghetti,1,waitrose:841083,Waitrose Spaghetti,1.3
+waitrose,pasta,waitrose:605650,Waitrose Free From Gluten Spaghetti,2,waitrose:648428,Waitrose Wholewheat Spaghetti,1.25
+waitrose,pasta,waitrose:605650,Waitrose Free From Gluten Spaghetti,3,waitrose:537053,Waitrose Pennoni Rigati,1.1
+waitrose,pasta,waitrose:815704,Waitrose Free From Gluten Brown Rice Penne,1,waitrose:997418,Waitrose Free From Elbow Macaroni,1.076
+waitrose,pasta,waitrose:815704,Waitrose Free From Gluten Brown Rice Penne,2,waitrose:526234,Waitrose Wholewheat Penne,1.076
+waitrose,pasta,waitrose:815704,Waitrose Free From Gluten Brown Rice Penne,3,waitrose:814116,Waitrose Linguine,1.049
+waitrose,pasta,waitrose:712545,Waitrose Free From Gluten Lasagne Sheets,1,waitrose:658373,Waitrose Egg Lasagne Sheets,1.281
+waitrose,pasta,waitrose:712545,Waitrose Free From Gluten Lasagne Sheets,2,waitrose:017255,Essential Lasagne Sheets,1.076
+waitrose,pasta,waitrose:712545,Waitrose Free From Gluten Lasagne Sheets,3,waitrose:842556,Waitrose Paglia e Fieno Nests,1.023
+waitrose,pasta,waitrose:581154,Maidea Gluten Free Paccheri Pasta,1,waitrose:731372,Crosta & Mollica Spaghetti Pasta,0.445
+waitrose,pasta,waitrose:581154,Maidea Gluten Free Paccheri Pasta,2,waitrose:225811,Waitrose High Protein Penne Pasta,0.425
+waitrose,pasta,waitrose:581154,Maidea Gluten Free Paccheri Pasta,3,waitrose:957276,Northern Pasta Co Rigatoni Pasta,0.412
+waitrose,pasta,waitrose:944320,La Gnoccheria Gluten Free Gnocchi,1,waitrose:017535,De Cecco Gnocchi di Patate,0.349
+sainsburys,bread,sainsburys:8214275,"Sainsbury's Free From Seeded Sourdough Cob, Taste the Difference 400g",1,sainsburys:7972372,"Sainsbury's Seeded Sourdough Loaf Bread, Taste the Difference 400g",1.113
+sainsburys,bread,sainsburys:8214275,"Sainsbury's Free From Seeded Sourdough Cob, Taste the Difference 400g",2,sainsburys:8190420,"Sainsbury's 400g Seeded Sourdough Bloomer Bread, Taste the Difference",1.031
+sainsburys,bread,sainsburys:8214275,"Sainsbury's Free From Seeded Sourdough Cob, Taste the Difference 400g",3,sainsburys:8205040,"Sainsbury's White Tinned Sourdough Bread, Taste the Difference 500g",0.988
+sainsburys,pasta,sainsburys:7782809,Sainsbury's Free From Free from Penne Pasta 500g,1,sainsburys:321587,Sainsbury's Penne Rigate Pasta 500g,1.036
+sainsburys,pasta,sainsburys:7782809,Sainsbury's Free From Free from Penne Pasta 500g,2,sainsburys:579124,Sainsbury's Linguine Pasta 500g,1.025
+sainsburys,pasta,sainsburys:7782809,Sainsbury's Free From Free from Penne Pasta 500g,3,sainsburys:6372340,Sainsbury's Wholewheat Penne Pasta 500g,1.017
+waitrose,bread,waitrose:922154,Genius Gluten Free Ancient Grains & Seeds Bloomer,1,waitrose:998591,No 1. Ancient Grains Sourdough,0.609
+waitrose,bread,waitrose:922154,Genius Gluten Free Ancient Grains & Seeds Bloomer,2,waitrose:843884,Jacksons Multigrain Brown Bloomer,0.5
+waitrose,bread,waitrose:922154,Genius Gluten Free Ancient Grains & Seeds Bloomer,3,waitrose:900289,"Ancient Grain, Honey & Walnut loaf",0.496
+sainsburys,pasta,sainsburys:7782881,Sainsbury's Free From Free from Fusilli Pasta 500g,1,sainsburys:321518,Sainsbury's Fusilli Pasta 500g,1.137
+sainsburys,pasta,sainsburys:7782881,Sainsbury's Free From Free from Fusilli Pasta 500g,2,sainsburys:7778801,Sainsbury's Spelt Fusilli Pasta 500g,1.086
+sainsburys,pasta,sainsburys:7782881,Sainsbury's Free From Free from Fusilli Pasta 500g,3,sainsburys:7650343,Sainsbury's Quick Cook Fusilli Pasta 500g,1.053
+sainsburys,biscuits,sainsburys:8196552,Sainsbury's Free From 120g Half Coated Viennese Fingers,1,sainsburys:6544324,Sainsbury's Milk Chocolate Cookies x5,0.724
+sainsburys,biscuits,sainsburys:8196552,Sainsbury's Free From 120g Half Coated Viennese Fingers,2,sainsburys:8233696,Sainsbury's Jaffa Cakes Orange 150g,0.721
+sainsburys,biscuits,sainsburys:8196552,Sainsbury's Free From 120g Half Coated Viennese Fingers,3,sainsburys:6544333,Sainsbury's White Chocolate Cookies x5,0.718
+sainsburys,pasta,sainsburys:7867453,Sainsbury's Free From Free from Macaroni Pasta 500g,1,sainsburys:84260,Sainsbury's Macaroni Pasta 500g,1.139
+sainsburys,pasta,sainsburys:7867453,Sainsbury's Free From Free from Macaroni Pasta 500g,2,sainsburys:7650022,Sainsbury's Stars Pasta 500g,0.994
+sainsburys,pasta,sainsburys:7867453,Sainsbury's Free From Free from Macaroni Pasta 500g,3,sainsburys:491112,Sainsbury's Spirali Pasta 500g,0.969
+sainsburys,biscuits,sainsburys:7213881,Schar Gluten Free Custard Creams 125g,1,sainsburys:8205126,Sainsbury's Custard Creams 200g,0.649
+sainsburys,biscuits,sainsburys:7213881,Schar Gluten Free Custard Creams 125g,2,sainsburys:8268279,Mr Kipling 4 x Custard Cream Whirls Cakes,0.559
+sainsburys,biscuits,sainsburys:7213881,Schar Gluten Free Custard Creams 125g,3,sainsburys:8182547,Pick Up Salted Caramel 5x28g,0.415
+asda,biscuits,asda:7446899,Free From 8 Raspberry & Belgian White Chocolate Cookies 150g,1,asda:7749146,Chunky White Chocolate Cookies 180g,0.833
+asda,biscuits,asda:7446899,Free From 8 Raspberry & Belgian White Chocolate Cookies 150g,2,asda:9398328,All-Butter Belgian Chocolate Chip Shortbread 150g,0.814
+asda,biscuits,asda:7446899,Free From 8 Raspberry & Belgian White Chocolate Cookies 150g,3,asda:7749144,Chunky Milk Chocolate Cookies 180g,0.748
+asda,biscuits,asda:4617436,Chocolate Chip Oat Biscuit Breaks 160g,1,asda:9373207,Milk Chocolate Coated Custard Creams 162g,0.681
+asda,biscuits,asda:4617436,Chocolate Chip Oat Biscuit Breaks 160g,2,asda:9373573,Chocolate & Milk Butter Biscuits 150g,0.681
+asda,biscuits,asda:4617436,Chocolate Chip Oat Biscuit Breaks 160g,3,asda:9374529,Milk Chocolate Coated Bourbons 162g,0.628
+asda,biscuits,asda:6805359,Free From by  8 Cookies & Cream Biscuits 142g,1,asda:5891543,Cookies & Cream Biscuits 154g,1.033
+asda,biscuits,asda:6805359,Free From by  8 Cookies & Cream Biscuits 142g,2,asda:9373573,Chocolate & Milk Butter Biscuits 150g,0.703
+asda,biscuits,asda:6805359,Free From by  8 Cookies & Cream Biscuits 142g,3,asda:9302535,Milk Chocolate Elf Biscuits 250g,0.664
+asda,biscuits,asda:9145100,Tim Tam Gluten Free Original Biscuits 150g 7 per pack,1,asda:1385192,Original Biscuits 6 pack,0.687
+asda,biscuits,asda:9145100,Tim Tam Gluten Free Original Biscuits 150g 7 per pack,2,asda:1385413,Jammie Biscuits 6 pack,0.554
+asda,biscuits,asda:9145100,Tim Tam Gluten Free Original Biscuits 150g 7 per pack,3,asda:9373573,Chocolate & Milk Butter Biscuits 150g,0.475
+asda,biscuits,asda:4242133,Fruit Oat Biscuit Breaks 160g,1,asda:9373642,Duo Biscuits 160g,0.696
+asda,biscuits,asda:4242133,Fruit Oat Biscuit Breaks 160g,2,asda:3103176,Fruit Shortcake Biscuits 200g,0.65
+asda,biscuits,asda:4242133,Fruit Oat Biscuit Breaks 160g,3,asda:9390797,Hazelnut Chocolate Trees 160g,0.552
+asda,biscuits,asda:5132899,Delightfully Intense Stem Ginger Oat Biscuit Breaks 160g,1,asda:7749154,All-Butter 8 Stem Ginger Cookies 200g,0.476
+asda,biscuits,asda:5132899,Delightfully Intense Stem Ginger Oat Biscuit Breaks 160g,2,asda:9373642,Duo Biscuits 160g,0.466
+asda,biscuits,asda:5132899,Delightfully Intense Stem Ginger Oat Biscuit Breaks 160g,3,asda:7413324,Dairy Milk Fingers Milk Chocolate Biscuits Tray 189 g,0.465
+asda,biscuits,asda:9350866,Mini Choc Chip Bakes 45g,1,asda:6738344,Zero Choc Chip Cookies 150g,0.527
+asda,biscuits,asda:9350866,Mini Choc Chip Bakes 45g,2,asda:9375673,Milk Choc Teacakes 138g,0.504
+asda,biscuits,asda:9350866,Mini Choc Chip Bakes 45g,3,asda:9374409,Chocolate Chip Cookies 250g,0.463
+asda,bread,asda:9329128,Farmhouse Seeded 500g,1,asda:9361968,Farmhouse 800g,0.668
+asda,bread,asda:9329128,Farmhouse Seeded 500g,2,asda:9235733,Thick Farmhouse 800g,0.559
+asda,bread,asda:9329128,Farmhouse Seeded 500g,3,asda:1544878,Original Farmhouse 400g,0.551
