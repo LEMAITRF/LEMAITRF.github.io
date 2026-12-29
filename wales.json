@@ -1,0 +1,111 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Cardiff holds more than one in six of the jobs in Wales",
+    "subtitle": [
+      "Total employment by local authority, 2024. Circle area shows the number of jobs",
+      "Source: Nomis - Business Register and Employment Survey : open access"
+    ]
+  },
+  "width": 460,
+  "height": 450,
+  "projection": {"type": "transverseMercator", "rotate": [3.5, 0, 0]},
+  "layer": [
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/LEMAITRF/LEMAITRF.github.io/refs/heads/main/ew_outline.geojson",
+        "format": {"type": "json", "property": "features"}
+      },
+      "transform": [{"filter": "datum.properties.country == 'Wales'"}],
+      "mark": {"type": "geoshape", "fill": "#ebe1e3", "stroke": "#ffffff", "strokeWidth": 0.8}
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/LEMAITRF/LEMAITRF.github.io/refs/heads/main/employment_points.csv",
+        "format": {"type": "csv", "parse": {"total_employment": "number", "LAT": "number", "LONG": "number"}}
+      },
+      "transform": [
+        {"filter": "indexof(datum.MSOA21CD, 'W') === 0"},
+        {"calculate": "replace(datum.MSOA21NM, / \\d+$/, '')", "as": "area_name"},
+        {"calculate": "datum.LAT * datum.total_employment", "as": "lat_w"},
+        {"calculate": "datum.LONG * datum.total_employment", "as": "long_w"},
+        {
+          "aggregate": [
+            {"op": "sum", "field": "total_employment", "as": "jobs"},
+            {"op": "sum", "field": "lat_w", "as": "lat_w"},
+            {"op": "sum", "field": "long_w", "as": "long_w"},
+            {"op": "count", "as": "n_msoa"}
+          ],
+          "groupby": ["area_name"]
+        },
+        {"calculate": "datum.lat_w / datum.jobs", "as": "lat"},
+        {"calculate": "datum.long_w / datum.jobs", "as": "long"},
+        {"joinaggregate": [
+          {"op": "sum", "field": "jobs", "as": "wales_jobs"},
+          {"op": "max", "field": "jobs", "as": "max_jobs"}
+        ]},
+        {"calculate": "datum.jobs / datum.wales_jobs", "as": "share"}
+      ],
+      "mark": {"type": "circle", "color": "#7a1f35", "opacity": 0.55, "stroke": "#ffffff", "strokeWidth": 0.6},
+      "encoding": {
+        "longitude": {"field": "long", "type": "quantitative"},
+        "latitude": {"field": "lat", "type": "quantitative"},
+        "size": {
+          "field": "jobs", "type": "quantitative", "title": "Jobs",
+          "scale": {"range": [0, 1600]},
+          "legend": {
+            "orient": "top", "direction": "horizontal",
+            "format": "~s", "values": [25000, 100000, 200000],
+            "symbolFillColor": "#7a1f35", "symbolOpacity": 0.55, "symbolStrokeColor": "#ffffff"
+            }
+        },
+        "order": {"field": "jobs", "sort": "descending"},
+        "tooltip": [
+          {"field": "area_name", "title": "Local authority"},
+          {"field": "jobs", "type": "quantitative", "format": ",", "title": "Jobs"},
+          {"field": "share", "type": "quantitative", "format": ".1%", "title": "Share of jobs in Wales"},
+          {"field": "n_msoa", "type": "quantitative", "title": "Number of MSOAs"}
+        ]
+      }
+    },
+    {
+  "data": {
+    "url": "https://raw.githubusercontent.com/LEMAITRF/LEMAITRF.github.io/refs/heads/main/employment_points.csv",
+    "format": {"type": "csv", "parse": {"total_employment": "number", "LAT": "number", "LONG": "number"}}
+  },
+  "transform": [
+    {"filter": "indexof(datum.MSOA21CD, 'W') === 0"},
+    {"calculate": "replace(datum.MSOA21NM, / \\d+$/, '')", "as": "area_name"},
+    {"calculate": "datum.LAT * datum.total_employment", "as": "lat_w"},
+    {"calculate": "datum.LONG * datum.total_employment", "as": "long_w"},
+    {
+      "aggregate": [
+        {"op": "sum", "field": "total_employment", "as": "jobs"},
+        {"op": "sum", "field": "lat_w", "as": "lat_w"},
+        {"op": "sum", "field": "long_w", "as": "long_w"}
+      ],
+      "groupby": ["area_name"]
+    },
+    {"calculate": "datum.lat_w / datum.jobs", "as": "lat"},
+    {"calculate": "datum.long_w / datum.jobs", "as": "long"},
+    {"joinaggregate": [{"op": "max", "field": "jobs", "as": "max_jobs"}]},
+    {"window": [{"op": "rank", "as": "rank"}], "sort": [{"field": "jobs", "order": "descending"}]},
+    {"filter": "datum.rank <= 6"},
+    {"calculate": "0.56 * sqrt(datum.jobs / datum.max_jobs * 1600)", "as": "r"},
+    {"calculate": "datum.area_name == 'Cardiff' ? 'below' : datum.area_name == 'Newport' ? 'right' : datum.area_name == 'Rhondda Cynon Taf' ? 'left' : 'above'", "as": "pos"}
+  ],
+  "mark": {
+    "type": "text", "fontSize": 11, "fontWeight": 600, "color": "#000000",
+    "align": {"expr": "datum.pos == 'right' ? 'left' : datum.pos == 'left' ? 'right' : 'center'"},
+    "baseline": {"expr": "datum.pos == 'below' ? 'top' : datum.pos == 'above' ? 'bottom' : 'middle'"},
+    "dx": {"expr": "datum.pos == 'right' ? datum.r + 4 : datum.pos == 'left' ? -datum.r - 4 : 0"},
+    "dy": {"expr": "datum.pos == 'below' ? datum.r + 4 : datum.pos == 'above' ? -datum.r - 4 : 0"}
+  },
+  "encoding": {
+    "longitude": {"field": "long", "type": "quantitative"},
+    "latitude": {"field": "lat", "type": "quantitative"},
+    "text": {"field": "area_name"}
+  }
+}],
+  "config": {"view": {"stroke": null}}
+}

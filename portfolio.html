@@ -202,15 +202,22 @@
 
                     <!-- ===== WEEK 7 ===== -->
                     <div class="slide">
-                        <h2 class="week-title">Week 7: [topic]</h2>
+                        <h2 class="week-title">Week 7: Mapping</h2>
 
-                        <!-- Placeholder: move this chart to its real week -->
                         <div class="chart">
                             <div class="chart-description">
-                                <h3>Header 8</h3>
-                                <p>Description 8</p>
+                                <h3>Employment in Wales</h3>
+                                <p>As one of UK's devolved nations, this chart explores the employment distribution in Wales.</p>
                             </div>
-                            <figure class="graph" data-spec="pe_ratio_chart.json"></figure>
+                            <figure class="graph" data-spec="wales.json"></figure>
+                        </div>
+
+                        <div class="chart">
+                            <div class="chart-description">
+                                <h3>Employment in South Yorkshire</h3>
+                                <p>As one of England's devolved regions, this plot goes in depth into the employment distribution of South Yorkshire.</p>
+                            </div>
+                            <figure class="graph" data-spec="SY.json"></figure>
                         </div>
                     </div>
 
@@ -255,7 +262,8 @@
 
             // Single charts stretch to fill their column; combined charts (e.g. a pyramid) keep their own size
             function canFillColumn(spec) {
-                return !(spec.hconcat || spec.vconcat || spec.concat || spec.facet || spec.repeat);
+                return !(spec.hconcat || spec.vconcat || spec.concat || spec.facet || spec.repeat
+                         || spec.projection);   // maps keep their own fixed size
             }
 
             // Fetch a single Eurostat series (JSON-stat) and turn it into rows: {date, value}
@@ -299,7 +307,7 @@
                         }
 
                         const h = figure.dataset.height;
-
+                        
                         if (canFillColumn(spec)) {
                             spec.width = 'container';
 
