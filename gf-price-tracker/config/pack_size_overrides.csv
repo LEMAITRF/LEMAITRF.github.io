@@ -1,0 +1,5 @@
+product_key,pack_size,pack_unit,reason
+asda:9087823,1760,ml,Asda lists 'Estella Damm 440ml' but it is a 4 x 440ml pack (checked on product page)
+sainsburys:8102107,284,g,4 cookies x 71g; cookie weight estimated from the nutrition table (338 kcal per cookie / 476 kcal per 100g; kJ gives the same)
+sainsburys:6544324,210,g,5 cookies x 42g; cookie weight estimated from the nutrition table (energy per cookie / energy per 100g; kcal and kJ agree)
+sainsburys:6544333,210,g,5 cookies x 42g; cookie weight estimated from the nutrition table (energy per cookie / energy per 100g; kcal and kJ agree)
