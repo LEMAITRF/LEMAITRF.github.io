@@ -1,243 +1,283 @@
-city,cuisine,year,gmean,pct_gmean,n,n_restaurants,few_venues
-Bristol,British & traditional,2017,6.37,-18.23,279,38,0
-Bristol,British & traditional,2018,8.45,8.39,274,45,0
-Bristol,British & traditional,2019,7.79,0.0,426,65,0
-Bristol,British & traditional,2020,8.58,10.08,399,58,0
-Bristol,British & traditional,2021,5.67,-27.25,275,52,0
-Bristol,British & traditional,2022,7.7,-1.24,574,81,0
-Bristol,British & traditional,2023,9.63,23.52,780,102,0
-Bristol,British & traditional,2024,9.48,21.67,614,91,0
-Bristol,British & traditional,2025,9.55,22.5,809,132,0
-Bristol,British & traditional,2026,9.17,17.6,717,105,0
-Bristol,Burgers & American,2017,5.69,-9.0,43,8,0
-Bristol,Burgers & American,2018,6.68,6.82,79,8,0
-Bristol,Burgers & American,2019,6.26,0.0,132,17,0
-Bristol,Burgers & American,2020,5.91,-5.58,94,11,0
-Bristol,Burgers & American,2021,5.67,-9.32,86,11,0
-Bristol,Burgers & American,2022,6.24,-0.26,162,21,0
-Bristol,Burgers & American,2023,7.13,14.0,255,27,0
-Bristol,Burgers & American,2024,6.83,9.16,336,40,0
-Bristol,Burgers & American,2025,7.33,17.17,369,40,0
-Bristol,Burgers & American,2026,7.7,23.08,313,41,0
-Bristol,Chinese,2018,5.8,9.45,189,5,0
-Bristol,Chinese,2019,5.3,0.0,287,5,0
-Bristol,Chinese,2020,5.64,6.3,416,9,0
-Bristol,Chinese,2021,5.8,9.35,269,8,0
-Bristol,Chinese,2022,6.14,15.78,253,5,0
-Bristol,Chinese,2023,6.94,30.86,469,10,0
-Bristol,Chinese,2024,6.76,27.55,588,20,0
-Bristol,Chinese,2025,7.23,36.34,911,26,0
-Bristol,Chinese,2026,8.15,53.71,366,16,0
-Bristol,Indian & South Asian,2017,8.8,24.92,214,8,0
-Bristol,Indian & South Asian,2018,6.12,-13.08,191,9,0
-Bristol,Indian & South Asian,2019,7.05,0.0,104,7,0
-Bristol,Indian & South Asian,2020,7.1,0.71,299,10,0
-Bristol,Indian & South Asian,2021,7.59,7.66,245,9,0
-Bristol,Indian & South Asian,2022,8.3,17.79,440,19,0
-Bristol,Indian & South Asian,2023,8.38,18.92,436,19,0
-Bristol,Indian & South Asian,2024,9.49,34.62,757,31,0
-Bristol,Indian & South Asian,2025,9.44,33.94,1204,51,0
-Bristol,Indian & South Asian,2026,9.3,32.0,1156,49,0
-Bristol,Italian & pasta,2017,8.54,-20.53,139,11,0
-Bristol,Italian & pasta,2018,10.21,-4.98,193,19,0
-Bristol,Italian & pasta,2019,10.75,0.0,176,16,0
-Bristol,Italian & pasta,2020,11.21,4.32,73,14,0
-Bristol,Italian & pasta,2021,9.95,-7.42,170,23,0
-Bristol,Italian & pasta,2022,11.97,11.37,160,25,0
-Bristol,Italian & pasta,2023,12.43,15.66,403,39,0
-Bristol,Italian & pasta,2024,12.41,15.46,402,48,0
-Bristol,Italian & pasta,2025,11.96,11.26,639,50,0
-Bristol,Italian & pasta,2026,12.96,20.59,458,44,0
-Bristol,Japanese & Korean,2019,7.32,0.0,28,4,0
-Bristol,Japanese & Korean,2020,11.57,58.14,16,2,1
-Bristol,Japanese & Korean,2021,9.01,23.12,42,2,1
-Bristol,Japanese & Korean,2023,11.36,55.28,87,5,0
-Bristol,Japanese & Korean,2024,10.21,39.56,78,5,0
-Bristol,Japanese & Korean,2025,9.15,25.13,138,9,0
-Bristol,Japanese & Korean,2026,11.91,62.78,77,7,0
-Bristol,Middle Eastern & Turkish,2018,7.13,-10.62,12,2,1
-Bristol,Middle Eastern & Turkish,2019,7.98,0.0,11,2,1
-Bristol,Middle Eastern & Turkish,2020,9.48,18.73,14,3,0
-Bristol,Middle Eastern & Turkish,2022,7.35,-7.93,119,9,0
-Bristol,Middle Eastern & Turkish,2023,10.64,33.34,21,4,0
-Bristol,Middle Eastern & Turkish,2024,9.33,16.93,95,10,0
-Bristol,Middle Eastern & Turkish,2025,8.78,9.95,96,12,0
-Bristol,Middle Eastern & Turkish,2026,10.34,29.57,105,11,0
-Glasgow,British & traditional,2017,6.92,-10.79,252,42,0
-Glasgow,British & traditional,2018,6.87,-11.48,507,59,0
-Glasgow,British & traditional,2019,7.76,0.0,662,62,0
-Glasgow,British & traditional,2020,7.86,1.31,460,49,0
-Glasgow,British & traditional,2021,7.25,-6.58,315,45,0
-Glasgow,British & traditional,2022,7.31,-5.81,705,100,0
-Glasgow,British & traditional,2023,9.09,17.1,878,97,0
-Glasgow,British & traditional,2024,8.89,14.51,888,136,0
-Glasgow,British & traditional,2025,9.21,18.72,1356,163,0
-Glasgow,British & traditional,2026,9.59,23.66,838,130,0
-Glasgow,Burgers & American,2017,6.16,-11.76,143,13,0
-Glasgow,Burgers & American,2018,6.61,-5.42,181,16,0
-Glasgow,Burgers & American,2019,6.99,0.0,251,28,0
-Glasgow,Burgers & American,2020,6.32,-9.54,115,13,0
-Glasgow,Burgers & American,2021,6.65,-4.85,220,26,0
-Glasgow,Burgers & American,2022,8.11,16.11,328,33,0
-Glasgow,Burgers & American,2023,7.81,11.81,420,38,0
-Glasgow,Burgers & American,2024,8.13,16.36,503,52,0
-Glasgow,Burgers & American,2025,8.43,20.67,719,65,0
-Glasgow,Burgers & American,2026,8.35,19.51,637,53,0
-Glasgow,Chinese,2017,4.92,-9.7,92,6,0
-Glasgow,Chinese,2018,5.62,3.09,209,6,0
-Glasgow,Chinese,2019,5.45,0.0,176,6,0
-Glasgow,Chinese,2020,7.73,41.69,132,5,0
-Glasgow,Chinese,2021,7.19,31.85,289,12,0
-Glasgow,Chinese,2022,7.59,39.23,473,16,0
-Glasgow,Chinese,2023,7.37,35.12,973,23,0
-Glasgow,Chinese,2024,8.17,49.84,806,23,0
-Glasgow,Chinese,2025,8.98,64.74,1037,35,0
-Glasgow,Chinese,2026,9.39,72.12,507,24,0
-Glasgow,Indian & South Asian,2017,6.91,-8.06,205,14,0
-Glasgow,Indian & South Asian,2018,7.04,-6.33,317,13,0
-Glasgow,Indian & South Asian,2019,7.52,0.0,537,23,0
-Glasgow,Indian & South Asian,2020,8.41,11.83,442,24,0
-Glasgow,Indian & South Asian,2021,7.33,-2.51,815,31,0
-Glasgow,Indian & South Asian,2022,7.81,3.85,1678,48,0
-Glasgow,Indian & South Asian,2023,9.59,27.56,1732,60,0
-Glasgow,Indian & South Asian,2024,8.67,15.35,2123,69,0
-Glasgow,Indian & South Asian,2025,9.78,30.05,2962,97,0
-Glasgow,Indian & South Asian,2026,9.51,26.45,2125,82,0
-Glasgow,Italian & pasta,2017,8.41,-17.82,198,19,0
-Glasgow,Italian & pasta,2018,7.32,-28.4,147,22,0
-Glasgow,Italian & pasta,2019,10.23,0.0,397,32,0
-Glasgow,Italian & pasta,2020,8.64,-15.51,202,24,0
-Glasgow,Italian & pasta,2021,10.08,-1.47,599,39,0
-Glasgow,Italian & pasta,2022,10.03,-1.98,814,54,0
-Glasgow,Italian & pasta,2023,10.94,6.95,1296,69,0
-Glasgow,Italian & pasta,2024,10.4,1.63,1077,86,0
-Glasgow,Italian & pasta,2025,11.17,9.2,1361,97,0
-Glasgow,Italian & pasta,2026,11.73,14.62,1398,85,0
-Glasgow,Japanese & Korean,2017,5.62,-27.08,14,3,0
-Glasgow,Japanese & Korean,2018,7.16,-7.1,24,4,0
-Glasgow,Japanese & Korean,2019,7.7,0.0,115,10,0
-Glasgow,Japanese & Korean,2020,8.39,8.87,134,5,0
-Glasgow,Japanese & Korean,2021,8.66,12.47,269,12,0
-Glasgow,Japanese & Korean,2022,9.59,24.46,305,13,0
-Glasgow,Japanese & Korean,2023,10.34,34.23,334,18,0
-Glasgow,Japanese & Korean,2024,10.27,33.35,349,23,0
-Glasgow,Japanese & Korean,2025,10.48,36.0,616,27,0
-Glasgow,Japanese & Korean,2026,10.71,39.02,259,21,0
-Glasgow,Mediterranean & Greek,2017,7.83,-8.69,32,4,0
-Glasgow,Mediterranean & Greek,2018,9.53,11.23,22,4,0
-Glasgow,Mediterranean & Greek,2019,8.57,0.0,42,4,0
-Glasgow,Mediterranean & Greek,2021,9.5,10.85,21,3,0
-Glasgow,Mediterranean & Greek,2022,7.08,-17.42,28,3,0
-Glasgow,Mediterranean & Greek,2023,9.87,15.18,63,7,0
-Glasgow,Mediterranean & Greek,2024,9.68,12.94,38,4,0
-Glasgow,Mediterranean & Greek,2025,10.42,21.53,85,13,0
-Glasgow,Mediterranean & Greek,2026,10.3,20.14,117,16,0
-Glasgow,Mexican & Latin American,2019,6.58,0.0,18,3,0
-Glasgow,Mexican & Latin American,2020,3.45,-47.61,15,3,0
-Glasgow,Mexican & Latin American,2022,9.33,41.76,41,4,0
-Glasgow,Mexican & Latin American,2023,9.51,44.45,36,4,0
-Glasgow,Mexican & Latin American,2024,7.11,8.06,91,7,0
-Glasgow,Mexican & Latin American,2025,8.08,22.71,89,12,0
-Glasgow,Mexican & Latin American,2026,11.95,81.56,71,10,0
-Glasgow,Middle Eastern & Turkish,2017,9.76,37.79,20,3,0
-Glasgow,Middle Eastern & Turkish,2018,5.99,-15.46,49,7,0
-Glasgow,Middle Eastern & Turkish,2019,7.08,0.0,20,2,1
-Glasgow,Middle Eastern & Turkish,2020,7.81,10.23,52,5,0
-Glasgow,Middle Eastern & Turkish,2021,10.52,48.59,106,6,0
-Glasgow,Middle Eastern & Turkish,2022,9.87,39.34,62,7,0
-Glasgow,Middle Eastern & Turkish,2023,11.62,64.03,192,11,0
-Glasgow,Middle Eastern & Turkish,2024,11.42,61.23,188,11,0
-Glasgow,Middle Eastern & Turkish,2025,11.77,66.16,300,17,0
-Glasgow,Middle Eastern & Turkish,2026,10.75,51.75,255,15,0
-Hull,British & traditional,2017,7.16,32.76,215,16,0
-Hull,British & traditional,2018,5.82,7.84,132,15,0
-Hull,British & traditional,2019,5.39,0.0,119,20,0
-Hull,British & traditional,2020,5.85,8.48,109,14,0
-Hull,British & traditional,2021,5.17,-4.16,85,12,0
-Hull,British & traditional,2022,5.75,6.65,173,22,0
-Hull,British & traditional,2023,6.8,26.01,248,32,0
-Hull,British & traditional,2024,7.71,42.89,339,43,0
-Hull,British & traditional,2025,6.23,15.57,319,39,0
-Hull,British & traditional,2026,7.48,38.66,380,47,0
-Hull,Burgers & American,2017,4.92,-18.07,49,2,1
-Hull,Burgers & American,2018,5.73,-4.58,59,4,0
-Hull,Burgers & American,2019,6.0,0.0,43,7,0
-Hull,Burgers & American,2020,4.69,-21.89,60,6,0
-Hull,Burgers & American,2021,5.33,-11.14,30,4,0
-Hull,Burgers & American,2022,6.88,14.6,95,6,0
-Hull,Burgers & American,2023,7.73,28.8,110,10,0
-Hull,Burgers & American,2024,6.36,5.87,128,19,0
-Hull,Burgers & American,2025,6.21,3.42,103,13,0
-Hull,Burgers & American,2026,6.91,15.12,158,19,0
-Hull,Indian & South Asian,2018,5.99,6.74,106,2,1
-Hull,Indian & South Asian,2019,5.61,0.0,40,2,1
-Hull,Indian & South Asian,2021,7.52,34.12,75,2,1
-Hull,Indian & South Asian,2022,9.98,77.97,38,3,0
-Hull,Indian & South Asian,2023,8.26,47.29,553,8,0
-Hull,Indian & South Asian,2024,8.48,51.2,236,4,0
-Hull,Indian & South Asian,2025,8.96,59.77,168,5,0
-Hull,Indian & South Asian,2026,8.28,47.69,402,8,0
-York,British & traditional,2017,8.29,-15.92,142,19,0
-York,British & traditional,2018,7.98,-19.15,142,26,0
-York,British & traditional,2019,9.87,0.0,174,30,0
-York,British & traditional,2020,9.03,-8.43,190,23,0
-York,British & traditional,2021,8.34,-15.45,265,33,0
-York,British & traditional,2022,9.09,-7.87,286,44,0
-York,British & traditional,2023,9.73,-1.33,415,55,0
-York,British & traditional,2024,11.19,13.44,415,56,0
-York,British & traditional,2025,11.57,17.33,428,61,0
-York,British & traditional,2026,12.85,30.26,404,56,0
-York,Burgers & American,2018,6.99,53.62,45,3,0
-York,Burgers & American,2019,4.55,0.0,55,6,0
-York,Burgers & American,2020,6.98,53.45,35,5,0
-York,Burgers & American,2021,7.9,73.64,26,5,0
-York,Burgers & American,2022,4.83,6.28,31,3,0
-York,Burgers & American,2023,6.28,38.04,100,8,0
-York,Burgers & American,2024,7.41,62.78,84,10,0
-York,Burgers & American,2025,9.52,109.27,60,11,0
-York,Burgers & American,2026,7.57,66.41,102,13,0
-York,Chinese,2019,5.81,0.0,61,2,1
-York,Chinese,2020,6.08,4.72,137,3,0
-York,Chinese,2021,6.63,14.13,118,3,0
-York,Chinese,2022,6.63,14.12,202,3,0
-York,Chinese,2023,7.55,30.02,85,4,0
-York,Chinese,2024,7.57,30.36,159,3,0
-York,Chinese,2025,7.65,31.61,207,6,0
-York,Chinese,2026,7.22,24.25,75,3,0
-York,Indian & South Asian,2017,9.32,10.44,42,2,1
-York,Indian & South Asian,2018,9.0,6.75,30,2,1
-York,Indian & South Asian,2019,8.44,0.0,71,5,0
-York,Indian & South Asian,2020,7.54,-10.58,53,2,1
-York,Indian & South Asian,2021,10.76,27.54,73,4,0
-York,Indian & South Asian,2022,11.25,33.43,240,6,0
-York,Indian & South Asian,2023,9.07,7.5,186,8,0
-York,Indian & South Asian,2024,9.82,16.42,288,13,0
-York,Indian & South Asian,2025,9.93,17.68,305,12,0
-York,Indian & South Asian,2026,9.32,10.45,307,13,0
-York,Italian & pasta,2017,10.34,-10.89,27,3,0
-York,Italian & pasta,2018,9.49,-18.22,116,10,0
-York,Italian & pasta,2019,11.6,0.0,188,9,0
-York,Italian & pasta,2020,9.62,-17.09,132,13,0
-York,Italian & pasta,2021,12.39,6.74,196,17,0
-York,Italian & pasta,2022,11.27,-2.87,233,14,0
-York,Italian & pasta,2023,12.92,11.34,252,18,0
-York,Italian & pasta,2024,14.23,22.63,416,28,0
-York,Italian & pasta,2025,12.92,11.32,438,24,0
-York,Italian & pasta,2026,12.29,5.9,241,20,0
-York,Japanese & Korean,2019,11.14,0.0,40,3,0
-York,Japanese & Korean,2020,10.95,-1.69,61,3,0
-York,Japanese & Korean,2021,10.76,-3.37,59,2,1
-York,Japanese & Korean,2022,11.93,7.15,61,2,1
-York,Japanese & Korean,2023,10.67,-4.23,76,3,0
-York,Japanese & Korean,2024,10.07,-9.59,54,4,0
-York,Japanese & Korean,2025,11.97,7.46,78,4,0
-York,Japanese & Korean,2026,11.63,4.37,80,4,0
-York,Mediterranean & Greek,2018,6.3,-32.68,12,2,1
-York,Mediterranean & Greek,2019,9.36,0.0,21,4,0
-York,Mediterranean & Greek,2020,7.79,-16.83,13,2,1
-York,Mediterranean & Greek,2021,6.77,-27.71,14,4,0
-York,Mediterranean & Greek,2022,10.38,10.9,29,3,0
-York,Mediterranean & Greek,2023,10.35,10.61,44,7,0
-York,Mediterranean & Greek,2024,11.54,23.25,30,6,0
-York,Mediterranean & Greek,2025,12.35,31.9,27,4,0
-York,Mediterranean & Greek,2026,15.48,65.41,16,4,0
+city,cuisine,year,gmean,pct_gmean,n,n_restaurants,few_venues,n_cuisines
+Bristol,All cuisines (average),2017,,-7.29,675,65,0,4.0
+Bristol,All cuisines (average),2018,,-1.1,938,88,0,6.0
+Bristol,All cuisines (average),2019,,0.0,1164,116,0,7.0
+Bristol,All cuisines (average),2020,,11.77,1311,107,0,7.0
+Bristol,All cuisines (average),2021,,-1.02,1087,105,0,6.0
+Bristol,All cuisines (average),2022,,14.6,1708,160,0,6.0
+Bristol,All cuisines (average),2023,,33.1,2451,206,0,7.0
+Bristol,All cuisines (average),2024,,29.35,2870,245,0,7.0
+Bristol,All cuisines (average),2025,,28.09,4166,320,0,7.0
+Bristol,All cuisines (average),2026,,39.98,3192,273,0,7.0
+Bristol,British & traditional,2017,6.37,-18.23,279,38,0,
+Bristol,British & traditional,2018,8.45,8.39,274,45,0,
+Bristol,British & traditional,2019,7.79,0.0,426,65,0,
+Bristol,British & traditional,2020,8.58,10.08,399,58,0,
+Bristol,British & traditional,2021,5.67,-27.25,275,52,0,
+Bristol,British & traditional,2022,7.7,-1.24,574,81,0,
+Bristol,British & traditional,2023,9.63,23.52,780,102,0,
+Bristol,British & traditional,2024,9.48,21.67,614,91,0,
+Bristol,British & traditional,2025,9.55,22.5,809,132,0,
+Bristol,British & traditional,2026,9.17,17.6,717,105,0,
+Bristol,Burgers & American,2017,5.69,-9.0,43,8,0,
+Bristol,Burgers & American,2018,6.68,6.82,79,8,0,
+Bristol,Burgers & American,2019,6.26,0.0,132,17,0,
+Bristol,Burgers & American,2020,5.91,-5.58,94,11,0,
+Bristol,Burgers & American,2021,5.67,-9.32,86,11,0,
+Bristol,Burgers & American,2022,6.24,-0.26,162,21,0,
+Bristol,Burgers & American,2023,7.13,14.0,255,27,0,
+Bristol,Burgers & American,2024,6.83,9.16,336,40,0,
+Bristol,Burgers & American,2025,7.33,17.17,369,40,0,
+Bristol,Burgers & American,2026,7.7,23.08,313,41,0,
+Bristol,Chinese,2018,5.8,9.45,189,5,0,
+Bristol,Chinese,2019,5.3,0.0,287,5,0,
+Bristol,Chinese,2020,5.64,6.3,416,9,0,
+Bristol,Chinese,2021,5.8,9.35,269,8,0,
+Bristol,Chinese,2022,6.14,15.78,253,5,0,
+Bristol,Chinese,2023,6.94,30.86,469,10,0,
+Bristol,Chinese,2024,6.76,27.55,588,20,0,
+Bristol,Chinese,2025,7.23,36.34,911,26,0,
+Bristol,Chinese,2026,8.15,53.71,366,16,0,
+Bristol,Indian & South Asian,2017,8.8,24.92,214,8,0,
+Bristol,Indian & South Asian,2018,6.12,-13.08,191,9,0,
+Bristol,Indian & South Asian,2019,7.05,0.0,104,7,0,
+Bristol,Indian & South Asian,2020,7.1,0.71,299,10,0,
+Bristol,Indian & South Asian,2021,7.59,7.66,245,9,0,
+Bristol,Indian & South Asian,2022,8.3,17.79,440,19,0,
+Bristol,Indian & South Asian,2023,8.38,18.92,436,19,0,
+Bristol,Indian & South Asian,2024,9.49,34.62,757,31,0,
+Bristol,Indian & South Asian,2025,9.44,33.94,1204,51,0,
+Bristol,Indian & South Asian,2026,9.3,32.0,1156,49,0,
+Bristol,Italian & pasta,2017,8.54,-20.53,139,11,0,
+Bristol,Italian & pasta,2018,10.21,-4.98,193,19,0,
+Bristol,Italian & pasta,2019,10.75,0.0,176,16,0,
+Bristol,Italian & pasta,2020,11.21,4.32,73,14,0,
+Bristol,Italian & pasta,2021,9.95,-7.42,170,23,0,
+Bristol,Italian & pasta,2022,11.97,11.37,160,25,0,
+Bristol,Italian & pasta,2023,12.43,15.66,403,39,0,
+Bristol,Italian & pasta,2024,12.41,15.46,402,48,0,
+Bristol,Italian & pasta,2025,11.96,11.26,639,50,0,
+Bristol,Italian & pasta,2026,12.96,20.59,458,44,0,
+Bristol,Japanese & Korean,2019,7.32,0.0,28,4,0,
+Bristol,Japanese & Korean,2020,11.57,58.14,16,2,1,
+Bristol,Japanese & Korean,2021,9.01,23.12,42,2,1,
+Bristol,Japanese & Korean,2023,11.36,55.28,87,5,0,
+Bristol,Japanese & Korean,2024,10.21,39.56,78,5,0,
+Bristol,Japanese & Korean,2025,9.15,25.13,138,9,0,
+Bristol,Japanese & Korean,2026,11.91,62.78,77,7,0,
+Bristol,Middle Eastern & Turkish,2018,7.13,-10.62,12,2,1,
+Bristol,Middle Eastern & Turkish,2019,7.98,0.0,11,2,1,
+Bristol,Middle Eastern & Turkish,2020,9.48,18.73,14,3,0,
+Bristol,Middle Eastern & Turkish,2022,7.35,-7.93,119,9,0,
+Bristol,Middle Eastern & Turkish,2023,10.64,33.34,21,4,0,
+Bristol,Middle Eastern & Turkish,2024,9.33,16.93,95,10,0,
+Bristol,Middle Eastern & Turkish,2025,8.78,9.95,96,12,0,
+Bristol,Middle Eastern & Turkish,2026,10.34,29.57,105,11,0,
+Glasgow,All cuisines (average),2017,,-8.47,956,104,0,8.0
+Glasgow,All cuisines (average),2018,,-8.17,1456,131,0,8.0
+Glasgow,All cuisines (average),2019,,0.0,2218,170,0,9.0
+Glasgow,All cuisines (average),2020,,-3.19,1552,128,0,8.0
+Glasgow,All cuisines (average),2021,,0.26,2634,174,0,8.0
+Glasgow,All cuisines (average),2022,,1.04,4434,278,0,9.0
+Glasgow,All cuisines (average),2023,,13.33,5924,327,0,9.0
+Glasgow,All cuisines (average),2024,,8.84,6063,411,0,9.0
+Glasgow,All cuisines (average),2025,,16.46,8525,526,0,9.0
+Glasgow,All cuisines (average),2026,,21.85,6207,436,0,9.0
+Glasgow,British & traditional,2017,6.92,-10.79,252,42,0,
+Glasgow,British & traditional,2018,6.87,-11.48,507,59,0,
+Glasgow,British & traditional,2019,7.76,0.0,662,62,0,
+Glasgow,British & traditional,2020,7.86,1.31,460,49,0,
+Glasgow,British & traditional,2021,7.25,-6.58,315,45,0,
+Glasgow,British & traditional,2022,7.31,-5.81,705,100,0,
+Glasgow,British & traditional,2023,9.09,17.1,878,97,0,
+Glasgow,British & traditional,2024,8.89,14.51,888,136,0,
+Glasgow,British & traditional,2025,9.21,18.72,1356,163,0,
+Glasgow,British & traditional,2026,9.59,23.66,838,130,0,
+Glasgow,Burgers & American,2017,6.16,-11.76,143,13,0,
+Glasgow,Burgers & American,2018,6.61,-5.42,181,16,0,
+Glasgow,Burgers & American,2019,6.99,0.0,251,28,0,
+Glasgow,Burgers & American,2020,6.32,-9.54,115,13,0,
+Glasgow,Burgers & American,2021,6.65,-4.85,220,26,0,
+Glasgow,Burgers & American,2022,8.11,16.11,328,33,0,
+Glasgow,Burgers & American,2023,7.81,11.81,420,38,0,
+Glasgow,Burgers & American,2024,8.13,16.36,503,52,0,
+Glasgow,Burgers & American,2025,8.43,20.67,719,65,0,
+Glasgow,Burgers & American,2026,8.35,19.51,637,53,0,
+Glasgow,Chinese,2017,4.92,-9.7,92,6,0,
+Glasgow,Chinese,2018,5.62,3.09,209,6,0,
+Glasgow,Chinese,2019,5.45,0.0,176,6,0,
+Glasgow,Chinese,2020,7.73,41.69,132,5,0,
+Glasgow,Chinese,2021,7.19,31.85,289,12,0,
+Glasgow,Chinese,2022,7.59,39.23,473,16,0,
+Glasgow,Chinese,2023,7.37,35.12,973,23,0,
+Glasgow,Chinese,2024,8.17,49.84,806,23,0,
+Glasgow,Chinese,2025,8.98,64.74,1037,35,0,
+Glasgow,Chinese,2026,9.39,72.12,507,24,0,
+Glasgow,Indian & South Asian,2017,6.91,-8.06,205,14,0,
+Glasgow,Indian & South Asian,2018,7.04,-6.33,317,13,0,
+Glasgow,Indian & South Asian,2019,7.52,0.0,537,23,0,
+Glasgow,Indian & South Asian,2020,8.41,11.83,442,24,0,
+Glasgow,Indian & South Asian,2021,7.33,-2.51,815,31,0,
+Glasgow,Indian & South Asian,2022,7.81,3.85,1678,48,0,
+Glasgow,Indian & South Asian,2023,9.59,27.56,1732,60,0,
+Glasgow,Indian & South Asian,2024,8.67,15.35,2123,69,0,
+Glasgow,Indian & South Asian,2025,9.78,30.05,2962,97,0,
+Glasgow,Indian & South Asian,2026,9.51,26.45,2125,82,0,
+Glasgow,Italian & pasta,2017,8.41,-17.82,198,19,0,
+Glasgow,Italian & pasta,2018,7.32,-28.4,147,22,0,
+Glasgow,Italian & pasta,2019,10.23,0.0,397,32,0,
+Glasgow,Italian & pasta,2020,8.64,-15.51,202,24,0,
+Glasgow,Italian & pasta,2021,10.08,-1.47,599,39,0,
+Glasgow,Italian & pasta,2022,10.03,-1.98,814,54,0,
+Glasgow,Italian & pasta,2023,10.94,6.95,1296,69,0,
+Glasgow,Italian & pasta,2024,10.4,1.63,1077,86,0,
+Glasgow,Italian & pasta,2025,11.17,9.2,1361,97,0,
+Glasgow,Italian & pasta,2026,11.73,14.62,1398,85,0,
+Glasgow,Japanese & Korean,2017,5.62,-27.08,14,3,0,
+Glasgow,Japanese & Korean,2018,7.16,-7.1,24,4,0,
+Glasgow,Japanese & Korean,2019,7.7,0.0,115,10,0,
+Glasgow,Japanese & Korean,2020,8.39,8.87,134,5,0,
+Glasgow,Japanese & Korean,2021,8.66,12.47,269,12,0,
+Glasgow,Japanese & Korean,2022,9.59,24.46,305,13,0,
+Glasgow,Japanese & Korean,2023,10.34,34.23,334,18,0,
+Glasgow,Japanese & Korean,2024,10.27,33.35,349,23,0,
+Glasgow,Japanese & Korean,2025,10.48,36.0,616,27,0,
+Glasgow,Japanese & Korean,2026,10.71,39.02,259,21,0,
+Glasgow,Mediterranean & Greek,2017,7.83,-8.69,32,4,0,
+Glasgow,Mediterranean & Greek,2018,9.53,11.23,22,4,0,
+Glasgow,Mediterranean & Greek,2019,8.57,0.0,42,4,0,
+Glasgow,Mediterranean & Greek,2021,9.5,10.85,21,3,0,
+Glasgow,Mediterranean & Greek,2022,7.08,-17.42,28,3,0,
+Glasgow,Mediterranean & Greek,2023,9.87,15.18,63,7,0,
+Glasgow,Mediterranean & Greek,2024,9.68,12.94,38,4,0,
+Glasgow,Mediterranean & Greek,2025,10.42,21.53,85,13,0,
+Glasgow,Mediterranean & Greek,2026,10.3,20.14,117,16,0,
+Glasgow,Mexican & Latin American,2019,6.58,0.0,18,3,0,
+Glasgow,Mexican & Latin American,2020,3.45,-47.61,15,3,0,
+Glasgow,Mexican & Latin American,2022,9.33,41.76,41,4,0,
+Glasgow,Mexican & Latin American,2023,9.51,44.45,36,4,0,
+Glasgow,Mexican & Latin American,2024,7.11,8.06,91,7,0,
+Glasgow,Mexican & Latin American,2025,8.08,22.71,89,12,0,
+Glasgow,Mexican & Latin American,2026,11.95,81.56,71,10,0,
+Glasgow,Middle Eastern & Turkish,2017,9.76,37.79,20,3,0,
+Glasgow,Middle Eastern & Turkish,2018,5.99,-15.46,49,7,0,
+Glasgow,Middle Eastern & Turkish,2019,7.08,0.0,20,2,1,
+Glasgow,Middle Eastern & Turkish,2020,7.81,10.23,52,5,0,
+Glasgow,Middle Eastern & Turkish,2021,10.52,48.59,106,6,0,
+Glasgow,Middle Eastern & Turkish,2022,9.87,39.34,62,7,0,
+Glasgow,Middle Eastern & Turkish,2023,11.62,64.03,192,11,0,
+Glasgow,Middle Eastern & Turkish,2024,11.42,61.23,188,11,0,
+Glasgow,Middle Eastern & Turkish,2025,11.77,66.16,300,17,0,
+Glasgow,Middle Eastern & Turkish,2026,10.75,51.75,255,15,0,
+Hull,All cuisines (average),2017,,6.08,264,18,0,2.0
+Hull,All cuisines (average),2018,,3.17,297,21,0,3.0
+Hull,All cuisines (average),2019,,0.0,202,29,0,3.0
+Hull,All cuisines (average),2020,,-7.95,169,20,0,2.0
+Hull,All cuisines (average),2021,,-7.72,190,18,0,3.0
+Hull,All cuisines (average),2022,,14.38,306,31,0,3.0
+Hull,All cuisines (average),2023,,18.04,911,50,0,3.0
+Hull,All cuisines (average),2024,,16.32,703,66,0,3.0
+Hull,All cuisines (average),2025,,9.53,590,57,0,3.0
+Hull,All cuisines (average),2026,,17.49,940,74,0,3.0
+Hull,British & traditional,2017,7.16,32.76,215,16,0,
+Hull,British & traditional,2018,5.82,7.84,132,15,0,
+Hull,British & traditional,2019,5.39,0.0,119,20,0,
+Hull,British & traditional,2020,5.85,8.48,109,14,0,
+Hull,British & traditional,2021,5.17,-4.16,85,12,0,
+Hull,British & traditional,2022,5.75,6.65,173,22,0,
+Hull,British & traditional,2023,6.8,26.01,248,32,0,
+Hull,British & traditional,2024,7.71,42.89,339,43,0,
+Hull,British & traditional,2025,6.23,15.57,319,39,0,
+Hull,British & traditional,2026,7.48,38.66,380,47,0,
+Hull,Burgers & American,2017,4.92,-18.07,49,2,1,
+Hull,Burgers & American,2018,5.73,-4.58,59,4,0,
+Hull,Burgers & American,2019,6.0,0.0,43,7,0,
+Hull,Burgers & American,2020,4.69,-21.89,60,6,0,
+Hull,Burgers & American,2021,5.33,-11.14,30,4,0,
+Hull,Burgers & American,2022,6.88,14.6,95,6,0,
+Hull,Burgers & American,2023,7.73,28.8,110,10,0,
+Hull,Burgers & American,2024,6.36,5.87,128,19,0,
+Hull,Burgers & American,2025,6.21,3.42,103,13,0,
+Hull,Burgers & American,2026,6.91,15.12,158,19,0,
+Hull,Indian & South Asian,2018,5.99,6.74,106,2,1,
+Hull,Indian & South Asian,2019,5.61,0.0,40,2,1,
+Hull,Indian & South Asian,2021,7.52,34.12,75,2,1,
+Hull,Indian & South Asian,2022,9.98,77.97,38,3,0,
+Hull,Indian & South Asian,2023,8.26,47.29,553,8,0,
+Hull,Indian & South Asian,2024,8.48,51.2,236,4,0,
+Hull,Indian & South Asian,2025,8.96,59.77,168,5,0,
+Hull,Indian & South Asian,2026,8.28,47.69,402,8,0,
+York,All cuisines (average),2017,,-0.99,211,24,0,3.0
+York,All cuisines (average),2018,,-6.1,345,43,0,5.0
+York,All cuisines (average),2019,,0.0,610,59,0,7.0
+York,All cuisines (average),2020,,-1.62,621,51,0,7.0
+York,All cuisines (average),2021,,6.88,751,68,0,7.0
+York,All cuisines (average),2022,,8.06,1082,75,0,7.0
+York,All cuisines (average),2023,,12.25,1158,103,0,7.0
+York,All cuisines (average),2024,,21.15,1446,120,0,7.0
+York,All cuisines (average),2025,,29.17,1543,122,0,7.0
+York,All cuisines (average),2026,,27.37,1225,113,0,7.0
+York,British & traditional,2017,8.29,-15.92,142,19,0,
+York,British & traditional,2018,7.98,-19.15,142,26,0,
+York,British & traditional,2019,9.87,0.0,174,30,0,
+York,British & traditional,2020,9.03,-8.43,190,23,0,
+York,British & traditional,2021,8.34,-15.45,265,33,0,
+York,British & traditional,2022,9.09,-7.87,286,44,0,
+York,British & traditional,2023,9.73,-1.33,415,55,0,
+York,British & traditional,2024,11.19,13.44,415,56,0,
+York,British & traditional,2025,11.57,17.33,428,61,0,
+York,British & traditional,2026,12.85,30.26,404,56,0,
+York,Burgers & American,2018,6.99,53.62,45,3,0,
+York,Burgers & American,2019,4.55,0.0,55,6,0,
+York,Burgers & American,2020,6.98,53.45,35,5,0,
+York,Burgers & American,2021,7.9,73.64,26,5,0,
+York,Burgers & American,2022,4.83,6.28,31,3,0,
+York,Burgers & American,2023,6.28,38.04,100,8,0,
+York,Burgers & American,2024,7.41,62.78,84,10,0,
+York,Burgers & American,2025,9.52,109.27,60,11,0,
+York,Burgers & American,2026,7.57,66.41,102,13,0,
+York,Chinese,2019,5.81,0.0,61,2,1,
+York,Chinese,2020,6.08,4.72,137,3,0,
+York,Chinese,2021,6.63,14.13,118,3,0,
+York,Chinese,2022,6.63,14.12,202,3,0,
+York,Chinese,2023,7.55,30.02,85,4,0,
+York,Chinese,2024,7.57,30.36,159,3,0,
+York,Chinese,2025,7.65,31.61,207,6,0,
+York,Chinese,2026,7.22,24.25,75,3,0,
+York,Indian & South Asian,2017,9.32,10.44,42,2,1,
+York,Indian & South Asian,2018,9.0,6.75,30,2,1,
+York,Indian & South Asian,2019,8.44,0.0,71,5,0,
+York,Indian & South Asian,2020,7.54,-10.58,53,2,1,
+York,Indian & South Asian,2021,10.76,27.54,73,4,0,
+York,Indian & South Asian,2022,11.25,33.43,240,6,0,
+York,Indian & South Asian,2023,9.07,7.5,186,8,0,
+York,Indian & South Asian,2024,9.82,16.42,288,13,0,
+York,Indian & South Asian,2025,9.93,17.68,305,12,0,
+York,Indian & South Asian,2026,9.32,10.45,307,13,0,
+York,Italian & pasta,2017,10.34,-10.89,27,3,0,
+York,Italian & pasta,2018,9.49,-18.22,116,10,0,
+York,Italian & pasta,2019,11.6,0.0,188,9,0,
+York,Italian & pasta,2020,9.62,-17.09,132,13,0,
+York,Italian & pasta,2021,12.39,6.74,196,17,0,
+York,Italian & pasta,2022,11.27,-2.87,233,14,0,
+York,Italian & pasta,2023,12.92,11.34,252,18,0,
+York,Italian & pasta,2024,14.23,22.63,416,28,0,
+York,Italian & pasta,2025,12.92,11.32,438,24,0,
+York,Italian & pasta,2026,12.29,5.9,241,20,0,
+York,Japanese & Korean,2019,11.14,0.0,40,3,0,
+York,Japanese & Korean,2020,10.95,-1.69,61,3,0,
+York,Japanese & Korean,2021,10.76,-3.37,59,2,1,
+York,Japanese & Korean,2022,11.93,7.15,61,2,1,
+York,Japanese & Korean,2023,10.67,-4.23,76,3,0,
+York,Japanese & Korean,2024,10.07,-9.59,54,4,0,
+York,Japanese & Korean,2025,11.97,7.46,78,4,0,
+York,Japanese & Korean,2026,11.63,4.37,80,4,0,
+York,Mediterranean & Greek,2018,6.3,-32.68,12,2,1,
+York,Mediterranean & Greek,2019,9.36,0.0,21,4,0,
+York,Mediterranean & Greek,2020,7.79,-16.83,13,2,1,
+York,Mediterranean & Greek,2021,6.77,-27.71,14,4,0,
+York,Mediterranean & Greek,2022,10.38,10.9,29,3,0,
+York,Mediterranean & Greek,2023,10.35,10.61,44,7,0,
+York,Mediterranean & Greek,2024,11.54,23.25,30,6,0,
+York,Mediterranean & Greek,2025,12.35,31.9,27,4,0,
+York,Mediterranean & Greek,2026,15.48,65.41,16,4,0,
