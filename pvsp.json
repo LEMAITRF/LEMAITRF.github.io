@@ -1,0 +1,103 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Pizza price relative to pasta by city: distribution across venues selling both, with market-wide and same-venue gaps.",
+  "title": {
+    "text": [
+      "Pizza is 16–20% cheaper than pasta overall, but within",
+      "the same restaurant the gap shrinks to 2–7%"
+    ],
+    "subtitle": [
+      "Box: middle half of venues selling both dishes; line in box: median venue; dots: individual venues",
+      "◆ Market-wide gap (all pizzas vs all pasta)   ◇ Same-venue gap (pizza vs pasta on the same menu)",
+      "Hover over a diamond for its 95% confidence interval. Source: LSE Growth Lab, AutoCPI (menu photos)"
+    ]
+  },
+  "height": {"step": 70},
+  "encoding": {
+    "y": {
+      "field": "city", "type": "nominal", "title": null,
+      "axis": {"labelFontSize": 12, "labelFontWeight": 600, "labelColor": "#000000", "domain": false, "ticks": false}
+    },
+    "x": {
+      "type": "quantitative",
+      "title": "Pizza price relative to pasta   ← pizza cheaper · pizza dearer →",
+      "axis": {"labelExpr": "(datum.value > 0 ? '+' : '') + datum.value + '%'"}
+    }
+  },
+  "layer": [
+    {
+      "data": {"values": [{}]},
+      "mark": {"type": "rule", "color": "#5f5f5f", "strokeWidth": 1},
+      "encoding": {"x": {"datum": 0}, "y": null}
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/LEMAITRF/LEMAITRF.github.io/refs/heads/main/pizza_pasta_venues.csv",
+        "format": {"type": "csv", "parse": {"premium": "number"}}
+      },
+      "mark": {
+        "type": "boxplot", "extent": 1.5, "outliers": false, "size": 26,
+        "color": "#e8c3cc", "opacity": 0.9,
+        "median": {"color": "#7a1f35", "strokeWidth": 2.5},
+        "rule": {"color": "#a8566a"}
+      },
+      "encoding": {"x": {"field": "premium"}}
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/LEMAITRF/LEMAITRF.github.io/refs/heads/main/pizza_pasta_venues.csv",
+        "format": {"type": "csv", "parse": {"premium": "number"}}
+      },
+      "transform": [{"calculate": "random() - 0.5", "as": "jitter"}],
+      "mark": {"type": "point", "filled": true, "size": 20, "color": "#7a1f35", "opacity": 0.3},
+      "encoding": {
+        "x": {"field": "premium"},
+        "yOffset": {"field": "jitter", "type": "quantitative", "scale": {"domain": [-1, 1]}},
+        "tooltip": [
+          {"field": "city"},
+          {"field": "premium", "format": "+.1f", "title": "Venue gap (%)"},
+          {"field": "pizzas", "title": "Pizzas listed"},
+          {"field": "pastas", "title": "Pasta dishes listed"},
+          {"field": "years", "title": "Years observed"}
+        ]
+      }
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/LEMAITRF/LEMAITRF.github.io/refs/heads/main/pizza_pasta_by_city.csv",
+        "format": {"type": "csv", "parse": {"premium": "number", "lo": "number", "hi": "number"}}
+      },
+      "transform": [{"filter": "datum.measure === 'Market-wide'"}],
+      "mark": {"type": "point", "shape": "diamond", "filled": true, "size": 170, "color": "#000000", "stroke": "#ffffff", "strokeWidth": 1.2, "opacity": 1},
+      "encoding": {
+        "x": {"field": "premium"},
+        "tooltip": [
+          {"field": "city"},
+          {"field": "premium", "format": "+.1f", "title": "Market-wide gap (%)"},
+          {"field": "lo", "format": "+.1f", "title": "95% CI, lower"},
+          {"field": "hi", "format": "+.1f", "title": "95% CI, upper"},
+          {"field": "n_venues", "title": "Venues"}
+        ]
+      }
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/LEMAITRF/LEMAITRF.github.io/refs/heads/main/pizza_pasta_by_city.csv",
+        "format": {"type": "csv", "parse": {"premium": "number", "lo": "number", "hi": "number"}}
+      },
+      "transform": [{"filter": "datum.measure === 'Same venue'"}],
+      "mark": {"type": "point", "shape": "diamond", "filled": true, "size": 170, "color": "#ffffff", "stroke": "#7a1f35", "strokeWidth": 2, "opacity": 1},
+      "encoding": {
+        "x": {"field": "premium"},
+        "tooltip": [
+          {"field": "city"},
+          {"field": "premium", "format": "+.1f", "title": "Same-venue gap (%)"},
+          {"field": "lo", "format": "+.1f", "title": "95% CI, lower"},
+          {"field": "hi", "format": "+.1f", "title": "95% CI, upper"},
+          {"field": "n_venues", "title": "Venues"}
+        ]
+      }
+    }
+  ],
+  "config": {"view": {"stroke": null}}
+}

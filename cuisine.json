@@ -1,0 +1,114 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Change in the geometric-mean price of a main course since 2019 in Bristol, Glasgow, Hull and York, with a selectable cuisine highlighted.",
+  "title": {
+    "text": ["Main-course prices have risen by 18–40% since 2019,", "with most of the rise coming after the pandemic"],
+    "subtitle": [
+      "Change in the geometric-mean price of a main course since 2019, not adjusted for inflation",
+      "Choose a cuisine below to highlight it; the dashed line is the average across cuisines",
+      "Faded points rest on fewer than three venues. Source: LSE Growth Lab, AutoCPI (menu photos)"
+    ]
+  },
+  "data": {
+    "url": "https://raw.githubusercontent.com/LEMAITRF/LEMAITRF.github.io/refs/heads/main/cuisine_median.csv",
+    "format": {"type": "csv", "parse": {"few_venues": "number", "n_cuisines": "number"}}
+  },
+  "facet": {
+    "field": "city", "type": "nominal", "title": null,
+    "header": {"labelAnchor": "start", "labelFontSize": 12, "labelFontWeight": 600, "labelColor": "#000000", "labelPadding": 6}
+  },
+  "columns": 2,
+  "spacing": {"row": 28, "column": 36},
+  "spec": {
+    "width": 290,
+    "height": 190,
+    "encoding": {
+      "x": {
+        "field": "year", "type": "quantitative", "title": null,
+        "scale": {"domain": [2016.5, 2026.5], "nice": false, "zero": false},
+        "axis": {"values": [2017, 2019, 2021, 2023, 2025], "format": "d", "grid": false, "labelAngle": 0}
+      },
+      "y": {
+        "field": "pct_gmean", "type": "quantitative", "title": null,
+        "axis": {"tickCount": 4, "labelExpr": "(datum.value > 0 ? '+' : '') + datum.value + '%'"}
+      }
+    },
+    "layer": [
+      {
+        "transform": [{"window": [{"op": "row_number", "as": "_r"}], "groupby": ["city"]}, {"filter": "datum._r == 1"}],
+        "mark": {"type": "rect", "color": "#ead9dd", "opacity": 0.7},
+        "encoding": {"x": {"datum": 2019.5}, "x2": {"datum": 2021.5}, "y": {"value": 0}, "y2": {"value": "height"}}
+      },
+      {
+        "transform": [{"window": [{"op": "row_number", "as": "_r"}], "groupby": ["city"]}, {"filter": "datum._r == 1"}],
+        "mark": {"type": "text", "fontSize": 10, "color": "#5f5f5f", "baseline": "top", "dy": 4},
+        "encoding": {"x": {"datum": 2018}, "y": {"value": 0}, "text": {"value": "Pre-COVID"}}
+      },
+      {
+        "transform": [{"window": [{"op": "row_number", "as": "_r"}], "groupby": ["city"]}, {"filter": "datum._r == 1"}],
+        "mark": {"type": "text", "fontSize": 10, "color": "#5f5f5f", "baseline": "top", "dy": 4},
+        "encoding": {"x": {"datum": 2020.5}, "y": {"value": 0}, "text": {"value": "COVID"}}
+      },
+      {
+        "transform": [{"window": [{"op": "row_number", "as": "_r"}], "groupby": ["city"]}, {"filter": "datum._r == 1"}],
+        "mark": {"type": "text", "fontSize": 10, "color": "#5f5f5f", "baseline": "top", "dy": 4},
+        "encoding": {"x": {"datum": 2024}, "y": {"value": 0}, "text": {"value": "Post-COVID"}}
+      },
+      {
+        "transform": [{"window": [{"op": "row_number", "as": "_r"}], "groupby": ["city"]}, {"filter": "datum._r == 1"}],
+        "mark": {"type": "rule", "color": "#978d90", "strokeWidth": 1},
+        "encoding": {"y": {"datum": 0}, "x": null}
+      },
+      {
+        "transform": [{"filter": "datum.cuisine != cuisine_pick && datum.cuisine != 'All cuisines (average)'"}],
+        "mark": {"type": "line", "color": "#cfc6c8", "strokeWidth": 1},
+        "encoding": {"detail": {"field": "cuisine"}, "tooltip": [{"field": "cuisine", "title": "Cuisine"}]}
+      },
+      {
+        "transform": [{"filter": "datum.cuisine == 'All cuisines (average)' && cuisine_pick != 'All cuisines (average)'"}],
+        "mark": {"type": "line", "color": "#5f5f5f", "strokeWidth": 1.5, "strokeDash": [5, 3]},
+        "encoding": {"tooltip": [
+          {"field": "cuisine", "title": "Series"},
+          {"field": "pct_gmean", "format": "+.1f", "title": "Change since 2019 (%)"}
+        ]}
+      },
+      {
+        "transform": [{"filter": "datum.cuisine == cuisine_pick"}],
+        "mark": {"type": "line", "color": "#7a1f35", "strokeWidth": 2.5}
+      },
+      {
+        "transform": [{"filter": "datum.cuisine == cuisine_pick"}],
+        "mark": {"type": "point", "filled": true, "size": 40, "color": "#7a1f35"},
+        "encoding": {
+          "opacity": {"condition": {"test": "datum.few_venues == 1", "value": 0.3}, "value": 1},
+          "tooltip": [
+            {"field": "city"},
+            {"field": "cuisine", "title": "Series"},
+            {"field": "year"},
+            {"field": "gmean", "format": ".2f", "title": "Geometric mean (£)"},
+            {"field": "pct_gmean", "format": "+.1f", "title": "Change since 2019 (%)"},
+            {"field": "n", "title": "Items"},
+            {"field": "n_restaurants", "title": "Venues"},
+            {"field": "n_cuisines", "title": "Cuisines averaged"}
+          ]
+        }
+      }
+    ]
+  },
+  "params": [
+    {
+      "name": "cuisine_pick",
+      "value": "All cuisines (average)",
+      "bind": {
+        "input": "select",
+        "name": "Cuisine: ",
+        "options": [
+          "All cuisines (average)", "British & traditional", "Burgers & American", "Chinese",
+          "Indian & South Asian", "Italian & pasta", "Japanese & Korean", "Mediterranean & Greek",
+          "Mexican & Latin American", "Middle Eastern & Turkish"
+        ]
+      }
+    }
+  ],
+  "config": {"view": {"stroke": null}}
+}
