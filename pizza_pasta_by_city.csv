@@ -1,0 +1,9 @@
+city,measure,premium,lo,hi,n_venues
+Bristol,Market-wide,-19.54,-24.24,-14.98,428
+Bristol,Same venue,-6.92,-11.91,-2.09,106
+Glasgow,Market-wide,-17.35,-20.13,-14.31,1006
+Glasgow,Same venue,-4.31,-7.17,-1.54,260
+Hull,Market-wide,-19.69,-25.31,-12.96,187
+Hull,Same venue,-1.99,-6.5,2.58,66
+York,Market-wide,-15.81,-21.29,-10.51,198
+York,Same venue,-5.5,-9.89,-0.53,61
